@@ -53,7 +53,10 @@ Feedback on the proposed architecture, braille display interoperability, tactile
 
 ## License
 
-The project is intended to be open source. A software license has not yet been selected.
+The Braille Display Game Library is licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+See the [LICENSE](LICENSE) file for the full license terms.
+
 
 
 Note: This document was prepared by ChatGPT
