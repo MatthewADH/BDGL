@@ -1,0 +1,17 @@
+    0.001s | static   | frame=00000 | TEXT_CHANGED         | writing=True
+    0.005s | static   | frame=00000 | APP_CARET            | requested=1, actual=1
+    0.005s | static   | frame=00000 | STATIC_RESET         | caret index 1 (physical cell 2)
+    0.057s | static   | frame=00000 | FOCUS_GAINED         | caret=1
+    0.059s | static   | frame=00000 | HOOK_ENABLED         | 
+    0.060s | static   | frame=00000 | READY                | cells=18, interval=500, poll=10; indices are zero-based
+    5.326s | static   | frame=00000 | KEY_DOWN             | keycode=347, position=1
+    5.328s | static   | frame=00000 | TRIAL_MARKER         | trial=1, caret=1
+    5.441s | static   | frame=00000 | KEY_UP               | keycode=347
+    9.720s | static   | frame=00000 | WIN_CARET_EVENT      | position_now=5, event_tick_ms=11679859, writing=False
+    9.720s | static   | frame=00000 | EXTERNAL_CARET       | old=1, new=5, source=native_event; origin not yet established
+   11.029s | static   | frame=00000 | MOUSE_DOWN           | x=49, y=0
+   11.030s | static   | frame=00000 | MOUSE_UP             | x=49, y=0
+   12.412s | static   | frame=00000 | MOUSE_DOWN           | x=49, y=0
+   12.413s | static   | frame=00000 | MOUSE_UP             | x=49, y=0
+   14.487s | static   | frame=00000 | KEY_DOWN             | keycode=27, position=5
+   14.488s | static   | frame=00000 | CLOSED               | 

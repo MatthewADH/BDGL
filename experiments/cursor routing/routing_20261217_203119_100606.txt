@@ -1,0 +1,101 @@
+    0.002s | static   | frame=00000 | TEXT_CHANGED         | writing=True
+    0.005s | static   | frame=00000 | APP_CARET            | requested=1, actual=1
+    0.005s | static   | frame=00000 | STATIC_RESET         | caret index 1 (physical cell 2)
+    0.052s | static   | frame=00000 | FOCUS_GAINED         | caret=1
+    0.053s | static   | frame=00000 | HOOK_ENABLED         | 
+    0.054s | static   | frame=00000 | READY                | cells=18, interval=500, poll=10; indices are zero-based
+    4.596s | static   | frame=00000 | KEY_DOWN             | keycode=345, position=1
+    4.597s | animated | frame=00000 | ANIMATION_START      | 
+    4.710s | animated | frame=00000 | KEY_UP               | keycode=345
+    5.098s | animated | frame=00001 | TEXT_CHANGED         | writing=True
+    5.105s | animated | frame=00001 | APP_CARET            | requested=1, actual=1
+    5.105s | animated | frame=00001 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=11994843, writing=False
+    5.105s | animated | frame=00001 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=11994843, writing=False
+    5.595s | animated | frame=00002 | TEXT_CHANGED         | writing=True
+    5.596s | animated | frame=00002 | APP_CARET            | requested=0, actual=0
+    5.597s | animated | frame=00002 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=11995343, writing=False
+    6.034s | animated | frame=00002 | KEY_DOWN             | keycode=347, position=0
+    6.034s | animated | frame=00002 | TRIAL_MARKER         | trial=1, caret=0
+    6.092s | animated | frame=00003 | TEXT_CHANGED         | writing=True
+    6.094s | animated | frame=00003 | APP_CARET            | requested=1, actual=1
+    6.094s | animated | frame=00003 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=11995843, writing=False
+    6.142s | animated | frame=00003 | KEY_UP               | keycode=347
+    6.596s | animated | frame=00004 | TEXT_CHANGED         | writing=True
+    6.597s | animated | frame=00004 | APP_CARET            | requested=0, actual=0
+    6.600s | animated | frame=00004 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=11996343, writing=False
+    7.096s | animated | frame=00005 | TEXT_CHANGED         | writing=True
+    7.098s | animated | frame=00005 | APP_CARET            | requested=1, actual=1
+    7.099s | animated | frame=00005 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=11996843, writing=False
+    7.595s | animated | frame=00006 | TEXT_CHANGED         | writing=True
+    7.595s | animated | frame=00006 | APP_CARET            | requested=0, actual=0
+    7.597s | animated | frame=00006 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=11997343, writing=False
+    7.947s | animated | frame=00006 | WIN_CARET_EVENT      | position_now=10, event_tick_ms=11997687, writing=False
+    7.947s | animated | frame=00006 | EXTERNAL_CARET       | old=0, new=10, source=native_event; origin not yet established
+    8.098s | animated | frame=00007 | TEXT_CHANGED         | writing=True
+    8.106s | animated | frame=00007 | APP_CARET            | requested=1, actual=1
+    8.106s | animated | frame=00007 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=11997843, writing=False
+    8.106s | animated | frame=00007 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=11997843, writing=False
+    8.239s | animated | frame=00007 | WIN_CARET_EVENT      | position_now=6, event_tick_ms=11997984, writing=False
+    8.239s | animated | frame=00007 | EXTERNAL_CARET       | old=1, new=6, source=native_event; origin not yet established
+    8.540s | animated | frame=00007 | WIN_CARET_EVENT      | position_now=8, event_tick_ms=11998281, writing=False
+    8.540s | animated | frame=00007 | EXTERNAL_CARET       | old=6, new=8, source=native_event; origin not yet established
+    8.593s | animated | frame=00008 | TEXT_CHANGED         | writing=True
+    8.594s | animated | frame=00008 | APP_CARET            | requested=0, actual=0
+    8.601s | animated | frame=00008 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=11998343, writing=False
+    8.879s | animated | frame=00008 | WIN_CARET_EVENT      | position_now=4, event_tick_ms=11998625, writing=False
+    8.879s | animated | frame=00008 | EXTERNAL_CARET       | old=0, new=4, source=native_event; origin not yet established
+    9.094s | animated | frame=00009 | TEXT_CHANGED         | writing=True
+    9.099s | animated | frame=00009 | APP_CARET            | requested=1, actual=1
+    9.099s | animated | frame=00009 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=11998843, writing=False
+    9.099s | animated | frame=00009 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=11998843, writing=False
+    9.593s | animated | frame=00010 | TEXT_CHANGED         | writing=True
+    9.593s | animated | frame=00010 | APP_CARET            | requested=0, actual=0
+    9.594s | animated | frame=00010 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=11999343, writing=False
+   10.091s | animated | frame=00011 | TEXT_CHANGED         | writing=True
+   10.093s | animated | frame=00011 | APP_CARET            | requested=1, actual=1
+   10.093s | animated | frame=00011 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=11999843, writing=False
+   10.292s | animated | frame=00011 | KEY_DOWN             | keycode=307, position=1
+   10.374s | animated | frame=00011 | FOCUS_LOST           | 
+   16.510s | animated | frame=00011 | FOCUS_GAINED         | caret=1
+   16.598s | animated | frame=00012 | TEXT_CHANGED         | writing=True
+   16.598s | animated | frame=00012 | APP_CARET            | requested=0, actual=0
+   16.600s | animated | frame=00012 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=12006343, writing=False
+   17.099s | animated | frame=00013 | TEXT_CHANGED         | writing=True
+   17.101s | animated | frame=00013 | APP_CARET            | requested=1, actual=1
+   17.101s | animated | frame=00013 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=12006843, writing=False
+   17.592s | animated | frame=00014 | TEXT_CHANGED         | writing=True
+   17.592s | animated | frame=00014 | APP_CARET            | requested=0, actual=0
+   17.593s | animated | frame=00014 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=12007343, writing=False
+   18.098s | animated | frame=00015 | TEXT_CHANGED         | writing=True
+   18.102s | animated | frame=00015 | APP_CARET            | requested=1, actual=1
+   18.102s | animated | frame=00015 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=12007843, writing=False
+   18.316s | animated | frame=00015 | WIN_CARET_EVENT      | position_now=9, event_tick_ms=12008062, writing=False
+   18.316s | animated | frame=00015 | EXTERNAL_CARET       | old=1, new=9, source=native_event; origin not yet established
+   18.594s | animated | frame=00016 | TEXT_CHANGED         | writing=True
+   18.594s | animated | frame=00016 | APP_CARET            | requested=0, actual=0
+   18.595s | animated | frame=00016 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=12008343, writing=False
+   18.739s | animated | frame=00016 | WIN_CARET_EVENT      | position_now=7, event_tick_ms=12008484, writing=False
+   18.739s | animated | frame=00016 | EXTERNAL_CARET       | old=0, new=7, source=native_event; origin not yet established
+   19.093s | animated | frame=00017 | TEXT_CHANGED         | writing=True
+   19.095s | animated | frame=00017 | APP_CARET            | requested=1, actual=1
+   19.095s | animated | frame=00017 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=12008843, writing=False
+   19.095s | animated | frame=00017 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=12008843, writing=False
+   19.196s | animated | frame=00017 | WIN_CARET_EVENT      | position_now=11, event_tick_ms=12008937, writing=False
+   19.196s | animated | frame=00017 | EXTERNAL_CARET       | old=1, new=11, source=native_event; origin not yet established
+   19.597s | animated | frame=00018 | TEXT_CHANGED         | writing=True
+   19.598s | animated | frame=00018 | APP_CARET            | requested=0, actual=0
+   19.599s | animated | frame=00018 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=12009343, writing=False
+   19.605s | animated | frame=00018 | WIN_CARET_EVENT      | position_now=5, event_tick_ms=12009343, writing=False
+   19.605s | animated | frame=00018 | EXTERNAL_CARET       | old=0, new=5, source=native_event; origin not yet established
+   20.096s | animated | frame=00019 | TEXT_CHANGED         | writing=True
+   20.097s | animated | frame=00019 | APP_CARET            | requested=1, actual=1
+   20.097s | animated | frame=00019 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=12009843, writing=False
+   20.097s | animated | frame=00019 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=12009843, writing=False
+   20.593s | animated | frame=00020 | TEXT_CHANGED         | writing=True
+   20.593s | animated | frame=00020 | APP_CARET            | requested=0, actual=0
+   20.595s | animated | frame=00020 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=12010343, writing=False
+   21.094s | animated | frame=00021 | TEXT_CHANGED         | writing=True
+   21.099s | animated | frame=00021 | APP_CARET            | requested=1, actual=1
+   21.099s | animated | frame=00021 | WIN_CARET_EVENT      | position_now=1, event_tick_ms=12010843, writing=False
+   21.194s | animated | frame=00021 | KEY_DOWN             | keycode=27, position=1
+   21.194s | animated | frame=00021 | CLOSED               | 
