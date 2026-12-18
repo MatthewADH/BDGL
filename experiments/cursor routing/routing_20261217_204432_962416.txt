@@ -1,0 +1,19 @@
+    0.003s | static   | frame=00000 | TEXT_CHANGED         | writing=True
+    0.007s | static   | frame=00000 | APP_CARET            | requested=1, actual=1
+    0.007s | static   | frame=00000 | STATIC_RESET         | caret index 1 (physical cell 2)
+    0.042s | static   | frame=00000 | FOCUS_GAINED         | caret=1
+    0.043s | static   | frame=00000 | HOOK_ENABLED         | 
+    0.043s | static   | frame=00000 | READY                | cells=18, interval=500, poll=10; indices are zero-based
+    2.412s | static   | frame=00000 | KEY_DOWN             | keycode=347, position=1
+    2.412s | static   | frame=00000 | TRIAL_MARKER         | trial=1, caret=1
+    2.537s | static   | frame=00000 | KEY_UP               | keycode=347
+   13.062s | static   | frame=00000 | WIN_CARET_EVENT      | position_now=4, event_tick_ms=12796671, writing=False
+   13.062s | static   | frame=00000 | EXTERNAL_CARET       | old=1, new=4, source=native_event; origin not yet established
+   19.499s | static   | frame=00000 | WIN_CARET_EVENT      | position_now=9, event_tick_ms=12803109, writing=False
+   19.499s | static   | frame=00000 | EXTERNAL_CARET       | old=4, new=9, source=native_event; origin not yet established
+   21.375s | static   | frame=00000 | WIN_CARET_EVENT      | position_now=17, event_tick_ms=12804984, writing=False
+   21.375s | static   | frame=00000 | EXTERNAL_CARET       | old=9, new=17, source=native_event; origin not yet established
+   22.937s | static   | frame=00000 | WIN_CARET_EVENT      | position_now=0, event_tick_ms=12806546, writing=False
+   22.937s | static   | frame=00000 | EXTERNAL_CARET       | old=17, new=0, source=native_event; origin not yet established
+   25.060s | static   | frame=00000 | KEY_DOWN             | keycode=27, position=0
+   25.060s | static   | frame=00000 | CLOSED               | 
