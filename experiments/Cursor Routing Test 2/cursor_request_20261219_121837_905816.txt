@@ -1,0 +1,429 @@
+     0.001s | trial=00 | START            | reader='NVDA 2021' cells=18 wx=4.3.2 msw (phoenix) wxWidgets 3.3.4 native_class=Edit hwnd=0x4b03b2 bits=64 all_messages=False poll_ms=50
+     0.049s | trial=00 | NATIVE_IN        | id=1 WM_SETFOCUS (0x0007) wParam=0x2b023e lParam=0x0 origin=unclassified
+     0.049s | trial=00 | FOCUS_GAINED     | selection=(0, 0)
+     0.056s | trial=00 | NATIVE_IN        | id=2 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+     0.056s | trial=00 | NATIVE_IN        | id=3 EM_SETSEL (0x00B1) wParam=0x1 lParam=0x1 origin=app_reset requested=(1, 1) before=(0, 0)
+     0.057s | trial=00 | NATIVE_IN        | id=4 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=app_reset
+     0.057s | trial=00 | NATIVE_OUT       | id=3 EM_SETSEL origin=app_reset after=(1, 1) changed=True
+     0.057s | trial=00 | NATIVE_IN        | id=5 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=app_reset
+     0.057s | trial=00 | RESET            | selection=(1, 1)
+     0.058s | trial=00 | READY            | All indices are zero-based; F6/F7/F8/Esc
+     0.058s | trial=00 | NATIVE_IN        | id=6 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x4 origin=unclassified
+     0.063s | trial=00 | NATIVE_IN        | id=7 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+     0.066s | trial=00 | NATIVE_IN        | id=8 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0x0 origin=unclassified
+     0.066s | trial=00 | NATIVE_IN        | id=9 WM_GETOBJECT (0x003D) wParam=0x0 lParam=-0xc origin=unclassified
+     0.074s | trial=00 | NATIVE_IN        | id=10 WM_GETOBJECT (0x003D) wParam=0xfa2e224c lParam=-0x19 origin=unclassified
+     0.074s | trial=00 | NATIVE_IN        | id=11 WM_GETOBJECT (0x003D) wParam=0xfa2e224d lParam=-0x19 origin=unclassified
+     0.076s | trial=00 | NATIVE_IN        | id=12 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffffc origin=unclassified
+     0.077s | trial=00 | NATIVE_IN        | id=13 WM_GETOBJECT (0x003D) wParam=0xfa2e224f lParam=-0x19 origin=unclassified
+     0.079s | trial=00 | NATIVE_IN        | id=14 WM_GETOBJECT (0x003D) wParam=0xfa2e2253 lParam=-0x19 origin=unclassified
+     0.083s | trial=00 | NATIVE_IN        | id=15 WM_GETOBJECT (0x003D) wParam=0xfa2e2257 lParam=-0x19 origin=unclassified
+     0.087s | trial=00 | NATIVE_IN        | id=16 WM_GETOBJECT (0x003D) wParam=0xfa2e225b lParam=-0x19 origin=unclassified
+     0.091s | trial=00 | NATIVE_IN        | id=17 WM_GETOBJECT (0x003D) wParam=0xfa2e225f lParam=-0x19 origin=unclassified
+     0.095s | trial=00 | NATIVE_IN        | id=18 WM_GETOBJECT (0x003D) wParam=0xfa2e2263 lParam=-0x19 origin=unclassified
+     0.098s | trial=00 | NATIVE_IN        | id=19 WM_GETOBJECT (0x003D) wParam=0xfa2e2267 lParam=-0x19 origin=unclassified
+     0.103s | trial=00 | NATIVE_IN        | id=20 WM_GETOBJECT (0x003D) wParam=0xfa2e226b lParam=-0x19 origin=unclassified
+     0.107s | trial=00 | NATIVE_IN        | id=21 WM_GETOBJECT (0x003D) wParam=0xfa2e2270 lParam=-0x19 origin=unclassified
+     0.110s | trial=00 | NATIVE_IN        | id=22 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x4 origin=unclassified
+     0.111s | trial=00 | NATIVE_IN        | id=23 WM_GETOBJECT (0x003D) wParam=0xfa2e2274 lParam=-0x19 origin=unclassified
+     0.112s | trial=00 | NATIVE_IN        | id=24 WM_GETOBJECT (0x003D) wParam=0xfa2e2278 lParam=-0x19 origin=unclassified
+     0.112s | trial=00 | NATIVE_IN        | id=25 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=0x0 origin=unclassified
+     0.112s | trial=00 | NATIVE_IN        | id=26 WM_GETOBJECT (0x003D) wParam=0x0 lParam=-0xc origin=unclassified
+     0.113s | trial=00 | NATIVE_IN        | id=27 WM_GETOBJECT (0x003D) wParam=0xfa2e227c lParam=-0x19 origin=unclassified
+     0.114s | trial=00 | NATIVE_IN        | id=28 WM_GETOBJECT (0x003D) wParam=0xfa2e2280 lParam=-0x19 origin=unclassified
+     0.115s | trial=00 | NATIVE_IN        | id=29 WM_GETOBJECT (0x003D) wParam=0xfa2e2285 lParam=-0x19 origin=unclassified
+     0.118s | trial=00 | NATIVE_IN        | id=30 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+     0.121s | trial=00 | NATIVE_IN        | id=31 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.125s | trial=00 | NATIVE_IN        | id=32 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.126s | trial=00 | NATIVE_IN        | id=33 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.126s | trial=00 | NATIVE_IN        | id=34 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.127s | trial=00 | NATIVE_IN        | id=35 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.127s | trial=00 | NATIVE_IN        | id=36 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.127s | trial=00 | NATIVE_IN        | id=37 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.127s | trial=00 | NATIVE_IN        | id=38 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.128s | trial=00 | NATIVE_IN        | id=39 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.187s | trial=00 | NATIVE_IN        | id=40 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+     0.199s | trial=00 | NATIVE_IN        | id=41 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     0.252s | trial=00 | NATIVE_IN        | id=42 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+     0.264s | trial=00 | NATIVE_IN        | id=43 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+     5.917s | trial=00 | NATIVE_IN        | id=44 WM_KEYDOWN (0x0100) wParam=0x76 lParam=0x410001 origin=unclassified
+     5.918s | trial=00 | NATIVE_IN        | id=45 EM_SETSEL (0x00B1) wParam=0x1 lParam=0x1 origin=app_reset requested=(1, 1) before=(1, 1)
+     5.918s | trial=00 | NATIVE_OUT       | id=45 EM_SETSEL origin=app_reset after=(1, 1) changed=False
+     5.918s | trial=00 | NATIVE_IN        | id=46 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=app_reset
+     5.918s | trial=00 | RESET            | selection=(1, 1)
+     6.045s | trial=00 | NATIVE_IN        | id=47 WM_KEYUP (0x0101) wParam=0x76 lParam=0xc0410001 origin=unclassified
+     8.270s | trial=00 | NATIVE_IN        | id=48 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001 origin=unclassified
+     8.270s | trial=01 | TRIAL_MARKER     | selection=(1, 1)
+     8.413s | trial=01 | NATIVE_IN        | id=49 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001 origin=unclassified
+    10.661s | trial=01 | NATIVE_IN        | id=50 WM_KEYDOWN (0x0100) wParam=0x75 lParam=0x400001 origin=unclassified
+    10.662s | trial=01 | NATIVE_IN        | id=51 EM_SETSEL (0x00B1) wParam=0x1 lParam=0x1 origin=app_positive_control requested=(1, 1) before=(1, 1)
+    10.662s | trial=01 | NATIVE_OUT       | id=51 EM_SETSEL origin=app_positive_control after=(1, 1) changed=False
+    10.662s | trial=01 | CONTROL_SAME     | requested=1
+    10.662s | trial=01 | NATIVE_IN        | id=52 EM_SETSEL (0x00B1) wParam=0x1 lParam=0x1 origin=app_positive_control requested=(1, 1) before=(1, 1)
+    10.662s | trial=01 | NATIVE_OUT       | id=52 EM_SETSEL origin=app_positive_control after=(1, 1) changed=False
+    10.662s | trial=01 | CONTROL_MOVE     | requested=4
+    10.663s | trial=01 | NATIVE_IN        | id=53 EM_SETSEL (0x00B1) wParam=0x4 lParam=0x4 origin=app_positive_control requested=(4, 4) before=(1, 1)
+    10.670s | trial=01 | NATIVE_IN        | id=54 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=app_positive_control
+    10.670s | trial=01 | NATIVE_OUT       | id=53 EM_SETSEL origin=app_positive_control after=(4, 4) changed=True
+    10.671s | trial=01 | CONTROL_DONE     | selection=(4, 4)
+    10.671s | trial=01 | NATIVE_IN        | id=55 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x8 origin=unclassified
+    10.681s | trial=01 | NATIVE_IN        | id=56 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    10.682s | trial=01 | NATIVE_IN        | id=57 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    10.682s | trial=01 | NATIVE_IN        | id=58 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    10.682s | trial=01 | NATIVE_IN        | id=59 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    10.682s | trial=01 | NATIVE_IN        | id=60 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    10.781s | trial=01 | NATIVE_IN        | id=61 WM_KEYUP (0x0101) wParam=0x75 lParam=0xc0400001 origin=unclassified
+    16.868s | trial=01 | NATIVE_IN        | id=62 WM_SYSKEYDOWN (0x0104) wParam=0x12 lParam=0x20380001 origin=unclassified
+    17.159s | trial=01 | NATIVE_IN        | id=63 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0 origin=unclassified
+    17.159s | trial=01 | FOCUS_LOST       | 
+    17.186s | trial=01 | NATIVE_IN        | id=64 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x8 origin=unclassified
+    70.127s | trial=01 | NATIVE_IN        | id=65 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0 origin=unclassified
+    70.127s | trial=01 | FOCUS_GAINED     | selection=(4, 4)
+    70.128s | trial=01 | NATIVE_IN        | id=66 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    70.129s | trial=01 | NATIVE_IN        | id=67 WM_GETOBJECT (0x003D) wParam=0x23dbe104 lParam=-0x19 origin=unclassified
+    70.132s | trial=01 | NATIVE_IN        | id=68 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    70.135s | trial=01 | NATIVE_IN        | id=69 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffffc origin=unclassified
+    70.135s | trial=01 | NATIVE_IN        | id=70 WM_GETOBJECT (0x003D) wParam=0x23dbe105 lParam=-0x19 origin=unclassified
+    70.136s | trial=01 | NATIVE_IN        | id=71 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x4 origin=unclassified
+    70.140s | trial=01 | NATIVE_IN        | id=72 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=0x0 origin=unclassified
+    70.140s | trial=01 | NATIVE_IN        | id=73 WM_GETOBJECT (0x003D) wParam=0x0 lParam=-0xc origin=unclassified
+    70.171s | trial=01 | NATIVE_IN        | id=74 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    70.173s | trial=01 | NATIVE_IN        | id=75 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    70.174s | trial=01 | NATIVE_IN        | id=76 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    70.175s | trial=01 | NATIVE_IN        | id=77 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    70.184s | trial=01 | NATIVE_IN        | id=78 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    70.198s | trial=01 | NATIVE_IN        | id=79 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    70.245s | trial=01 | NATIVE_IN        | id=80 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    70.261s | trial=01 | NATIVE_IN        | id=81 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    70.308s | trial=01 | NATIVE_IN        | id=82 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    70.329s | trial=01 | NATIVE_IN        | id=83 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    72.539s | trial=01 | NATIVE_IN        | id=84 WM_KEYDOWN (0x0100) wParam=0x76 lParam=0x410001 origin=unclassified
+    72.539s | trial=01 | NATIVE_IN        | id=85 EM_SETSEL (0x00B1) wParam=0x1 lParam=0x1 origin=app_reset requested=(1, 1) before=(4, 4)
+    72.546s | trial=01 | NATIVE_IN        | id=86 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=app_reset
+    72.546s | trial=01 | NATIVE_OUT       | id=85 EM_SETSEL origin=app_reset after=(1, 1) changed=True
+    72.546s | trial=01 | NATIVE_IN        | id=87 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=app_reset
+    72.546s | trial=01 | RESET            | selection=(1, 1)
+    72.546s | trial=01 | NATIVE_IN        | id=88 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x8 origin=unclassified
+    72.565s | trial=01 | NATIVE_IN        | id=89 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    72.565s | trial=01 | NATIVE_IN        | id=90 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    72.566s | trial=01 | NATIVE_IN        | id=91 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    72.566s | trial=01 | NATIVE_IN        | id=92 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    72.566s | trial=01 | NATIVE_IN        | id=93 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    72.672s | trial=01 | NATIVE_IN        | id=94 WM_KEYUP (0x0101) wParam=0x76 lParam=0xc0410001 origin=unclassified
+    79.701s | trial=01 | NATIVE_IN        | id=95 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001 origin=unclassified
+    79.702s | trial=02 | TRIAL_MARKER     | selection=(1, 1)
+    79.854s | trial=02 | NATIVE_IN        | id=96 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001 origin=unclassified
+    85.542s | trial=02 | NATIVE_IN        | id=97 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    85.565s | trial=02 | NATIVE_IN        | id=98 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xd origin=unclassified
+    85.566s | trial=02 | NATIVE_IN        | id=99 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    85.566s | trial=02 | NATIVE_IN        | id=100 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xd origin=unclassified
+    85.570s | trial=02 | NATIVE_IN        | id=101 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    85.571s | trial=02 | NATIVE_IN        | id=102 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    85.573s | trial=02 | NATIVE_IN        | id=103 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x8 origin=unclassified
+    85.590s | trial=02 | NATIVE_IN        | id=104 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    87.272s | trial=02 | NATIVE_IN        | id=105 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    87.276s | trial=02 | NATIVE_IN        | id=106 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xd origin=unclassified
+    87.277s | trial=02 | NATIVE_IN        | id=107 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    87.277s | trial=02 | NATIVE_IN        | id=108 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xd origin=unclassified
+    87.293s | trial=02 | NATIVE_IN        | id=109 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    89.123s | trial=02 | NATIVE_IN        | id=110 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    89.125s | trial=02 | NATIVE_IN        | id=111 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xd origin=unclassified
+    89.126s | trial=02 | NATIVE_IN        | id=112 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    89.126s | trial=02 | NATIVE_IN        | id=113 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xd origin=unclassified
+    89.134s | trial=02 | NATIVE_IN        | id=114 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    91.264s | trial=02 | NATIVE_IN        | id=115 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    91.265s | trial=02 | NATIVE_IN        | id=116 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xd origin=unclassified
+    91.266s | trial=02 | NATIVE_IN        | id=117 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    91.267s | trial=02 | NATIVE_IN        | id=118 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xd origin=unclassified
+    91.274s | trial=02 | NATIVE_IN        | id=119 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    93.746s | trial=02 | NATIVE_IN        | id=120 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    93.748s | trial=02 | NATIVE_IN        | id=121 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xd origin=unclassified
+    93.748s | trial=02 | NATIVE_IN        | id=122 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+    93.749s | trial=02 | NATIVE_IN        | id=123 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xd origin=unclassified
+    93.758s | trial=02 | NATIVE_IN        | id=124 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+    96.049s | trial=02 | NATIVE_IN        | id=125 WM_SYSKEYDOWN (0x0104) wParam=0x12 lParam=0x20380001 origin=unclassified
+    96.169s | trial=02 | NATIVE_IN        | id=126 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0 origin=unclassified
+    96.169s | trial=02 | FOCUS_LOST       | 
+    96.189s | trial=02 | NATIVE_IN        | id=127 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x8 origin=unclassified
+   113.482s | trial=02 | NATIVE_IN        | id=128 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0 origin=unclassified
+   113.482s | trial=02 | FOCUS_GAINED     | selection=(1, 1)
+   113.483s | trial=02 | NATIVE_IN        | id=129 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   113.488s | trial=02 | NATIVE_IN        | id=130 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   113.488s | trial=02 | NATIVE_IN        | id=131 WM_GETOBJECT (0x003D) wParam=0x3dc6b748 lParam=-0x19 origin=unclassified
+   113.489s | trial=02 | NATIVE_IN        | id=132 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffffc origin=unclassified
+   113.489s | trial=02 | NATIVE_IN        | id=133 WM_GETOBJECT (0x003D) wParam=0x3dc6b749 lParam=-0x19 origin=unclassified
+   113.518s | trial=02 | NATIVE_IN        | id=134 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x4 origin=unclassified
+   113.522s | trial=02 | NATIVE_IN        | id=135 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=0x0 origin=unclassified
+   113.522s | trial=02 | NATIVE_IN        | id=136 WM_GETOBJECT (0x003D) wParam=0x0 lParam=-0xc origin=unclassified
+   113.529s | trial=02 | NATIVE_IN        | id=137 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   113.532s | trial=02 | NATIVE_IN        | id=138 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   113.533s | trial=02 | NATIVE_IN        | id=139 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   113.534s | trial=02 | NATIVE_IN        | id=140 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   113.543s | trial=02 | NATIVE_IN        | id=141 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   113.559s | trial=02 | NATIVE_IN        | id=142 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   113.611s | trial=02 | NATIVE_IN        | id=143 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   113.627s | trial=02 | NATIVE_IN        | id=144 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   113.670s | trial=02 | NATIVE_IN        | id=145 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   113.681s | trial=02 | NATIVE_IN        | id=146 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   119.490s | trial=02 | NATIVE_IN        | id=147 WM_KEYDOWN (0x0100) wParam=0x76 lParam=0x410001 origin=unclassified
+   119.490s | trial=02 | NATIVE_IN        | id=148 EM_SETSEL (0x00B1) wParam=0x1 lParam=0x1 origin=app_reset requested=(1, 1) before=(1, 1)
+   119.491s | trial=02 | NATIVE_OUT       | id=148 EM_SETSEL origin=app_reset after=(1, 1) changed=False
+   119.491s | trial=02 | NATIVE_IN        | id=149 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=app_reset
+   119.491s | trial=02 | RESET            | selection=(1, 1)
+   119.628s | trial=02 | NATIVE_IN        | id=150 WM_KEYUP (0x0101) wParam=0x76 lParam=0xc0410001 origin=unclassified
+   121.473s | trial=02 | NATIVE_IN        | id=151 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001 origin=unclassified
+   121.473s | trial=03 | TRIAL_MARKER     | selection=(1, 1)
+   121.578s | trial=03 | NATIVE_IN        | id=152 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001 origin=unclassified
+   126.292s | trial=03 | NATIVE_IN        | id=153 EM_SETSEL (0x00B1) wParam=0x4 lParam=0x4 origin=unclassified requested=(4, 4) before=(1, 1)
+   126.294s | trial=03 | NATIVE_IN        | id=154 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   126.294s | trial=03 | NATIVE_OUT       | id=153 EM_SETSEL origin=unclassified after=(4, 4) changed=True
+   126.294s | trial=03 | NATIVE_IN        | id=155 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=unclassified
+   126.316s | trial=03 | SELECTION_CHANGE | old=(1, 1) new=(4, 4)
+   126.316s | trial=03 | NATIVE_IN        | id=156 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   126.316s | trial=03 | NATIVE_IN        | id=157 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   126.316s | trial=03 | NATIVE_IN        | id=158 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   126.317s | trial=03 | NATIVE_IN        | id=159 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   126.317s | trial=03 | NATIVE_IN        | id=160 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   129.176s | trial=03 | NATIVE_IN        | id=161 EM_SETSEL (0x00B1) wParam=0x9 lParam=0x9 origin=unclassified requested=(9, 9) before=(4, 4)
+   129.177s | trial=03 | NATIVE_IN        | id=162 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   129.177s | trial=03 | NATIVE_OUT       | id=161 EM_SETSEL origin=unclassified after=(9, 9) changed=True
+   129.177s | trial=03 | NATIVE_IN        | id=163 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=unclassified
+   129.182s | trial=03 | SELECTION_CHANGE | old=(4, 4) new=(9, 9)
+   129.182s | trial=03 | NATIVE_IN        | id=164 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   129.183s | trial=03 | NATIVE_IN        | id=165 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   129.183s | trial=03 | NATIVE_IN        | id=166 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   129.183s | trial=03 | NATIVE_IN        | id=167 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   129.183s | trial=03 | NATIVE_IN        | id=168 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   131.452s | trial=03 | NATIVE_IN        | id=169 EM_SETSEL (0x00B1) wParam=0x11 lParam=0x11 origin=unclassified requested=(17, 17) before=(9, 9)
+   131.454s | trial=03 | NATIVE_IN        | id=170 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   131.454s | trial=03 | NATIVE_OUT       | id=169 EM_SETSEL origin=unclassified after=(17, 17) changed=True
+   131.454s | trial=03 | NATIVE_IN        | id=171 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=unclassified
+   131.469s | trial=03 | NATIVE_IN        | id=172 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   131.469s | trial=03 | NATIVE_IN        | id=173 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   131.469s | trial=03 | NATIVE_IN        | id=174 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   131.469s | trial=03 | NATIVE_IN        | id=175 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   131.470s | trial=03 | NATIVE_IN        | id=176 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   131.496s | trial=03 | SELECTION_CHANGE | old=(9, 9) new=(17, 17)
+   134.109s | trial=03 | NATIVE_IN        | id=177 EM_SETSEL (0x00B1) wParam=0x0 lParam=0x0 origin=unclassified requested=(0, 0) before=(17, 17)
+   134.110s | trial=03 | NATIVE_IN        | id=178 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   134.111s | trial=03 | NATIVE_OUT       | id=177 EM_SETSEL origin=unclassified after=(0, 0) changed=True
+   134.111s | trial=03 | NATIVE_IN        | id=179 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=unclassified
+   134.121s | trial=03 | SELECTION_CHANGE | old=(17, 17) new=(0, 0)
+   134.123s | trial=03 | NATIVE_IN        | id=180 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   134.124s | trial=03 | NATIVE_IN        | id=181 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   134.125s | trial=03 | NATIVE_IN        | id=182 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   134.126s | trial=03 | NATIVE_IN        | id=183 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   134.127s | trial=03 | NATIVE_IN        | id=184 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   136.026s | trial=03 | NATIVE_IN        | id=185 WM_SYSKEYDOWN (0x0104) wParam=0x12 lParam=0x20380001 origin=unclassified
+   136.104s | trial=03 | NATIVE_IN        | id=186 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0 origin=unclassified
+   136.104s | trial=03 | FOCUS_LOST       | 
+   136.121s | trial=03 | NATIVE_IN        | id=187 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x8 origin=unclassified
+   150.098s | trial=03 | NATIVE_IN        | id=188 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0 origin=unclassified
+   150.098s | trial=03 | FOCUS_GAINED     | selection=(0, 0)
+   150.098s | trial=03 | NATIVE_IN        | id=189 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   150.104s | trial=03 | NATIVE_IN        | id=190 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   150.104s | trial=03 | NATIVE_IN        | id=191 WM_GETOBJECT (0x003D) wParam=0x558af6f0 lParam=-0x19 origin=unclassified
+   150.104s | trial=03 | NATIVE_IN        | id=192 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x4 origin=unclassified
+   150.104s | trial=03 | NATIVE_IN        | id=193 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffffc origin=unclassified
+   150.105s | trial=03 | NATIVE_IN        | id=194 WM_GETOBJECT (0x003D) wParam=0x558af6f1 lParam=-0x19 origin=unclassified
+   150.109s | trial=03 | NATIVE_IN        | id=195 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x8 origin=unclassified
+   150.110s | trial=03 | NATIVE_IN        | id=196 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=0x0 origin=unclassified
+   150.110s | trial=03 | NATIVE_IN        | id=197 WM_GETOBJECT (0x003D) wParam=0x0 lParam=-0xc origin=unclassified
+   150.143s | trial=03 | NATIVE_IN        | id=198 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   150.145s | trial=03 | NATIVE_IN        | id=199 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   150.146s | trial=03 | NATIVE_IN        | id=200 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   150.147s | trial=03 | NATIVE_IN        | id=201 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   150.168s | trial=03 | NATIVE_IN        | id=202 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   150.183s | trial=03 | NATIVE_IN        | id=203 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   150.230s | trial=03 | NATIVE_IN        | id=204 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   150.244s | trial=03 | NATIVE_IN        | id=205 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   150.291s | trial=03 | NATIVE_IN        | id=206 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   150.306s | trial=03 | NATIVE_IN        | id=207 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   154.471s | trial=03 | NATIVE_IN        | id=208 WM_KEYDOWN (0x0100) wParam=0x76 lParam=0x410001 origin=unclassified
+   154.472s | trial=03 | NATIVE_IN        | id=209 EM_SETSEL (0x00B1) wParam=0x1 lParam=0x1 origin=app_reset requested=(1, 1) before=(0, 0)
+   154.473s | trial=03 | NATIVE_IN        | id=210 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=app_reset
+   154.473s | trial=03 | NATIVE_OUT       | id=209 EM_SETSEL origin=app_reset after=(1, 1) changed=True
+   154.473s | trial=03 | NATIVE_IN        | id=211 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=app_reset
+   154.473s | trial=03 | RESET            | selection=(1, 1)
+   154.497s | trial=03 | NATIVE_IN        | id=212 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   154.497s | trial=03 | NATIVE_IN        | id=213 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   154.497s | trial=03 | NATIVE_IN        | id=214 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   154.498s | trial=03 | NATIVE_IN        | id=215 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   154.498s | trial=03 | NATIVE_IN        | id=216 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   154.585s | trial=03 | NATIVE_IN        | id=217 WM_KEYUP (0x0101) wParam=0x76 lParam=0xc0410001 origin=unclassified
+   156.416s | trial=03 | NATIVE_IN        | id=218 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001 origin=unclassified
+   156.416s | trial=04 | TRIAL_MARKER     | selection=(1, 1)
+   156.512s | trial=04 | NATIVE_IN        | id=219 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001 origin=unclassified
+   166.861s | trial=04 | NATIVE_IN        | id=220 EM_SETSEL (0x00B1) wParam=0x4 lParam=0x4 origin=unclassified requested=(4, 4) before=(1, 1)
+   166.862s | trial=04 | NATIVE_IN        | id=221 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   166.862s | trial=04 | NATIVE_OUT       | id=220 EM_SETSEL origin=unclassified after=(4, 4) changed=True
+   166.863s | trial=04 | NATIVE_IN        | id=222 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=unclassified
+   166.876s | trial=04 | SELECTION_CHANGE | old=(1, 1) new=(4, 4)
+   166.876s | trial=04 | NATIVE_IN        | id=223 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   166.876s | trial=04 | NATIVE_IN        | id=224 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   166.877s | trial=04 | NATIVE_IN        | id=225 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   166.877s | trial=04 | NATIVE_IN        | id=226 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   166.877s | trial=04 | NATIVE_IN        | id=227 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   168.187s | trial=04 | NATIVE_IN        | id=228 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   168.201s | trial=04 | NATIVE_IN        | id=229 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0x28 origin=unclassified
+   168.201s | trial=04 | NATIVE_IN        | id=230 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   168.202s | trial=04 | NATIVE_IN        | id=231 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0x28 origin=unclassified
+   168.203s | trial=04 | NATIVE_IN        | id=232 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   168.217s | trial=04 | NATIVE_IN        | id=233 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   168.217s | trial=04 | NATIVE_IN        | id=234 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   168.231s | trial=04 | NATIVE_IN        | id=235 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   169.638s | trial=04 | NATIVE_IN        | id=236 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   169.639s | trial=04 | NATIVE_IN        | id=237 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0x28 origin=unclassified
+   169.640s | trial=04 | NATIVE_IN        | id=238 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   169.641s | trial=04 | NATIVE_IN        | id=239 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0x28 origin=unclassified
+   169.655s | trial=04 | NATIVE_IN        | id=240 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   176.742s | trial=04 | NATIVE_IN        | id=241 EM_SETSEL (0x00B1) wParam=0x9 lParam=0x9 origin=unclassified requested=(9, 9) before=(4, 4)
+   176.744s | trial=04 | NATIVE_IN        | id=242 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   176.744s | trial=04 | NATIVE_OUT       | id=241 EM_SETSEL origin=unclassified after=(9, 9) changed=True
+   176.744s | trial=04 | SELECTION_CHANGE | old=(4, 4) new=(9, 9)
+   176.744s | trial=04 | NATIVE_IN        | id=243 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=unclassified
+   176.760s | trial=04 | NATIVE_IN        | id=244 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   176.761s | trial=04 | NATIVE_IN        | id=245 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   176.761s | trial=04 | NATIVE_IN        | id=246 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   176.761s | trial=04 | NATIVE_IN        | id=247 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   176.761s | trial=04 | NATIVE_IN        | id=248 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   178.375s | trial=04 | NATIVE_IN        | id=249 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   178.377s | trial=04 | NATIVE_IN        | id=250 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0x55 origin=unclassified
+   178.378s | trial=04 | NATIVE_IN        | id=251 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   178.378s | trial=04 | NATIVE_IN        | id=252 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0x55 origin=unclassified
+   178.384s | trial=04 | NATIVE_IN        | id=253 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   180.002s | trial=04 | NATIVE_IN        | id=254 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   180.004s | trial=04 | NATIVE_IN        | id=255 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0x55 origin=unclassified
+   180.005s | trial=04 | NATIVE_IN        | id=256 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   180.005s | trial=04 | NATIVE_IN        | id=257 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0x55 origin=unclassified
+   180.010s | trial=04 | NATIVE_IN        | id=258 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   181.319s | trial=04 | NATIVE_IN        | id=259 WM_SYSKEYDOWN (0x0104) wParam=0x12 lParam=0x20380001 origin=unclassified
+   181.359s | trial=04 | NATIVE_IN        | id=260 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0 origin=unclassified
+   181.359s | trial=04 | FOCUS_LOST       | 
+   181.370s | trial=04 | NATIVE_IN        | id=261 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x8 origin=unclassified
+   206.565s | trial=04 | NATIVE_IN        | id=262 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0 origin=unclassified
+   206.565s | trial=04 | FOCUS_GAINED     | selection=(9, 9)
+   206.566s | trial=04 | NATIVE_IN        | id=263 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   206.571s | trial=04 | NATIVE_IN        | id=264 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   206.571s | trial=04 | NATIVE_IN        | id=265 WM_GETOBJECT (0x003D) wParam=0x7586301d lParam=-0x19 origin=unclassified
+   206.571s | trial=04 | NATIVE_IN        | id=266 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffffc origin=unclassified
+   206.571s | trial=04 | NATIVE_IN        | id=267 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x4 origin=unclassified
+   206.571s | trial=04 | NATIVE_IN        | id=268 WM_GETOBJECT (0x003D) wParam=0x7586301e lParam=-0x19 origin=unclassified
+   206.573s | trial=04 | NATIVE_IN        | id=269 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=-0x8 origin=unclassified
+   206.576s | trial=04 | NATIVE_IN        | id=270 WM_GETOBJECT (0x003D) wParam=0x2b98 lParam=0x0 origin=unclassified
+   206.577s | trial=04 | NATIVE_IN        | id=271 WM_GETOBJECT (0x003D) wParam=0x0 lParam=-0xc origin=unclassified
+   206.611s | trial=04 | NATIVE_IN        | id=272 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   206.614s | trial=04 | NATIVE_IN        | id=273 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   206.615s | trial=04 | NATIVE_IN        | id=274 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   206.616s | trial=04 | NATIVE_IN        | id=275 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   206.620s | trial=04 | NATIVE_IN        | id=276 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   206.634s | trial=04 | NATIVE_IN        | id=277 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   206.684s | trial=04 | NATIVE_IN        | id=278 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   206.697s | trial=04 | NATIVE_IN        | id=279 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   206.751s | trial=04 | NATIVE_IN        | id=280 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   206.759s | trial=04 | NATIVE_IN        | id=281 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   208.761s | trial=04 | NATIVE_IN        | id=282 WM_KEYDOWN (0x0100) wParam=0x76 lParam=0x410001 origin=unclassified
+   208.762s | trial=04 | NATIVE_IN        | id=283 EM_SETSEL (0x00B1) wParam=0x1 lParam=0x1 origin=app_reset requested=(1, 1) before=(9, 9)
+   208.764s | trial=04 | NATIVE_IN        | id=284 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=app_reset
+   208.765s | trial=04 | NATIVE_OUT       | id=283 EM_SETSEL origin=app_reset after=(1, 1) changed=True
+   208.765s | trial=04 | NATIVE_IN        | id=285 EM_SCROLLCARET (0x00B7) wParam=0x0 lParam=0x0 origin=app_reset
+   208.765s | trial=04 | RESET            | selection=(1, 1)
+   208.795s | trial=04 | NATIVE_IN        | id=286 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   208.796s | trial=04 | NATIVE_IN        | id=287 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   208.796s | trial=04 | NATIVE_IN        | id=288 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   208.796s | trial=04 | NATIVE_IN        | id=289 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   208.796s | trial=04 | NATIVE_IN        | id=290 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   208.881s | trial=04 | NATIVE_IN        | id=291 WM_KEYUP (0x0101) wParam=0x76 lParam=0xc0410001 origin=unclassified
+   210.142s | trial=04 | NATIVE_IN        | id=292 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001 origin=unclassified
+   210.142s | trial=05 | TRIAL_MARKER     | selection=(1, 1)
+   210.247s | trial=05 | NATIVE_IN        | id=293 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001 origin=unclassified
+   211.215s | trial=05 | NATIVE_IN        | id=294 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.219s | trial=05 | NATIVE_IN        | id=295 WM_KEYDOWN (0x0100) wParam=0x27 lParam=0x14d0001 origin=unclassified
+   211.222s | trial=05 | NATIVE_IN        | id=296 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   211.223s | trial=05 | NATIVE_IN        | id=297 WM_KEYUP (0x0101) wParam=0x27 lParam=0xc14d0001 origin=unclassified
+   211.237s | trial=05 | NATIVE_IN        | id=298 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.243s | trial=05 | SELECTION_CHANGE | old=(1, 1) new=(2, 2)
+   211.244s | trial=05 | NATIVE_IN        | id=299 EM_GETSEL (0x00B0) wParam=0x2de65ee720 lParam=0x2de65ee724 origin=unclassified
+   211.245s | trial=05 | NATIVE_IN        | id=300 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.246s | trial=05 | NATIVE_IN        | id=301 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.246s | trial=05 | NATIVE_IN        | id=302 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.246s | trial=05 | NATIVE_IN        | id=303 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.572s | trial=05 | NATIVE_IN        | id=304 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.572s | trial=05 | NATIVE_IN        | id=305 WM_KEYDOWN (0x0100) wParam=0x27 lParam=0x14d0001 origin=unclassified
+   211.573s | trial=05 | NATIVE_IN        | id=306 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   211.573s | trial=05 | NATIVE_IN        | id=307 WM_KEYUP (0x0101) wParam=0x27 lParam=0xc14d0001 origin=unclassified
+   211.596s | trial=05 | NATIVE_IN        | id=308 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.603s | trial=05 | NATIVE_IN        | id=309 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.604s | trial=05 | NATIVE_IN        | id=310 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.605s | trial=05 | NATIVE_IN        | id=311 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.605s | trial=05 | NATIVE_IN        | id=312 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.606s | trial=05 | NATIVE_IN        | id=313 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.620s | trial=05 | SELECTION_CHANGE | old=(2, 2) new=(3, 3)
+   211.923s | trial=05 | NATIVE_IN        | id=314 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.924s | trial=05 | NATIVE_IN        | id=315 WM_KEYDOWN (0x0100) wParam=0x27 lParam=0x14d0001 origin=unclassified
+   211.924s | trial=05 | NATIVE_IN        | id=316 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   211.924s | trial=05 | NATIVE_IN        | id=317 WM_KEYUP (0x0101) wParam=0x27 lParam=0xc14d0001 origin=unclassified
+   211.937s | trial=05 | SELECTION_CHANGE | old=(3, 3) new=(4, 4)
+   211.939s | trial=05 | NATIVE_IN        | id=318 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.945s | trial=05 | NATIVE_IN        | id=319 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.946s | trial=05 | NATIVE_IN        | id=320 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.947s | trial=05 | NATIVE_IN        | id=321 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.947s | trial=05 | NATIVE_IN        | id=322 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   211.948s | trial=05 | NATIVE_IN        | id=323 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   212.725s | trial=05 | NATIVE_IN        | id=324 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   212.725s | trial=05 | NATIVE_IN        | id=325 WM_KEYDOWN (0x0100) wParam=0x25 lParam=0x14b0001 origin=unclassified
+   212.726s | trial=05 | NATIVE_IN        | id=326 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   212.726s | trial=05 | NATIVE_IN        | id=327 WM_KEYUP (0x0101) wParam=0x25 lParam=0xc14b0001 origin=unclassified
+   212.735s | trial=05 | NATIVE_IN        | id=328 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   212.742s | trial=05 | NATIVE_IN        | id=329 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   212.743s | trial=05 | NATIVE_IN        | id=330 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   212.743s | trial=05 | NATIVE_IN        | id=331 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   212.744s | trial=05 | NATIVE_IN        | id=332 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   212.744s | trial=05 | SELECTION_CHANGE | old=(4, 4) new=(3, 3)
+   212.744s | trial=05 | NATIVE_IN        | id=333 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.094s | trial=05 | NATIVE_IN        | id=334 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.095s | trial=05 | NATIVE_IN        | id=335 WM_KEYDOWN (0x0100) wParam=0x25 lParam=0x14b0001 origin=unclassified
+   213.096s | trial=05 | NATIVE_IN        | id=336 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   213.096s | trial=05 | NATIVE_IN        | id=337 WM_KEYUP (0x0101) wParam=0x25 lParam=0xc14b0001 origin=unclassified
+   213.108s | trial=05 | NATIVE_IN        | id=338 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.121s | trial=05 | SELECTION_CHANGE | old=(3, 3) new=(2, 2)
+   213.134s | trial=05 | NATIVE_IN        | id=339 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.136s | trial=05 | NATIVE_IN        | id=340 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.137s | trial=05 | NATIVE_IN        | id=341 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.137s | trial=05 | NATIVE_IN        | id=342 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.137s | trial=05 | NATIVE_IN        | id=343 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.478s | trial=05 | NATIVE_IN        | id=344 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.479s | trial=05 | NATIVE_IN        | id=345 WM_KEYDOWN (0x0100) wParam=0x25 lParam=0x14b0001 origin=unclassified
+   213.479s | trial=05 | NATIVE_IN        | id=346 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   213.480s | trial=05 | NATIVE_IN        | id=347 WM_KEYUP (0x0101) wParam=0x25 lParam=0xc14b0001 origin=unclassified
+   213.501s | trial=05 | SELECTION_CHANGE | old=(2, 2) new=(1, 1)
+   213.502s | trial=05 | NATIVE_IN        | id=348 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.513s | trial=05 | NATIVE_IN        | id=349 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.515s | trial=05 | NATIVE_IN        | id=350 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.515s | trial=05 | NATIVE_IN        | id=351 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.515s | trial=05 | NATIVE_IN        | id=352 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   213.515s | trial=05 | NATIVE_IN        | id=353 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   215.561s | trial=05 | NATIVE_IN        | id=354 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   215.562s | trial=05 | NATIVE_IN        | id=355 WM_KEYDOWN (0x0100) wParam=0x24 lParam=0x1470001 origin=unclassified
+   215.562s | trial=05 | NATIVE_IN        | id=356 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   215.562s | trial=05 | NATIVE_IN        | id=357 WM_KEYUP (0x0101) wParam=0x24 lParam=0xc1470001 origin=unclassified
+   215.586s | trial=05 | NATIVE_IN        | id=358 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   215.594s | trial=05 | NATIVE_IN        | id=359 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   215.595s | trial=05 | NATIVE_IN        | id=360 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   215.596s | trial=05 | NATIVE_IN        | id=361 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   215.596s | trial=05 | NATIVE_IN        | id=362 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   215.596s | trial=05 | NATIVE_IN        | id=363 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   215.621s | trial=05 | SELECTION_CHANGE | old=(1, 1) new=(0, 0)
+   216.215s | trial=05 | NATIVE_IN        | id=364 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   216.216s | trial=05 | NATIVE_IN        | id=365 WM_KEYDOWN (0x0100) wParam=0x23 lParam=0x14f0001 origin=unclassified
+   216.216s | trial=05 | NATIVE_IN        | id=366 WM_GETOBJECT (0x003D) wParam=0xffffffff lParam=0xfffffff8 origin=unclassified
+   216.217s | trial=05 | NATIVE_IN        | id=367 WM_KEYUP (0x0101) wParam=0x23 lParam=0xc14f0001 origin=unclassified
+   216.226s | trial=05 | NATIVE_IN        | id=368 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   216.232s | trial=05 | NATIVE_IN        | id=369 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   216.234s | trial=05 | NATIVE_IN        | id=370 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   216.234s | trial=05 | NATIVE_IN        | id=371 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   216.235s | trial=05 | NATIVE_IN        | id=372 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   216.235s | trial=05 | NATIVE_IN        | id=373 EM_GETSEL (0x00B0) wParam=0x2de65ee540 lParam=0x2de65ee544 origin=unclassified
+   216.245s | trial=05 | SELECTION_CHANGE | old=(0, 0) new=(18, 18)
+   218.770s | trial=05 | NATIVE_IN        | id=374 WM_KEYDOWN (0x0100) wParam=0x1b lParam=0x10001 origin=unclassified
+   218.773s | trial=05 | CLOSING          | 

@@ -16,16 +16,19 @@ i = 0
 def update(event):
     global i
 
-    cells = [
-        255 if (j + i) % 2 == 0 else 0
-        for j in range(display_length)
-    ]
+    cells = [1] * display_length
+    cells[i % display_length] = 255
+
     text = "".join(chr(0x2800 + cell) for cell in cells)
 
+    # Append two helper cells.
+    text += "\u2800\u2800"
+
     tc.SetValue(text)
-    tc.SetInsertionPoint(1 + i % 2)
+    tc.SetInsertionPoint(display_length + i % 2)
 
     i += 1
+
 timer = wx.Timer(frm)
 frm.Bind(wx.EVT_TIMER, update, timer)
 timer.Start(100)
