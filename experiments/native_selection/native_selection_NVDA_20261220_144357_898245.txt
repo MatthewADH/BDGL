@@ -1,0 +1,1180 @@
+000001 |       10.264 ms | trial=- | phase=startup | call=- | START | reader='NVDA' cells=18 editable=False settle_ms=250 wx='4.3.2 msw (phoenix) wxWidgets 3.3.4' python=3.10.6 pointer_bits=64 trials=21
+000002 |       66.393 ms | trial=- | phase=startup | call=- | NATIVE | WM_SETFOCUS send_flags=0x00
+000003 |      111.764 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000004 |      112.371 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000005 |      112.776 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000006 |      113.159 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000007 |      113.369 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000008 |      113.495 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000009 |      115.335 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000010 |      115.893 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000011 |      117.078 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000012 |      117.362 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000013 |      118.121 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000014 |      118.388 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000015 |      118.611 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000016 |      118.872 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000017 |      119.179 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000018 |      119.554 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000019 |      119.692 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000020 |      158.617 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000021 |      213.546 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000022 |      276.611 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000023 |    14050.285 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000024 |    14051.297 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYDOWN send_flags=0x00 wparam=0x28
+000025 |    14052.094 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYUP send_flags=0x00 wparam=0x28
+000026 |    14062.234 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000027 |    14062.661 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000028 |    14063.119 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000029 |    14063.254 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000030 |    14070.555 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000031 |    14071.863 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000032 |    14072.478 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000033 |    14072.706 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000034 |    14072.880 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000035 |    14073.227 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000036 |    14073.661 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000037 |    14073.775 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000038 |    14411.695 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000039 |    14412.607 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYDOWN send_flags=0x00 wparam=0x26
+000040 |    14413.378 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYUP send_flags=0x00 wparam=0x26
+000041 |    14432.597 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000042 |    14433.083 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000043 |    14433.650 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000044 |    14433.789 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000045 |    14439.977 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000046 |    14441.131 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000047 |    14441.725 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000048 |    14441.949 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000049 |    14442.167 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000050 |    14442.589 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000051 |    14443.105 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000052 |    14443.213 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000053 |    15073.890 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000054 |    15074.840 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYDOWN send_flags=0x00 wparam=0x27
+000055 |    15075.589 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYUP send_flags=0x00 wparam=0x27
+000056 |    15086.726 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000057 |    15087.186 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000058 |    15087.592 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000059 |    15087.726 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000060 |    15093.527 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000061 |    15094.547 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000062 |    15094.974 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000063 |    15095.236 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000064 |    15095.429 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000065 |    15095.737 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000066 |    15096.102 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000067 |    15096.219 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000068 |    15782.878 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000069 |    15784.123 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYDOWN send_flags=0x00 wparam=0x25
+000070 |    15784.770 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYUP send_flags=0x00 wparam=0x25
+000071 |    15801.449 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000072 |    15802.279 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000073 |    15802.906 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000074 |    15803.042 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000075 |    15808.492 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000076 |    15809.831 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000077 |    15810.109 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000078 |    15810.305 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000079 |    15810.707 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000080 |    15811.057 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000081 |    15811.545 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000082 |    15811.667 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000083 |    16183.445 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000084 |    16184.698 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYDOWN send_flags=0x00 wparam=0x25
+000085 |    16184.835 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYUP send_flags=0x00 wparam=0x25
+000086 |    16208.283 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000087 |    16223.848 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000088 |    16239.428 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000089 |    16255.413 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000090 |    16270.944 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000091 |    16285.989 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000092 |    16301.219 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000093 |    16317.484 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000094 |    16332.841 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000095 |    16347.731 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000096 |    16364.548 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000097 |    16367.150 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000098 |    16369.630 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000099 |    16370.331 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000100 |    16378.981 ms | trial=- | phase=startup | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000101 |    16380.733 ms | trial=- | phase=startup | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000102 |    20354.606 ms | trial=- | phase=startup | call=- | NATIVE | WM_KEYUP send_flags=0x00 wparam=0x74
+000103 |    20510.258 ms | trial=01_ChangeValue_changed_from_0 | phase=setup | call=- | TRIAL_BEGIN | initial_position=0
+000104 |    20510.581 ms | trial=01_ChangeValue_changed_from_0 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000105 |    20510.890 ms | trial=01_ChangeValue_changed_from_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000106 |    20511.188 ms | trial=01_ChangeValue_changed_from_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000107 |    20511.480 ms | trial=01_ChangeValue_changed_from_0 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000108 |    20511.653 ms | trial=01_ChangeValue_changed_from_0 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=0
+000109 |    20511.897 ms | trial=01_ChangeValue_changed_from_0 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000110 |    20512.166 ms | trial=01_ChangeValue_changed_from_0 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000111 |    20758.573 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000112 |    20759.003 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000113 |    20759.328 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000114 |    20759.612 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000115 |    20759.850 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_before | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000116 |    20760.034 ms | trial=01_ChangeValue_changed_from_0 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+28FF
+000117 |    20760.275 ms | trial=01_ChangeValue_changed_from_0 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000118 |    20760.530 ms | trial=01_ChangeValue_changed_from_0 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000119 |    20760.792 ms | trial=01_ChangeValue_changed_from_0 | phase=operation | call=ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000120 |    20761.816 ms | trial=01_ChangeValue_changed_from_0 | phase=operation | call=ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000121 |    20762.179 ms | trial=01_ChangeValue_changed_from_0 | phase=operation | call=ChangeValue | CALL_END | 
+000122 |    20762.444 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000123 |    20762.713 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000124 |    20762.981 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000125 |    20763.233 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000126 |    20763.322 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_immediate_after | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=changed
+000127 |    20776.877 ms | trial=01_ChangeValue_changed_from_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000128 |    21012.459 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000129 |    21012.833 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000130 |    21013.020 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000131 |    21013.162 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000132 |    21013.285 ms | trial=01_ChangeValue_changed_from_0 | phase=snapshot_after_settle | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=changed
+000133 |    21013.387 ms | trial=01_ChangeValue_changed_from_0 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=1 requests_start_end_flags=[(0, 0, 0)]
+000134 |    21013.467 ms | trial=01_ChangeValue_changed_from_0 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000135 |    21013.535 ms | trial=01_ChangeValue_changed_from_0 | phase=summary | call=- | TRIAL_END | 
+000136 |    21259.268 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=- | TRIAL_BEGIN | initial_position=0
+000137 |    21259.579 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000138 |    21259.876 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000139 |    21260.159 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000140 |    21260.436 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000141 |    21261.977 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=setup.ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000142 |    21263.065 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000143 |    21263.317 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=0
+000144 |    21263.588 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000145 |    21264.018 ms | trial=02_ChangeValue_identical_from_0 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000146 |    21279.809 ms | trial=02_ChangeValue_identical_from_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000147 |    21509.096 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000148 |    21509.303 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000149 |    21509.364 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000150 |    21509.415 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000151 |    21509.470 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_before | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000152 |    21509.508 ms | trial=02_ChangeValue_identical_from_0 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000153 |    21509.551 ms | trial=02_ChangeValue_identical_from_0 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000154 |    21509.597 ms | trial=02_ChangeValue_identical_from_0 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000155 |    21509.647 ms | trial=02_ChangeValue_identical_from_0 | phase=operation | call=ChangeValue | CALL_END | 
+000156 |    21509.690 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000157 |    21509.735 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000158 |    21509.783 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000159 |    21509.828 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000160 |    21509.867 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_immediate_after | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000161 |    21760.760 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000162 |    21761.069 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000163 |    21761.284 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000164 |    21761.475 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000165 |    21761.640 ms | trial=02_ChangeValue_identical_from_0 | phase=snapshot_after_settle | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000166 |    21761.769 ms | trial=02_ChangeValue_identical_from_0 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=0 requests_start_end_flags=[]
+000167 |    21761.873 ms | trial=02_ChangeValue_identical_from_0 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000168 |    21761.966 ms | trial=02_ChangeValue_identical_from_0 | phase=summary | call=- | TRIAL_END | 
+000169 |    22008.628 ms | trial=03_ChangeValue_changed_from_1 | phase=setup | call=- | TRIAL_BEGIN | initial_position=1
+000170 |    22008.945 ms | trial=03_ChangeValue_changed_from_1 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000171 |    22009.237 ms | trial=03_ChangeValue_changed_from_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000172 |    22009.565 ms | trial=03_ChangeValue_changed_from_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000173 |    22009.853 ms | trial=03_ChangeValue_changed_from_1 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000174 |    22010.163 ms | trial=03_ChangeValue_changed_from_1 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=1
+000175 |    22010.431 ms | trial=03_ChangeValue_changed_from_1 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000176 |    22016.170 ms | trial=03_ChangeValue_changed_from_1 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000177 |    22031.032 ms | trial=03_ChangeValue_changed_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000178 |    22033.733 ms | trial=03_ChangeValue_changed_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000179 |    22035.225 ms | trial=03_ChangeValue_changed_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000180 |    22036.336 ms | trial=03_ChangeValue_changed_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000181 |    22038.160 ms | trial=03_ChangeValue_changed_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000182 |    22040.229 ms | trial=03_ChangeValue_changed_from_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000183 |    22042.267 ms | trial=03_ChangeValue_changed_from_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000184 |    22042.865 ms | trial=03_ChangeValue_changed_from_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000185 |    22260.599 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000186 |    22261.009 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000187 |    22261.316 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000188 |    22261.585 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000189 |    22261.812 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_before | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000190 |    22261.986 ms | trial=03_ChangeValue_changed_from_1 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+28FF
+000191 |    22262.205 ms | trial=03_ChangeValue_changed_from_1 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000192 |    22262.455 ms | trial=03_ChangeValue_changed_from_1 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000193 |    22262.706 ms | trial=03_ChangeValue_changed_from_1 | phase=operation | call=ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000194 |    22263.747 ms | trial=03_ChangeValue_changed_from_1 | phase=operation | call=ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000195 |    22264.103 ms | trial=03_ChangeValue_changed_from_1 | phase=operation | call=ChangeValue | CALL_END | 
+000196 |    22264.369 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000197 |    22264.641 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000198 |    22264.910 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000199 |    22265.167 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000200 |    22265.322 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_immediate_after | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=changed
+000201 |    22274.584 ms | trial=03_ChangeValue_changed_from_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000202 |    22274.991 ms | trial=03_ChangeValue_changed_from_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000203 |    22275.294 ms | trial=03_ChangeValue_changed_from_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000204 |    22275.585 ms | trial=03_ChangeValue_changed_from_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000205 |    22275.860 ms | trial=03_ChangeValue_changed_from_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000206 |    22276.293 ms | trial=03_ChangeValue_changed_from_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000207 |    22276.730 ms | trial=03_ChangeValue_changed_from_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000208 |    22276.865 ms | trial=03_ChangeValue_changed_from_1 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000209 |    22512.254 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000210 |    22512.687 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000211 |    22512.991 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000212 |    22513.268 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000213 |    22513.314 ms | trial=03_ChangeValue_changed_from_1 | phase=snapshot_after_settle | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=changed
+000214 |    22513.349 ms | trial=03_ChangeValue_changed_from_1 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=1 requests_start_end_flags=[(0, 0, 0)]
+000215 |    22513.377 ms | trial=03_ChangeValue_changed_from_1 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000216 |    22513.402 ms | trial=03_ChangeValue_changed_from_1 | phase=summary | call=- | TRIAL_END | 
+000217 |    22761.045 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=- | TRIAL_BEGIN | initial_position=1
+000218 |    22761.369 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000219 |    22761.674 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000220 |    22761.956 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000221 |    22762.229 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000222 |    22763.258 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=setup.ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000223 |    22763.630 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000224 |    22763.824 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=1
+000225 |    22764.067 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000226 |    22770.910 ms | trial=04_ChangeValue_identical_from_1 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000227 |    22778.092 ms | trial=04_ChangeValue_identical_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000228 |    22778.606 ms | trial=04_ChangeValue_identical_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000229 |    22778.887 ms | trial=04_ChangeValue_identical_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000230 |    22779.070 ms | trial=04_ChangeValue_identical_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000231 |    22779.231 ms | trial=04_ChangeValue_identical_from_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000232 |    22779.511 ms | trial=04_ChangeValue_identical_from_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000233 |    22779.869 ms | trial=04_ChangeValue_identical_from_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000234 |    22779.968 ms | trial=04_ChangeValue_identical_from_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000235 |    23011.674 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000236 |    23012.103 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000237 |    23012.407 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000238 |    23012.685 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000239 |    23012.919 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_before | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000240 |    23013.095 ms | trial=04_ChangeValue_identical_from_1 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000241 |    23013.317 ms | trial=04_ChangeValue_identical_from_1 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000242 |    23013.567 ms | trial=04_ChangeValue_identical_from_1 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000243 |    23013.829 ms | trial=04_ChangeValue_identical_from_1 | phase=operation | call=ChangeValue | CALL_END | 
+000244 |    23014.053 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000245 |    23014.292 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000246 |    23014.548 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000247 |    23014.790 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000248 |    23014.995 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_immediate_after | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000249 |    23263.142 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000250 |    23263.569 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000251 |    23263.876 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000252 |    23264.145 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000253 |    23264.373 ms | trial=04_ChangeValue_identical_from_1 | phase=snapshot_after_settle | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000254 |    23264.550 ms | trial=04_ChangeValue_identical_from_1 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=0 requests_start_end_flags=[]
+000255 |    23264.697 ms | trial=04_ChangeValue_identical_from_1 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000256 |    23264.837 ms | trial=04_ChangeValue_identical_from_1 | phase=summary | call=- | TRIAL_END | 
+000257 |    23509.073 ms | trial=05_ChangeValue_changed_from_2 | phase=setup | call=- | TRIAL_BEGIN | initial_position=2
+000258 |    23509.395 ms | trial=05_ChangeValue_changed_from_2 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000259 |    23509.700 ms | trial=05_ChangeValue_changed_from_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000260 |    23509.980 ms | trial=05_ChangeValue_changed_from_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000261 |    23510.279 ms | trial=05_ChangeValue_changed_from_2 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000262 |    23510.456 ms | trial=05_ChangeValue_changed_from_2 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=2
+000263 |    23510.685 ms | trial=05_ChangeValue_changed_from_2 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000264 |    23515.791 ms | trial=05_ChangeValue_changed_from_2 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000265 |    23527.103 ms | trial=05_ChangeValue_changed_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000266 |    23527.475 ms | trial=05_ChangeValue_changed_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000267 |    23527.698 ms | trial=05_ChangeValue_changed_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000268 |    23527.892 ms | trial=05_ChangeValue_changed_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000269 |    23528.114 ms | trial=05_ChangeValue_changed_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000270 |    23528.429 ms | trial=05_ChangeValue_changed_from_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000271 |    23528.855 ms | trial=05_ChangeValue_changed_from_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000272 |    23528.991 ms | trial=05_ChangeValue_changed_from_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000273 |    23759.972 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000274 |    23760.170 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000275 |    23760.282 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000276 |    23760.333 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000277 |    23760.377 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_before | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000278 |    23760.411 ms | trial=05_ChangeValue_changed_from_2 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+28FF
+000279 |    23760.453 ms | trial=05_ChangeValue_changed_from_2 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000280 |    23760.497 ms | trial=05_ChangeValue_changed_from_2 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000281 |    23760.545 ms | trial=05_ChangeValue_changed_from_2 | phase=operation | call=ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000282 |    23760.746 ms | trial=05_ChangeValue_changed_from_2 | phase=operation | call=ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000283 |    23760.881 ms | trial=05_ChangeValue_changed_from_2 | phase=operation | call=ChangeValue | CALL_END | 
+000284 |    23760.942 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000285 |    23760.993 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000286 |    23761.044 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000287 |    23761.091 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000288 |    23761.132 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_immediate_after | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=changed
+000289 |    23774.357 ms | trial=05_ChangeValue_changed_from_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000290 |    23774.691 ms | trial=05_ChangeValue_changed_from_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000291 |    23774.911 ms | trial=05_ChangeValue_changed_from_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000292 |    23775.095 ms | trial=05_ChangeValue_changed_from_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000293 |    23775.308 ms | trial=05_ChangeValue_changed_from_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000294 |    23775.638 ms | trial=05_ChangeValue_changed_from_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000295 |    23776.049 ms | trial=05_ChangeValue_changed_from_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000296 |    23776.165 ms | trial=05_ChangeValue_changed_from_2 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000297 |    24010.050 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000298 |    24010.468 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000299 |    24010.768 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000300 |    24011.052 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000301 |    24011.286 ms | trial=05_ChangeValue_changed_from_2 | phase=snapshot_after_settle | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=changed
+000302 |    24011.467 ms | trial=05_ChangeValue_changed_from_2 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=1 requests_start_end_flags=[(0, 0, 0)]
+000303 |    24011.619 ms | trial=05_ChangeValue_changed_from_2 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000304 |    24011.755 ms | trial=05_ChangeValue_changed_from_2 | phase=summary | call=- | TRIAL_END | 
+000305 |    24261.141 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=- | TRIAL_BEGIN | initial_position=2
+000306 |    24261.264 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000307 |    24261.358 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000308 |    24261.440 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000309 |    24261.519 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000310 |    24262.236 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=setup.ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000311 |    24262.350 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000312 |    24262.411 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=2
+000313 |    24262.488 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000314 |    24264.047 ms | trial=06_ChangeValue_identical_from_2 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000315 |    24276.804 ms | trial=06_ChangeValue_identical_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000316 |    24277.257 ms | trial=06_ChangeValue_identical_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000317 |    24277.496 ms | trial=06_ChangeValue_identical_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000318 |    24277.729 ms | trial=06_ChangeValue_identical_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000319 |    24277.931 ms | trial=06_ChangeValue_identical_from_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000320 |    24278.263 ms | trial=06_ChangeValue_identical_from_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000321 |    24278.654 ms | trial=06_ChangeValue_identical_from_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000322 |    24278.751 ms | trial=06_ChangeValue_identical_from_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000323 |    24510.037 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000324 |    24510.165 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000325 |    24510.225 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000326 |    24510.275 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000327 |    24510.320 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_before | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000328 |    24510.352 ms | trial=06_ChangeValue_identical_from_2 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000329 |    24510.394 ms | trial=06_ChangeValue_identical_from_2 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000330 |    24510.438 ms | trial=06_ChangeValue_identical_from_2 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000331 |    24510.487 ms | trial=06_ChangeValue_identical_from_2 | phase=operation | call=ChangeValue | CALL_END | 
+000332 |    24510.530 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000333 |    24510.574 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000334 |    24510.619 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000335 |    24510.663 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000336 |    24510.701 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_immediate_after | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000337 |    24759.387 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000338 |    24759.560 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000339 |    24759.666 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000340 |    24759.761 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000341 |    24759.841 ms | trial=06_ChangeValue_identical_from_2 | phase=snapshot_after_settle | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000342 |    24759.904 ms | trial=06_ChangeValue_identical_from_2 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=0 requests_start_end_flags=[]
+000343 |    24759.954 ms | trial=06_ChangeValue_identical_from_2 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000344 |    24759.999 ms | trial=06_ChangeValue_identical_from_2 | phase=summary | call=- | TRIAL_END | 
+000345 |    25009.960 ms | trial=07_ChangeValue_changed_from_17 | phase=setup | call=- | TRIAL_BEGIN | initial_position=17
+000346 |    25010.282 ms | trial=07_ChangeValue_changed_from_17 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000347 |    25010.581 ms | trial=07_ChangeValue_changed_from_17 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000348 |    25011.321 ms | trial=07_ChangeValue_changed_from_17 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000349 |    25011.722 ms | trial=07_ChangeValue_changed_from_17 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000350 |    25011.922 ms | trial=07_ChangeValue_changed_from_17 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=17
+000351 |    25012.166 ms | trial=07_ChangeValue_changed_from_17 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(17,17)
+000352 |    25017.169 ms | trial=07_ChangeValue_changed_from_17 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000353 |    25026.841 ms | trial=07_ChangeValue_changed_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000354 |    25028.276 ms | trial=07_ChangeValue_changed_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000355 |    25029.384 ms | trial=07_ChangeValue_changed_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000356 |    25030.452 ms | trial=07_ChangeValue_changed_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000357 |    25031.617 ms | trial=07_ChangeValue_changed_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000358 |    25035.834 ms | trial=07_ChangeValue_changed_from_17 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000359 |    25036.837 ms | trial=07_ChangeValue_changed_from_17 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000360 |    25036.980 ms | trial=07_ChangeValue_changed_from_17 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000361 |    25259.170 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000362 |    25259.584 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000363 |    25259.895 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000364 |    25260.169 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000365 |    25260.399 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_before | call=- | STATE | caret=17 selection=(17, 17) focused=True length=18 content=original
+000366 |    25260.573 ms | trial=07_ChangeValue_changed_from_17 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+28FF
+000367 |    25260.793 ms | trial=07_ChangeValue_changed_from_17 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000368 |    25261.045 ms | trial=07_ChangeValue_changed_from_17 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000369 |    25261.301 ms | trial=07_ChangeValue_changed_from_17 | phase=operation | call=ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000370 |    25263.650 ms | trial=07_ChangeValue_changed_from_17 | phase=operation | call=ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000371 |    25264.024 ms | trial=07_ChangeValue_changed_from_17 | phase=operation | call=ChangeValue | CALL_END | 
+000372 |    25264.298 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000373 |    25264.575 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000374 |    25264.840 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000375 |    25265.094 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000376 |    25265.317 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_immediate_after | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=changed
+000377 |    25274.375 ms | trial=07_ChangeValue_changed_from_17 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000378 |    25274.723 ms | trial=07_ChangeValue_changed_from_17 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000379 |    25274.967 ms | trial=07_ChangeValue_changed_from_17 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000380 |    25275.159 ms | trial=07_ChangeValue_changed_from_17 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000381 |    25275.364 ms | trial=07_ChangeValue_changed_from_17 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000382 |    25275.751 ms | trial=07_ChangeValue_changed_from_17 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000383 |    25276.288 ms | trial=07_ChangeValue_changed_from_17 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000384 |    25276.426 ms | trial=07_ChangeValue_changed_from_17 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000385 |    25514.318 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000386 |    25514.756 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000387 |    25515.064 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000388 |    25515.345 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000389 |    25515.576 ms | trial=07_ChangeValue_changed_from_17 | phase=snapshot_after_settle | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=changed
+000390 |    25515.758 ms | trial=07_ChangeValue_changed_from_17 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=1 requests_start_end_flags=[(0, 0, 0)]
+000391 |    25515.908 ms | trial=07_ChangeValue_changed_from_17 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000392 |    25516.046 ms | trial=07_ChangeValue_changed_from_17 | phase=summary | call=- | TRIAL_END | 
+000393 |    25761.931 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=- | TRIAL_BEGIN | initial_position=17
+000394 |    25762.040 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000395 |    25762.119 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000396 |    25762.209 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000397 |    25762.281 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=setup.ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000398 |    25762.905 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=setup.ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000399 |    25763.005 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000400 |    25763.055 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=17
+000401 |    25763.117 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(17,17)
+000402 |    25764.699 ms | trial=08_ChangeValue_identical_from_17 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000403 |    25777.722 ms | trial=08_ChangeValue_identical_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000404 |    25778.198 ms | trial=08_ChangeValue_identical_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000405 |    25778.429 ms | trial=08_ChangeValue_identical_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000406 |    25778.714 ms | trial=08_ChangeValue_identical_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000407 |    25778.958 ms | trial=08_ChangeValue_identical_from_17 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000408 |    25779.256 ms | trial=08_ChangeValue_identical_from_17 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000409 |    25779.742 ms | trial=08_ChangeValue_identical_from_17 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000410 |    25779.856 ms | trial=08_ChangeValue_identical_from_17 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000411 |    26008.843 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000412 |    26008.970 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000413 |    26009.036 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000414 |    26009.089 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000415 |    26009.138 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_before | call=- | STATE | caret=17 selection=(17, 17) focused=True length=18 content=original
+000416 |    26009.173 ms | trial=08_ChangeValue_identical_from_17 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000417 |    26009.217 ms | trial=08_ChangeValue_identical_from_17 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000418 |    26009.263 ms | trial=08_ChangeValue_identical_from_17 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000419 |    26009.315 ms | trial=08_ChangeValue_identical_from_17 | phase=operation | call=ChangeValue | CALL_END | 
+000420 |    26009.358 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000421 |    26009.403 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000422 |    26009.450 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000423 |    26009.496 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000424 |    26009.535 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_immediate_after | call=- | STATE | caret=17 selection=(17, 17) focused=True length=18 content=original
+000425 |    26257.208 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000426 |    26257.365 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000427 |    26257.464 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000428 |    26257.524 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000429 |    26257.574 ms | trial=08_ChangeValue_identical_from_17 | phase=snapshot_after_settle | call=- | STATE | caret=17 selection=(17, 17) focused=True length=18 content=original
+000430 |    26257.615 ms | trial=08_ChangeValue_identical_from_17 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=0 requests_start_end_flags=[]
+000431 |    26257.644 ms | trial=08_ChangeValue_identical_from_17 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000432 |    26257.671 ms | trial=08_ChangeValue_identical_from_17 | phase=summary | call=- | TRIAL_END | 
+000433 |    26508.657 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup | call=- | TRIAL_BEGIN | initial_position=0
+000434 |    26508.760 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000435 |    26508.832 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000436 |    26508.889 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000437 |    26508.946 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000438 |    26508.978 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=0
+000439 |    26509.021 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000440 |    26510.133 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000441 |    26524.403 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000442 |    26524.784 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000443 |    26525.006 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000444 |    26525.199 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000445 |    26525.422 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000446 |    26525.739 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000447 |    26526.168 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000448 |    26526.302 ms | trial=09_SetInsertionPoint_0_to_0 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000449 |    26760.043 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000450 |    26760.201 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000451 |    26760.298 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000452 |    26760.349 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000453 |    26760.395 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_before | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000454 |    26760.427 ms | trial=09_SetInsertionPoint_0_to_0 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=0
+000455 |    26760.471 ms | trial=09_SetInsertionPoint_0_to_0 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000456 |    26760.519 ms | trial=09_SetInsertionPoint_0_to_0 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000457 |    26760.561 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000458 |    26760.605 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000459 |    26760.652 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000460 |    26760.698 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000461 |    26760.736 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_immediate_after | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000462 |    27008.735 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000463 |    27008.867 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000464 |    27008.945 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000465 |    27009.009 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000466 |    27009.063 ms | trial=09_SetInsertionPoint_0_to_0 | phase=snapshot_after_settle | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000467 |    27009.106 ms | trial=09_SetInsertionPoint_0_to_0 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(0, 0, 0)]
+000468 |    27009.139 ms | trial=09_SetInsertionPoint_0_to_0 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000469 |    27009.169 ms | trial=09_SetInsertionPoint_0_to_0 | phase=summary | call=- | TRIAL_END | 
+000470 |    27258.294 ms | trial=10_SetInsertionPoint_0_to_1 | phase=setup | call=- | TRIAL_BEGIN | initial_position=0
+000471 |    27258.394 ms | trial=10_SetInsertionPoint_0_to_1 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000472 |    27258.464 ms | trial=10_SetInsertionPoint_0_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000473 |    27258.537 ms | trial=10_SetInsertionPoint_0_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000474 |    27258.601 ms | trial=10_SetInsertionPoint_0_to_1 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000475 |    27258.634 ms | trial=10_SetInsertionPoint_0_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=0
+000476 |    27258.680 ms | trial=10_SetInsertionPoint_0_to_1 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000477 |    27258.732 ms | trial=10_SetInsertionPoint_0_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000478 |    27511.976 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000479 |    27512.390 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000480 |    27512.689 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000481 |    27512.964 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000482 |    27513.193 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_before | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000483 |    27513.364 ms | trial=10_SetInsertionPoint_0_to_1 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=1
+000484 |    27513.587 ms | trial=10_SetInsertionPoint_0_to_1 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000485 |    27519.106 ms | trial=10_SetInsertionPoint_0_to_1 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000486 |    27519.949 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000487 |    27520.267 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000488 |    27520.551 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000489 |    27521.122 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000490 |    27521.368 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_immediate_after | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000491 |    27529.089 ms | trial=10_SetInsertionPoint_0_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000492 |    27530.994 ms | trial=10_SetInsertionPoint_0_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000493 |    27532.328 ms | trial=10_SetInsertionPoint_0_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000494 |    27533.276 ms | trial=10_SetInsertionPoint_0_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000495 |    27534.272 ms | trial=10_SetInsertionPoint_0_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000496 |    27537.465 ms | trial=10_SetInsertionPoint_0_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000497 |    27538.610 ms | trial=10_SetInsertionPoint_0_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000498 |    27538.748 ms | trial=10_SetInsertionPoint_0_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000499 |    27759.141 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000500 |    27759.260 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000501 |    27759.322 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000502 |    27759.373 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000503 |    27759.419 ms | trial=10_SetInsertionPoint_0_to_1 | phase=snapshot_after_settle | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000504 |    27759.455 ms | trial=10_SetInsertionPoint_0_to_1 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(1, 1, 0)]
+000505 |    27759.483 ms | trial=10_SetInsertionPoint_0_to_1 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000506 |    27759.508 ms | trial=10_SetInsertionPoint_0_to_1 | phase=summary | call=- | TRIAL_END | 
+000507 |    28016.704 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup | call=- | TRIAL_BEGIN | initial_position=0
+000508 |    28017.034 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000509 |    28017.330 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000510 |    28017.609 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000511 |    28017.900 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000512 |    28018.067 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=0
+000513 |    28018.298 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000514 |    28023.691 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000515 |    28026.481 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000516 |    28026.779 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000517 |    28026.989 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000518 |    28027.173 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000519 |    28027.375 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000520 |    28027.755 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000521 |    28028.181 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000522 |    28028.318 ms | trial=11_SetInsertionPoint_0_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000523 |    28275.826 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000524 |    28275.949 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000525 |    28276.016 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000526 |    28276.070 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000527 |    28276.117 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_before | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000528 |    28276.150 ms | trial=11_SetInsertionPoint_0_to_2 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=2
+000529 |    28276.195 ms | trial=11_SetInsertionPoint_0_to_2 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000530 |    28277.218 ms | trial=11_SetInsertionPoint_0_to_2 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000531 |    28277.292 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000532 |    28277.345 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000533 |    28277.398 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000534 |    28277.448 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000535 |    28277.491 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_immediate_after | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000536 |    28289.280 ms | trial=11_SetInsertionPoint_0_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000537 |    28289.660 ms | trial=11_SetInsertionPoint_0_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000538 |    28289.886 ms | trial=11_SetInsertionPoint_0_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000539 |    28290.143 ms | trial=11_SetInsertionPoint_0_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000540 |    28290.381 ms | trial=11_SetInsertionPoint_0_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000541 |    28290.669 ms | trial=11_SetInsertionPoint_0_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000542 |    28291.049 ms | trial=11_SetInsertionPoint_0_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000543 |    28291.150 ms | trial=11_SetInsertionPoint_0_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000544 |    28523.415 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000545 |    28523.592 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000546 |    28523.703 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000547 |    28523.802 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000548 |    28523.890 ms | trial=11_SetInsertionPoint_0_to_2 | phase=snapshot_after_settle | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000549 |    28523.968 ms | trial=11_SetInsertionPoint_0_to_2 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(2, 2, 0)]
+000550 |    28524.023 ms | trial=11_SetInsertionPoint_0_to_2 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000551 |    28524.072 ms | trial=11_SetInsertionPoint_0_to_2 | phase=summary | call=- | TRIAL_END | 
+000552 |    28773.141 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup | call=- | TRIAL_BEGIN | initial_position=1
+000553 |    28773.250 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000554 |    28773.615 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000555 |    28773.711 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000556 |    28773.788 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000557 |    28773.831 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=1
+000558 |    28773.886 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000559 |    28775.368 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000560 |    28797.138 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000561 |    28797.603 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000562 |    28797.845 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000563 |    28798.060 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000564 |    28798.277 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000565 |    28798.607 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000566 |    28799.040 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000567 |    28799.177 ms | trial=12_SetInsertionPoint_1_to_0 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000568 |    29028.354 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000569 |    29028.780 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000570 |    29029.088 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000571 |    29029.358 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000572 |    29029.585 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_before | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000573 |    29029.761 ms | trial=12_SetInsertionPoint_1_to_0 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=0
+000574 |    29029.986 ms | trial=12_SetInsertionPoint_1_to_0 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000575 |    29035.859 ms | trial=12_SetInsertionPoint_1_to_0 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000576 |    29036.214 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000577 |    29036.503 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000578 |    29036.789 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000579 |    29037.047 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000580 |    29037.268 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_immediate_after | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000581 |    29043.396 ms | trial=12_SetInsertionPoint_1_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000582 |    29044.916 ms | trial=12_SetInsertionPoint_1_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000583 |    29046.730 ms | trial=12_SetInsertionPoint_1_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000584 |    29047.755 ms | trial=12_SetInsertionPoint_1_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000585 |    29048.921 ms | trial=12_SetInsertionPoint_1_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000586 |    29051.221 ms | trial=12_SetInsertionPoint_1_to_0 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000587 |    29053.495 ms | trial=12_SetInsertionPoint_1_to_0 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000588 |    29054.105 ms | trial=12_SetInsertionPoint_1_to_0 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000589 |    29276.501 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000590 |    29276.677 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000591 |    29276.786 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000592 |    29276.880 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000593 |    29276.961 ms | trial=12_SetInsertionPoint_1_to_0 | phase=snapshot_after_settle | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000594 |    29277.028 ms | trial=12_SetInsertionPoint_1_to_0 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(0, 0, 0)]
+000595 |    29277.081 ms | trial=12_SetInsertionPoint_1_to_0 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000596 |    29277.127 ms | trial=12_SetInsertionPoint_1_to_0 | phase=summary | call=- | TRIAL_END | 
+000597 |    29526.126 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup | call=- | TRIAL_BEGIN | initial_position=1
+000598 |    29526.440 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000599 |    29526.738 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000600 |    29527.029 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000601 |    29527.316 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000602 |    29527.482 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=1
+000603 |    29527.702 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000604 |    29533.170 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000605 |    29542.553 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000606 |    29544.070 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000607 |    29545.155 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000608 |    29546.201 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000609 |    29546.590 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000610 |    29547.282 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000611 |    29547.813 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000612 |    29548.003 ms | trial=13_SetInsertionPoint_1_to_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000613 |    29775.414 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000614 |    29775.548 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000615 |    29775.622 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000616 |    29775.684 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000617 |    29775.737 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_before | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000618 |    29775.776 ms | trial=13_SetInsertionPoint_1_to_1 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=1
+000619 |    29775.882 ms | trial=13_SetInsertionPoint_1_to_1 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000620 |    29775.968 ms | trial=13_SetInsertionPoint_1_to_1 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000621 |    29776.030 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000622 |    29776.090 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000623 |    29776.151 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000624 |    29776.208 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000625 |    29776.257 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_immediate_after | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000626 |    30026.196 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000627 |    30026.428 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000628 |    30026.787 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000629 |    30027.052 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000630 |    30027.171 ms | trial=13_SetInsertionPoint_1_to_1 | phase=snapshot_after_settle | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000631 |    30027.219 ms | trial=13_SetInsertionPoint_1_to_1 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(1, 1, 0)]
+000632 |    30027.251 ms | trial=13_SetInsertionPoint_1_to_1 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000633 |    30027.306 ms | trial=13_SetInsertionPoint_1_to_1 | phase=summary | call=- | TRIAL_END | 
+000634 |    30274.232 ms | trial=14_SetInsertionPoint_1_to_2 | phase=setup | call=- | TRIAL_BEGIN | initial_position=1
+000635 |    30274.566 ms | trial=14_SetInsertionPoint_1_to_2 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000636 |    30274.874 ms | trial=14_SetInsertionPoint_1_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000637 |    30275.160 ms | trial=14_SetInsertionPoint_1_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000638 |    30275.447 ms | trial=14_SetInsertionPoint_1_to_2 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000639 |    30275.623 ms | trial=14_SetInsertionPoint_1_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=1
+000640 |    30275.847 ms | trial=14_SetInsertionPoint_1_to_2 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000641 |    30276.118 ms | trial=14_SetInsertionPoint_1_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000642 |    30523.269 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000643 |    30523.404 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000644 |    30523.466 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000645 |    30523.522 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000646 |    30523.568 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_before | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000647 |    30523.601 ms | trial=14_SetInsertionPoint_1_to_2 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=2
+000648 |    30523.646 ms | trial=14_SetInsertionPoint_1_to_2 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000649 |    30524.876 ms | trial=14_SetInsertionPoint_1_to_2 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000650 |    30524.952 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000651 |    30525.007 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000652 |    30525.061 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000653 |    30525.110 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000654 |    30525.154 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_immediate_after | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000655 |    30540.830 ms | trial=14_SetInsertionPoint_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000656 |    30541.345 ms | trial=14_SetInsertionPoint_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000657 |    30541.770 ms | trial=14_SetInsertionPoint_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000658 |    30542.004 ms | trial=14_SetInsertionPoint_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000659 |    30542.278 ms | trial=14_SetInsertionPoint_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000660 |    30542.651 ms | trial=14_SetInsertionPoint_1_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000661 |    30543.041 ms | trial=14_SetInsertionPoint_1_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000662 |    30543.143 ms | trial=14_SetInsertionPoint_1_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000663 |    30775.489 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000664 |    30775.618 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000665 |    30775.687 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000666 |    30775.746 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000667 |    30775.798 ms | trial=14_SetInsertionPoint_1_to_2 | phase=snapshot_after_settle | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000668 |    30775.839 ms | trial=14_SetInsertionPoint_1_to_2 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(2, 2, 0)]
+000669 |    30775.872 ms | trial=14_SetInsertionPoint_1_to_2 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000670 |    30775.904 ms | trial=14_SetInsertionPoint_1_to_2 | phase=summary | call=- | TRIAL_END | 
+000671 |    31025.045 ms | trial=15_SetInsertionPoint_2_to_0 | phase=setup | call=- | TRIAL_BEGIN | initial_position=2
+000672 |    31025.365 ms | trial=15_SetInsertionPoint_2_to_0 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000673 |    31025.661 ms | trial=15_SetInsertionPoint_2_to_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000674 |    31025.948 ms | trial=15_SetInsertionPoint_2_to_0 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000675 |    31026.235 ms | trial=15_SetInsertionPoint_2_to_0 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000676 |    31026.400 ms | trial=15_SetInsertionPoint_2_to_0 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=2
+000677 |    31026.620 ms | trial=15_SetInsertionPoint_2_to_0 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000678 |    31026.873 ms | trial=15_SetInsertionPoint_2_to_0 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000679 |    31278.225 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000680 |    31278.338 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000681 |    31278.398 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000682 |    31278.449 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000683 |    31278.496 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_before | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000684 |    31278.529 ms | trial=15_SetInsertionPoint_2_to_0 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=0
+000685 |    31278.579 ms | trial=15_SetInsertionPoint_2_to_0 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000686 |    31279.604 ms | trial=15_SetInsertionPoint_2_to_0 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000687 |    31279.669 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000688 |    31279.722 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000689 |    31279.773 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000690 |    31279.821 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000691 |    31279.861 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_immediate_after | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000692 |    31293.098 ms | trial=15_SetInsertionPoint_2_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000693 |    31293.455 ms | trial=15_SetInsertionPoint_2_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000694 |    31293.672 ms | trial=15_SetInsertionPoint_2_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000695 |    31293.866 ms | trial=15_SetInsertionPoint_2_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000696 |    31294.076 ms | trial=15_SetInsertionPoint_2_to_0 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000697 |    31294.432 ms | trial=15_SetInsertionPoint_2_to_0 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000698 |    31294.865 ms | trial=15_SetInsertionPoint_2_to_0 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000699 |    31295.004 ms | trial=15_SetInsertionPoint_2_to_0 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000700 |    31530.237 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000701 |    31530.678 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000702 |    31530.988 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000703 |    31531.271 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000704 |    31531.504 ms | trial=15_SetInsertionPoint_2_to_0 | phase=snapshot_after_settle | call=- | STATE | caret=0 selection=(0, 0) focused=True length=18 content=original
+000705 |    31531.698 ms | trial=15_SetInsertionPoint_2_to_0 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(0, 0, 0)]
+000706 |    31531.852 ms | trial=15_SetInsertionPoint_2_to_0 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000707 |    31531.989 ms | trial=15_SetInsertionPoint_2_to_0 | phase=summary | call=- | TRIAL_END | 
+000708 |    31774.445 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup | call=- | TRIAL_BEGIN | initial_position=2
+000709 |    31774.551 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000710 |    31774.658 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000711 |    31774.728 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000712 |    31774.801 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000713 |    31774.836 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=2
+000714 |    31774.880 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000715 |    31776.017 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000716 |    31789.905 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000717 |    31790.410 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000718 |    31790.682 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000719 |    31790.970 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000720 |    31791.259 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000721 |    31791.624 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000722 |    31792.014 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000723 |    31792.151 ms | trial=16_SetInsertionPoint_2_to_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000724 |    32028.137 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000725 |    32028.593 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000726 |    32028.900 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000727 |    32029.171 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000728 |    32029.402 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_before | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000729 |    32029.575 ms | trial=16_SetInsertionPoint_2_to_1 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=1
+000730 |    32029.814 ms | trial=16_SetInsertionPoint_2_to_1 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000731 |    32035.168 ms | trial=16_SetInsertionPoint_2_to_1 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000732 |    32035.521 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000733 |    32035.804 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000734 |    32036.088 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000735 |    32036.349 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000736 |    32036.569 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_immediate_after | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000737 |    32041.872 ms | trial=16_SetInsertionPoint_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000738 |    32043.228 ms | trial=16_SetInsertionPoint_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000739 |    32043.528 ms | trial=16_SetInsertionPoint_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000740 |    32043.764 ms | trial=16_SetInsertionPoint_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000741 |    32044.052 ms | trial=16_SetInsertionPoint_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000742 |    32044.654 ms | trial=16_SetInsertionPoint_2_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000743 |    32045.169 ms | trial=16_SetInsertionPoint_2_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000744 |    32045.283 ms | trial=16_SetInsertionPoint_2_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000745 |    32274.383 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000746 |    32274.871 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000747 |    32275.183 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000748 |    32275.451 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000749 |    32275.686 ms | trial=16_SetInsertionPoint_2_to_1 | phase=snapshot_after_settle | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000750 |    32275.878 ms | trial=16_SetInsertionPoint_2_to_1 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(1, 1, 0)]
+000751 |    32276.028 ms | trial=16_SetInsertionPoint_2_to_1 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000752 |    32276.158 ms | trial=16_SetInsertionPoint_2_to_1 | phase=summary | call=- | TRIAL_END | 
+000753 |    32527.042 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup | call=- | TRIAL_BEGIN | initial_position=2
+000754 |    32527.361 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000755 |    32527.660 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000756 |    32527.951 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000757 |    32528.239 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000758 |    32528.405 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=2
+000759 |    32528.643 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000760 |    32534.040 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000761 |    32542.922 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000762 |    32544.638 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000763 |    32545.802 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000764 |    32546.706 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000765 |    32547.664 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000766 |    32551.184 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000767 |    32553.422 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000768 |    32554.022 ms | trial=17_SetInsertionPoint_2_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000769 |    32773.742 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000770 |    32773.858 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000771 |    32773.920 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000772 |    32773.972 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000773 |    32774.017 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_before | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000774 |    32774.049 ms | trial=17_SetInsertionPoint_2_to_2 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=2
+000775 |    32774.094 ms | trial=17_SetInsertionPoint_2_to_2 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000776 |    32774.142 ms | trial=17_SetInsertionPoint_2_to_2 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000777 |    32774.184 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000778 |    32774.229 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000779 |    32774.276 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000780 |    32774.321 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000781 |    32774.359 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_immediate_after | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000782 |    33024.190 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000783 |    33024.309 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000784 |    33024.371 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000785 |    33024.422 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000786 |    33024.467 ms | trial=17_SetInsertionPoint_2_to_2 | phase=snapshot_after_settle | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000787 |    33024.505 ms | trial=17_SetInsertionPoint_2_to_2 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(2, 2, 0)]
+000788 |    33024.536 ms | trial=17_SetInsertionPoint_2_to_2 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000789 |    33024.564 ms | trial=17_SetInsertionPoint_2_to_2 | phase=summary | call=- | TRIAL_END | 
+000790 |    33275.600 ms | trial=18_combined_changed_1_to_2 | phase=setup | call=- | TRIAL_BEGIN | initial_position=1
+000791 |    33275.712 ms | trial=18_combined_changed_1_to_2 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000792 |    33275.795 ms | trial=18_combined_changed_1_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000793 |    33275.857 ms | trial=18_combined_changed_1_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000794 |    33275.930 ms | trial=18_combined_changed_1_to_2 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000795 |    33275.968 ms | trial=18_combined_changed_1_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=1
+000796 |    33276.024 ms | trial=18_combined_changed_1_to_2 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000797 |    33277.260 ms | trial=18_combined_changed_1_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000798 |    33290.277 ms | trial=18_combined_changed_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000799 |    33290.637 ms | trial=18_combined_changed_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000800 |    33290.855 ms | trial=18_combined_changed_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000801 |    33291.046 ms | trial=18_combined_changed_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000802 |    33291.247 ms | trial=18_combined_changed_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000803 |    33291.846 ms | trial=18_combined_changed_1_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000804 |    33292.386 ms | trial=18_combined_changed_1_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000805 |    33292.555 ms | trial=18_combined_changed_1_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000806 |    33528.554 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000807 |    33529.209 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000808 |    33529.584 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000809 |    33529.872 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000810 |    33530.151 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_before | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000811 |    33530.339 ms | trial=18_combined_changed_1_to_2 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+28FF
+000812 |    33530.568 ms | trial=18_combined_changed_1_to_2 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000813 |    33530.815 ms | trial=18_combined_changed_1_to_2 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000814 |    33531.070 ms | trial=18_combined_changed_1_to_2 | phase=operation | call=ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000815 |    33532.045 ms | trial=18_combined_changed_1_to_2 | phase=operation | call=ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000816 |    33532.418 ms | trial=18_combined_changed_1_to_2 | phase=operation | call=ChangeValue | CALL_END | 
+000817 |    33532.611 ms | trial=18_combined_changed_1_to_2 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=2
+000818 |    33532.849 ms | trial=18_combined_changed_1_to_2 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000819 |    33535.203 ms | trial=18_combined_changed_1_to_2 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000820 |    33535.270 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000821 |    33535.325 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000822 |    33535.377 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000823 |    33535.425 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000824 |    33535.467 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_immediate_after | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=changed
+000825 |    33541.328 ms | trial=18_combined_changed_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000826 |    33541.763 ms | trial=18_combined_changed_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000827 |    33542.035 ms | trial=18_combined_changed_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000828 |    33542.292 ms | trial=18_combined_changed_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000829 |    33542.553 ms | trial=18_combined_changed_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000830 |    33542.937 ms | trial=18_combined_changed_1_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000831 |    33543.363 ms | trial=18_combined_changed_1_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000832 |    33543.533 ms | trial=18_combined_changed_1_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000833 |    33776.159 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000834 |    33776.283 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000835 |    33776.347 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000836 |    33776.402 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000837 |    33776.450 ms | trial=18_combined_changed_1_to_2 | phase=snapshot_after_settle | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=changed
+000838 |    33776.488 ms | trial=18_combined_changed_1_to_2 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=1 requests_start_end_flags=[(0, 0, 0)]
+000839 |    33776.521 ms | trial=18_combined_changed_1_to_2 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(2, 2, 0)]
+000840 |    33776.550 ms | trial=18_combined_changed_1_to_2 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000841 |    33776.577 ms | trial=18_combined_changed_1_to_2 | phase=summary | call=- | TRIAL_END | 
+000842 |    34026.643 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=- | TRIAL_BEGIN | initial_position=1
+000843 |    34026.957 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000844 |    34027.253 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000845 |    34027.533 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000846 |    34027.816 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000847 |    34028.673 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=setup.ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000848 |    34028.988 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000849 |    34029.165 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=1
+000850 |    34029.389 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000851 |    34036.149 ms | trial=19_combined_identical_1_to_2 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000852 |    34040.202 ms | trial=19_combined_identical_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000853 |    34040.643 ms | trial=19_combined_identical_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000854 |    34040.863 ms | trial=19_combined_identical_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000855 |    34041.052 ms | trial=19_combined_identical_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000856 |    34041.255 ms | trial=19_combined_identical_1_to_2 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000857 |    34041.585 ms | trial=19_combined_identical_1_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000858 |    34042.011 ms | trial=19_combined_identical_1_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000859 |    34042.128 ms | trial=19_combined_identical_1_to_2 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000860 |    34277.336 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000861 |    34277.796 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000862 |    34278.101 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000863 |    34278.374 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000864 |    34278.605 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_before | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000865 |    34278.788 ms | trial=19_combined_identical_1_to_2 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000866 |    34279.014 ms | trial=19_combined_identical_1_to_2 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000867 |    34279.260 ms | trial=19_combined_identical_1_to_2 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000868 |    34279.581 ms | trial=19_combined_identical_1_to_2 | phase=operation | call=ChangeValue | CALL_END | 
+000869 |    34279.750 ms | trial=19_combined_identical_1_to_2 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=2
+000870 |    34279.970 ms | trial=19_combined_identical_1_to_2 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000871 |    34285.459 ms | trial=19_combined_identical_1_to_2 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000872 |    34286.365 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000873 |    34287.193 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000874 |    34287.535 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000875 |    34287.807 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000876 |    34288.036 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_immediate_after | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000877 |    34293.179 ms | trial=19_combined_identical_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000878 |    34294.777 ms | trial=19_combined_identical_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000879 |    34295.827 ms | trial=19_combined_identical_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000880 |    34296.769 ms | trial=19_combined_identical_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000881 |    34297.774 ms | trial=19_combined_identical_1_to_2 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000882 |    34300.102 ms | trial=19_combined_identical_1_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000883 |    34301.982 ms | trial=19_combined_identical_1_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000884 |    34302.177 ms | trial=19_combined_identical_1_to_2 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000885 |    34529.604 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000886 |    34530.033 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000887 |    34530.345 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000888 |    34530.617 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000889 |    34530.847 ms | trial=19_combined_identical_1_to_2 | phase=snapshot_after_settle | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000890 |    34531.034 ms | trial=19_combined_identical_1_to_2 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=0 requests_start_end_flags=[]
+000891 |    34531.189 ms | trial=19_combined_identical_1_to_2 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(2, 2, 0)]
+000892 |    34531.341 ms | trial=19_combined_identical_1_to_2 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000893 |    34531.476 ms | trial=19_combined_identical_1_to_2 | phase=summary | call=- | TRIAL_END | 
+000894 |    34780.169 ms | trial=20_combined_changed_2_to_1 | phase=setup | call=- | TRIAL_BEGIN | initial_position=2
+000895 |    34780.487 ms | trial=20_combined_changed_2_to_1 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000896 |    34780.787 ms | trial=20_combined_changed_2_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000897 |    34781.075 ms | trial=20_combined_changed_2_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000898 |    34781.363 ms | trial=20_combined_changed_2_to_1 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000899 |    34781.529 ms | trial=20_combined_changed_2_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=2
+000900 |    34782.190 ms | trial=20_combined_changed_2_to_1 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000901 |    34782.562 ms | trial=20_combined_changed_2_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000902 |    35030.726 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000903 |    35031.326 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000904 |    35031.876 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000905 |    35032.250 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000906 |    35032.513 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_before | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000907 |    35032.717 ms | trial=20_combined_changed_2_to_1 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+28FF
+000908 |    35032.985 ms | trial=20_combined_changed_2_to_1 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000909 |    35033.241 ms | trial=20_combined_changed_2_to_1 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000910 |    35033.500 ms | trial=20_combined_changed_2_to_1 | phase=operation | call=ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000911 |    35034.637 ms | trial=20_combined_changed_2_to_1 | phase=operation | call=ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000912 |    35035.029 ms | trial=20_combined_changed_2_to_1 | phase=operation | call=ChangeValue | CALL_END | 
+000913 |    35035.230 ms | trial=20_combined_changed_2_to_1 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=1
+000914 |    35035.470 ms | trial=20_combined_changed_2_to_1 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000915 |    35042.716 ms | trial=20_combined_changed_2_to_1 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000916 |    35043.192 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000917 |    35043.560 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000918 |    35043.865 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000919 |    35044.130 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000920 |    35044.356 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_immediate_after | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=changed
+000921 |    35051.826 ms | trial=20_combined_changed_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000922 |    35052.262 ms | trial=20_combined_changed_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000923 |    35052.533 ms | trial=20_combined_changed_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000924 |    35052.794 ms | trial=20_combined_changed_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000925 |    35053.047 ms | trial=20_combined_changed_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000926 |    35053.520 ms | trial=20_combined_changed_2_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000927 |    35053.928 ms | trial=20_combined_changed_2_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000928 |    35054.062 ms | trial=20_combined_changed_2_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000929 |    35295.224 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000930 |    35295.640 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000931 |    35295.946 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000932 |    35296.578 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000933 |    35296.960 ms | trial=20_combined_changed_2_to_1 | phase=snapshot_after_settle | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=changed
+000934 |    35297.194 ms | trial=20_combined_changed_2_to_1 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=1 requests_start_end_flags=[(0, 0, 0)]
+000935 |    35297.377 ms | trial=20_combined_changed_2_to_1 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(1, 1, 0)]
+000936 |    35297.546 ms | trial=20_combined_changed_2_to_1 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000937 |    35297.696 ms | trial=20_combined_changed_2_to_1 | phase=summary | call=- | TRIAL_END | 
+000938 |    35542.910 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=- | TRIAL_BEGIN | initial_position=2
+000939 |    35543.236 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=setup.ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000940 |    35543.532 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000941 |    35543.822 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000942 |    35544.097 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | WM_SETTEXT send_flags=0x00
+000943 |    35545.065 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=setup.ChangeValue | NATIVE | EM_SETSEL send_flags=0x00 requested=(0,0)
+000944 |    35545.441 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=setup.ChangeValue | CALL_END | 
+000945 |    35545.637 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_BEGIN | target=2
+000946 |    35545.888 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=setup.SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(2,2)
+000947 |    35552.448 ms | trial=21_combined_identical_2_to_1 | phase=setup | call=setup.SetInsertionPoint | CALL_END | 
+000948 |    35558.110 ms | trial=21_combined_identical_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000949 |    35558.598 ms | trial=21_combined_identical_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000950 |    35558.815 ms | trial=21_combined_identical_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000951 |    35559.001 ms | trial=21_combined_identical_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000952 |    35559.207 ms | trial=21_combined_identical_2_to_1 | phase=setup_settle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000953 |    35559.618 ms | trial=21_combined_identical_2_to_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000954 |    35560.083 ms | trial=21_combined_identical_2_to_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000955 |    35560.202 ms | trial=21_combined_identical_2_to_1 | phase=setup_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000956 |    35794.273 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000957 |    35794.698 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_before | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000958 |    35795.000 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000959 |    35795.284 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_before | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000960 |    35795.512 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_before | call=- | STATE | caret=2 selection=(2, 2) focused=True length=18 content=original
+000961 |    35795.688 ms | trial=21_combined_identical_2_to_1 | phase=operation | call=ChangeValue | CALL_BEGIN | length=18 first=U+2801
+000962 |    35795.912 ms | trial=21_combined_identical_2_to_1 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000963 |    35796.726 ms | trial=21_combined_identical_2_to_1 | phase=operation | call=ChangeValue | NATIVE | WM_GETTEXT send_flags=0x00
+000964 |    35797.115 ms | trial=21_combined_identical_2_to_1 | phase=operation | call=ChangeValue | CALL_END | 
+000965 |    35797.314 ms | trial=21_combined_identical_2_to_1 | phase=operation | call=SetInsertionPoint | CALL_BEGIN | target=1
+000966 |    35797.736 ms | trial=21_combined_identical_2_to_1 | phase=operation | call=SetInsertionPoint | NATIVE | EM_SETSEL send_flags=0x00 requested=(1,1)
+000967 |    35800.740 ms | trial=21_combined_identical_2_to_1 | phase=operation | call=SetInsertionPoint | CALL_END | 
+000968 |    35800.819 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000969 |    35800.874 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000970 |    35800.927 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000971 |    35800.975 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_immediate_after | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000972 |    35801.018 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_immediate_after | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000973 |    35808.669 ms | trial=21_combined_identical_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000974 |    35809.007 ms | trial=21_combined_identical_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000975 |    35809.225 ms | trial=21_combined_identical_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000976 |    35809.423 ms | trial=21_combined_identical_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000977 |    35809.636 ms | trial=21_combined_identical_2_to_1 | phase=after_return | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000978 |    35809.944 ms | trial=21_combined_identical_2_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000979 |    35810.404 ms | trial=21_combined_identical_2_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000980 |    35810.542 ms | trial=21_combined_identical_2_to_1 | phase=after_return | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000981 |    36042.116 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000982 |    36042.318 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | EM_GETSEL send_flags=0x00
+000983 |    36042.524 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x00
+000984 |    36042.713 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_after_settle | call=- | NATIVE | WM_GETTEXT send_flags=0x00
+000985 |    36042.769 ms | trial=21_combined_identical_2_to_1 | phase=snapshot_after_settle | call=- | STATE | caret=1 selection=(1, 1) focused=True length=18 content=original
+000986 |    36042.808 ms | trial=21_combined_identical_2_to_1 | phase=summary | call=- | OPERATION_SELECTIONS | operation=ChangeValue count=0 requests_start_end_flags=[]
+000987 |    36042.840 ms | trial=21_combined_identical_2_to_1 | phase=summary | call=- | OPERATION_SELECTIONS | operation=SetInsertionPoint count=1 requests_start_end_flags=[(1, 1, 0)]
+000988 |    36042.869 ms | trial=21_combined_identical_2_to_1 | phase=summary | call=- | POST_OPERATION_SELECTIONS | requests_phase_start_end_flags=[]
+000989 |    36042.895 ms | trial=21_combined_identical_2_to_1 | phase=summary | call=- | TRIAL_END | 
+000990 |    36290.041 ms | trial=- | phase=manual_idle | call=- | AUTOMATED_COMPLETE | trials=21
+000991 |    60905.682 ms | trial=- | phase=manual_idle | call=- | MANUAL_ROUTING_MARKER | 
+000992 |    61023.872 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_KEYUP send_flags=0x00 wparam=0x75
+000993 |    64182.019 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000994 |    64185.372 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000995 |    64185.875 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+000996 |    64186.014 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+000997 |    64186.195 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_SETSEL send_flags=0x01 requested=(0,0)
+000998 |    64195.506 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+000999 |    64195.872 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001000 |    64196.167 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001001 |    64196.439 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001002 |    64196.695 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001003 |    64197.131 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001004 |    64197.629 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001005 |    64197.761 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001006 |    65187.786 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001007 |    65226.551 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001008 |    65999.075 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001009 |    66010.190 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001010 |    67873.001 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001011 |    67875.127 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001012 |    67877.446 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001013 |    67878.064 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001014 |    67879.012 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_SETSEL send_flags=0x01 requested=(1,1)
+001015 |    67885.136 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001016 |    67885.428 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001017 |    67885.660 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001018 |    67885.844 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001019 |    67886.042 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001020 |    67886.340 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001021 |    67886.751 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001022 |    67886.890 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001023 |    68806.144 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001024 |    68808.417 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001025 |    68811.405 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001026 |    68812.084 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001027 |    68814.006 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001028 |    68815.705 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001029 |    68816.094 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001030 |    68820.393 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001031 |    69887.484 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001032 |    69889.450 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001033 |    69891.545 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001034 |    69892.522 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001035 |    69893.436 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001036 |    69895.028 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001037 |    69898.377 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001038 |    69918.621 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001039 |    71839.672 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001040 |    71841.932 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001041 |    71845.372 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001042 |    71845.544 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001043 |    71846.024 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001044 |    71846.420 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001045 |    71846.709 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001046 |    71846.952 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_SETSEL send_flags=0x01 requested=(2,2)
+001047 |    71858.321 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001048 |    71858.608 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001049 |    71858.821 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001050 |    71859.015 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001051 |    71859.228 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001052 |    71859.617 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001053 |    71860.030 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001054 |    71860.162 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001055 |    72917.155 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001056 |    72917.961 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001057 |    72918.370 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001058 |    72918.507 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001059 |    72918.853 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001060 |    72919.192 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001061 |    72919.507 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001062 |    72919.986 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001063 |    72920.284 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001064 |    72948.533 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001065 |    72966.207 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001066 |    74105.815 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001067 |    74106.636 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001068 |    74107.030 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001069 |    74107.167 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001070 |    74107.509 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001071 |    74107.848 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001072 |    74108.152 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001073 |    74108.637 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001074 |    74108.931 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001075 |    74118.654 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001076 |    76853.785 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001077 |    76854.349 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001078 |    76854.981 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001079 |    76855.152 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001080 |    76855.605 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001081 |    76856.066 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001082 |    76856.511 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001083 |    76856.990 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001084 |    76857.441 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001085 |    76857.901 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001086 |    76858.353 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001087 |    76858.805 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001088 |    76859.252 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001089 |    76859.556 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001090 |    76859.935 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001091 |    76860.391 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001092 |    76860.654 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_SETSEL send_flags=0x01 requested=(10,10)
+001093 |    76868.997 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001094 |    76869.371 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001095 |    76869.690 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001096 |    76869.886 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001097 |    76870.097 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001098 |    76870.441 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001099 |    76870.868 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001100 |    76871.004 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001101 |    77950.164 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001102 |    77952.250 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001103 |    77955.174 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001104 |    77955.943 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001105 |    77957.897 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001106 |    77960.424 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001107 |    77964.560 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001108 |    77965.045 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001109 |    77965.532 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001110 |    77965.965 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001111 |    77966.344 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001112 |    77966.759 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001113 |    77967.142 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001114 |    77967.787 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001115 |    77968.592 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001116 |    77969.019 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001117 |    77969.400 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001118 |    77969.841 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001119 |    77970.267 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001120 |    77970.777 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001121 |    77971.094 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001122 |    77971.349 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001123 |    77971.727 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001124 |    77972.101 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001125 |    77972.477 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001126 |    77972.850 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001127 |    77973.221 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001128 |    77973.593 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001129 |    77973.963 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001130 |    77974.334 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001131 |    77974.705 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001132 |    77974.938 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_SETSEL send_flags=0x01 requested=(17,17)
+001133 |    77977.783 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001134 |    77978.088 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001135 |    77978.264 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001136 |    77978.405 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001137 |    77978.644 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001138 |    77978.950 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001139 |    77979.345 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001140 |    77979.443 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001141 |    78810.165 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001142 |    78813.380 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001143 |    78815.911 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001144 |    78816.621 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001145 |    78819.442 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001146 |    78821.940 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001147 |    78825.090 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001148 |    78827.470 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001149 |    78828.023 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001150 |    78828.610 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001151 |    78828.933 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001152 |    78829.229 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001153 |    78829.772 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001154 |    78830.234 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001155 |    78830.635 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001156 |    78830.998 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001157 |    78831.362 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001158 |    78831.874 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001159 |    78832.253 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001160 |    78832.646 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001161 |    78833.009 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001162 |    78833.400 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001163 |    78833.793 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001164 |    78834.155 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001165 |    78834.567 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001166 |    78834.944 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001167 |    78835.305 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001168 |    78835.697 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001169 |    78835.990 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_SETSEL send_flags=0x01 requested=(7,7)
+001170 |    78856.448 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001171 |    78856.846 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001172 |    78857.080 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001173 |    78857.290 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001174 |    78857.509 ms | trial=- | phase=manual_idle | call=- | NATIVE | EM_GETSEL send_flags=0x01
+001175 |    78857.838 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001176 |    78858.256 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXTLENGTH send_flags=0x01
+001177 |    78858.408 ms | trial=- | phase=manual_idle | call=- | NATIVE | WM_GETTEXT send_flags=0x01
+001178 |    81368.820 ms | trial=- | phase=shutdown | call=- | CLOSE | automated_complete=True hook_installed_before=True
+001179 |    81369.726 ms | trial=- | phase=shutdown | call=- | NATIVE | WM_KILLFOCUS send_flags=0x00
+MAIN_LOOP_EXIT | automated_complete=True | hook_installed=False
