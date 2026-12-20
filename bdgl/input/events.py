@@ -1,6 +1,6 @@
 from dataclasses import dataclass, field
 from time import perf_counter
-
+from typing import TypeAlias
 
 @dataclass(frozen=True, slots=True)
 class CursorRoutingEvent:
@@ -18,3 +18,5 @@ class CursorRoutingEvent:
     def __post_init__(self) -> None:
         if self.cell_index < 0:
             raise ValueError("cell_index must be non-negative")
+
+InputEvent: TypeAlias = CursorRoutingEvent
