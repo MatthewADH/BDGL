@@ -1,0 +1,281 @@
+2026-12-20 11:08:31,706 | INFO |     0.002s | trial=00 | START                | wx=4.3.2 msw (phoenix) wxWidgets 3.3.4 bits=64 hwnd=0x8d0344
+2026-12-20 11:08:31,706 | INFO |     0.003s | trial=00 | INSTALL              | installed=True
+2026-12-20 11:08:31,745 | INFO |     0.041s | trial=00 | NATIVE_MESSAGE       | count=1 EM_SETSEL (0x00b1) wParam=0x0 lParam=-0x1 requested=(0, -1)
+2026-12-20 11:08:31,755 | INFO |     0.051s | trial=00 | NATIVE_MESSAGE       | count=2 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0
+2026-12-20 11:08:31,755 | INFO |     0.052s | trial=00 | WX_FOCUS_GAINED      | 
+2026-12-20 11:08:31,764 | INFO |     0.061s | trial=00 | READY                | F5: move caret; F6: same-position request; F7: toggle hook; F8: mark trial; F9: explicit cleanup and close; Escape: automatic cleanup and close.
+2026-12-20 11:08:37,909 | INFO |     6.206s | trial=00 | NATIVE_MESSAGE       | count=3 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001
+2026-12-20 11:08:37,909 | INFO |     6.206s | trial=01 | TRIAL_MARKER         | selection=(0, 38) installed=True native_count=3
+2026-12-20 11:08:38,031 | INFO |     6.327s | trial=01 | NATIVE_MESSAGE       | count=4 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001
+2026-12-20 11:08:41,174 | INFO |     9.471s | trial=01 | NATIVE_MESSAGE       | count=5 WM_KEYDOWN (0x0100) wParam=0x41 lParam=0x1e0001
+2026-12-20 11:08:41,174 | INFO |     9.471s | trial=01 | NATIVE_MESSAGE       | count=6 WM_CHAR (0x0102) wParam=0x61 lParam=0x1e0001
+2026-12-20 11:08:41,177 | INFO |     9.473s | trial=01 | WX_TEXT_CHANGED      | length=1 installed=True
+2026-12-20 11:08:41,286 | INFO |     9.582s | trial=01 | NATIVE_MESSAGE       | count=7 WM_KEYUP (0x0101) wParam=0x41 lParam=0xc01e0001
+2026-12-20 11:08:41,558 | INFO |     9.854s | trial=01 | NATIVE_MESSAGE       | count=8 WM_KEYDOWN (0x0100) wParam=0x42 lParam=0x300001
+2026-12-20 11:08:41,559 | INFO |     9.855s | trial=01 | NATIVE_MESSAGE       | count=9 WM_CHAR (0x0102) wParam=0x62 lParam=0x300001
+2026-12-20 11:08:41,565 | INFO |     9.861s | trial=01 | WX_TEXT_CHANGED      | length=2 installed=True
+2026-12-20 11:08:41,655 | INFO |     9.951s | trial=01 | NATIVE_MESSAGE       | count=10 WM_KEYUP (0x0101) wParam=0x42 lParam=0xc0300001
+2026-12-20 11:08:42,279 | INFO |    10.575s | trial=01 | NATIVE_MESSAGE       | count=11 WM_KEYDOWN (0x0100) wParam=0x43 lParam=0x2e0001
+2026-12-20 11:08:42,280 | INFO |    10.577s | trial=01 | NATIVE_MESSAGE       | count=12 WM_CHAR (0x0102) wParam=0x63 lParam=0x2e0001
+2026-12-20 11:08:42,284 | INFO |    10.580s | trial=01 | WX_TEXT_CHANGED      | length=3 installed=True
+2026-12-20 11:08:42,384 | INFO |    10.680s | trial=01 | NATIVE_MESSAGE       | count=13 WM_KEYUP (0x0101) wParam=0x43 lParam=0xc02e0001
+2026-12-20 11:08:42,543 | INFO |    10.840s | trial=01 | NATIVE_MESSAGE       | count=14 WM_KEYDOWN (0x0100) wParam=0x44 lParam=0x200001
+2026-12-20 11:08:42,544 | INFO |    10.840s | trial=01 | NATIVE_MESSAGE       | count=15 WM_CHAR (0x0102) wParam=0x64 lParam=0x200001
+2026-12-20 11:08:42,545 | INFO |    10.842s | trial=01 | WX_TEXT_CHANGED      | length=4 installed=True
+2026-12-20 11:08:42,656 | INFO |    10.952s | trial=01 | NATIVE_MESSAGE       | count=16 WM_KEYUP (0x0101) wParam=0x44 lParam=0xc0200001
+2026-12-20 11:08:42,802 | INFO |    11.098s | trial=01 | NATIVE_MESSAGE       | count=17 WM_KEYDOWN (0x0100) wParam=0x45 lParam=0x120001
+2026-12-20 11:08:42,802 | INFO |    11.098s | trial=01 | NATIVE_MESSAGE       | count=18 WM_CHAR (0x0102) wParam=0x65 lParam=0x120001
+2026-12-20 11:08:42,804 | INFO |    11.100s | trial=01 | WX_TEXT_CHANGED      | length=5 installed=True
+2026-12-20 11:08:42,918 | INFO |    11.214s | trial=01 | NATIVE_MESSAGE       | count=19 WM_KEYUP (0x0101) wParam=0x45 lParam=0xc0120001
+2026-12-20 11:08:43,021 | INFO |    11.318s | trial=01 | NATIVE_MESSAGE       | count=20 WM_KEYDOWN (0x0100) wParam=0x46 lParam=0x210001
+2026-12-20 11:08:43,021 | INFO |    11.318s | trial=01 | NATIVE_MESSAGE       | count=21 WM_CHAR (0x0102) wParam=0x66 lParam=0x210001
+2026-12-20 11:08:43,023 | INFO |    11.319s | trial=01 | WX_TEXT_CHANGED      | length=6 installed=True
+2026-12-20 11:08:43,116 | INFO |    11.412s | trial=01 | NATIVE_MESSAGE       | count=22 WM_KEYUP (0x0101) wParam=0x46 lParam=0xc0210001
+2026-12-20 11:08:43,273 | INFO |    11.570s | trial=01 | NATIVE_MESSAGE       | count=23 WM_KEYDOWN (0x0100) wParam=0x47 lParam=0x220001
+2026-12-20 11:08:43,274 | INFO |    11.571s | trial=01 | NATIVE_MESSAGE       | count=24 WM_CHAR (0x0102) wParam=0x67 lParam=0x220001
+2026-12-20 11:08:43,279 | INFO |    11.575s | trial=01 | WX_TEXT_CHANGED      | length=7 installed=True
+2026-12-20 11:08:43,364 | INFO |    11.661s | trial=01 | NATIVE_MESSAGE       | count=25 WM_KEYUP (0x0101) wParam=0x47 lParam=0xc0220001
+2026-12-20 11:08:43,522 | INFO |    11.819s | trial=01 | NATIVE_MESSAGE       | count=26 WM_KEYDOWN (0x0100) wParam=0x48 lParam=0x230001
+2026-12-20 11:08:43,523 | INFO |    11.819s | trial=01 | NATIVE_MESSAGE       | count=27 WM_CHAR (0x0102) wParam=0x68 lParam=0x230001
+2026-12-20 11:08:43,525 | INFO |    11.822s | trial=01 | WX_TEXT_CHANGED      | length=8 installed=True
+2026-12-20 11:08:43,623 | INFO |    11.919s | trial=01 | NATIVE_MESSAGE       | count=28 WM_KEYUP (0x0101) wParam=0x48 lParam=0xc0230001
+2026-12-20 11:08:43,753 | INFO |    12.050s | trial=01 | NATIVE_MESSAGE       | count=29 WM_KEYDOWN (0x0100) wParam=0x49 lParam=0x170001
+2026-12-20 11:08:43,754 | INFO |    12.050s | trial=01 | NATIVE_MESSAGE       | count=30 WM_CHAR (0x0102) wParam=0x69 lParam=0x170001
+2026-12-20 11:08:43,756 | INFO |    12.052s | trial=01 | WX_TEXT_CHANGED      | length=9 installed=True
+2026-12-20 11:08:43,833 | INFO |    12.129s | trial=01 | NATIVE_MESSAGE       | count=31 WM_KEYUP (0x0101) wParam=0x49 lParam=0xc0170001
+2026-12-20 11:08:43,988 | INFO |    12.284s | trial=01 | NATIVE_MESSAGE       | count=32 WM_KEYDOWN (0x0100) wParam=0x4a lParam=0x240001
+2026-12-20 11:08:43,988 | INFO |    12.284s | trial=01 | NATIVE_MESSAGE       | count=33 WM_CHAR (0x0102) wParam=0x6a lParam=0x240001
+2026-12-20 11:08:43,989 | INFO |    12.286s | trial=01 | WX_TEXT_CHANGED      | length=10 installed=True
+2026-12-20 11:08:44,068 | INFO |    12.365s | trial=01 | NATIVE_MESSAGE       | count=34 WM_KEYUP (0x0101) wParam=0x4a lParam=0xc0240001
+2026-12-20 11:08:44,339 | INFO |    12.635s | trial=01 | NATIVE_MESSAGE       | count=35 WM_KEYDOWN (0x0100) wParam=0x4b lParam=0x250001
+2026-12-20 11:08:44,339 | INFO |    12.636s | trial=01 | NATIVE_MESSAGE       | count=36 WM_CHAR (0x0102) wParam=0x6b lParam=0x250001
+2026-12-20 11:08:44,341 | INFO |    12.637s | trial=01 | WX_TEXT_CHANGED      | length=11 installed=True
+2026-12-20 11:08:44,426 | INFO |    12.723s | trial=01 | NATIVE_MESSAGE       | count=37 WM_KEYUP (0x0101) wParam=0x4b lParam=0xc0250001
+2026-12-20 11:08:45,929 | INFO |    14.225s | trial=01 | NATIVE_MESSAGE       | count=38 WM_KEYDOWN (0x0100) wParam=0x25 lParam=0x14b0001
+2026-12-20 11:08:45,931 | INFO |    14.227s | trial=01 | NATIVE_MESSAGE       | count=39 WM_KEYUP (0x0101) wParam=0x25 lParam=0xc14b0001
+2026-12-20 11:08:46,234 | INFO |    14.531s | trial=01 | NATIVE_MESSAGE       | count=40 WM_KEYDOWN (0x0100) wParam=0x25 lParam=0x14b0001
+2026-12-20 11:08:46,235 | INFO |    14.532s | trial=01 | NATIVE_MESSAGE       | count=41 WM_KEYUP (0x0101) wParam=0x25 lParam=0xc14b0001
+2026-12-20 11:08:46,457 | INFO |    14.754s | trial=01 | NATIVE_MESSAGE       | count=42 WM_KEYDOWN (0x0100) wParam=0x25 lParam=0x14b0001
+2026-12-20 11:08:46,458 | INFO |    14.755s | trial=01 | NATIVE_MESSAGE       | count=43 WM_KEYUP (0x0101) wParam=0x25 lParam=0xc14b0001
+2026-12-20 11:08:46,699 | INFO |    14.995s | trial=01 | NATIVE_MESSAGE       | count=44 WM_KEYDOWN (0x0100) wParam=0x25 lParam=0x14b0001
+2026-12-20 11:08:46,700 | INFO |    14.996s | trial=01 | NATIVE_MESSAGE       | count=45 WM_KEYUP (0x0101) wParam=0x25 lParam=0xc14b0001
+2026-12-20 11:08:46,990 | INFO |    15.287s | trial=01 | NATIVE_MESSAGE       | count=46 WM_KEYDOWN (0x0100) wParam=0x25 lParam=0x14b0001
+2026-12-20 11:08:46,991 | INFO |    15.288s | trial=01 | NATIVE_MESSAGE       | count=47 WM_KEYUP (0x0101) wParam=0x25 lParam=0xc14b0001
+2026-12-20 11:08:47,358 | INFO |    15.655s | trial=01 | NATIVE_MESSAGE       | count=48 WM_KEYDOWN (0x0100) wParam=0x27 lParam=0x14d0001
+2026-12-20 11:08:47,360 | INFO |    15.656s | trial=01 | NATIVE_MESSAGE       | count=49 WM_KEYUP (0x0101) wParam=0x27 lParam=0xc14d0001
+2026-12-20 11:08:47,548 | INFO |    15.845s | trial=01 | NATIVE_MESSAGE       | count=50 WM_KEYDOWN (0x0100) wParam=0x27 lParam=0x14d0001
+2026-12-20 11:08:47,549 | INFO |    15.846s | trial=01 | NATIVE_MESSAGE       | count=51 WM_KEYUP (0x0101) wParam=0x27 lParam=0xc14d0001
+2026-12-20 11:08:47,730 | INFO |    16.026s | trial=01 | NATIVE_MESSAGE       | count=52 WM_KEYDOWN (0x0100) wParam=0x27 lParam=0x14d0001
+2026-12-20 11:08:47,731 | INFO |    16.027s | trial=01 | NATIVE_MESSAGE       | count=53 WM_KEYUP (0x0101) wParam=0x27 lParam=0xc14d0001
+2026-12-20 11:08:48,532 | INFO |    16.829s | trial=01 | NATIVE_MESSAGE       | count=54 WM_KEYDOWN (0x0100) wParam=0x8 lParam=0xe0001
+2026-12-20 11:08:48,532 | INFO |    16.829s | trial=01 | NATIVE_MESSAGE       | count=55 WM_CHAR (0x0102) wParam=0x8 lParam=0xe0001
+2026-12-20 11:08:48,534 | INFO |    16.830s | trial=01 | WX_TEXT_CHANGED      | length=10 installed=True
+2026-12-20 11:08:48,534 | INFO |    16.830s | trial=01 | NATIVE_MESSAGE       | count=56 WM_KEYUP (0x0101) wParam=0x8 lParam=0xc00e0001
+2026-12-20 11:08:48,798 | INFO |    17.095s | trial=01 | NATIVE_MESSAGE       | count=57 WM_KEYDOWN (0x0100) wParam=0x8 lParam=0xe0001
+2026-12-20 11:08:48,799 | INFO |    17.095s | trial=01 | NATIVE_MESSAGE       | count=58 WM_CHAR (0x0102) wParam=0x8 lParam=0xe0001
+2026-12-20 11:08:48,800 | INFO |    17.096s | trial=01 | WX_TEXT_CHANGED      | length=9 installed=True
+2026-12-20 11:08:48,800 | INFO |    17.097s | trial=01 | NATIVE_MESSAGE       | count=59 WM_KEYUP (0x0101) wParam=0x8 lParam=0xc00e0001
+2026-12-20 11:08:49,042 | INFO |    17.338s | trial=01 | NATIVE_MESSAGE       | count=60 WM_KEYDOWN (0x0100) wParam=0x8 lParam=0xe0001
+2026-12-20 11:08:49,042 | INFO |    17.339s | trial=01 | NATIVE_MESSAGE       | count=61 WM_CHAR (0x0102) wParam=0x8 lParam=0xe0001
+2026-12-20 11:08:49,043 | INFO |    17.340s | trial=01 | WX_TEXT_CHANGED      | length=8 installed=True
+2026-12-20 11:08:49,043 | INFO |    17.340s | trial=01 | NATIVE_MESSAGE       | count=62 WM_KEYUP (0x0101) wParam=0x8 lParam=0xc00e0001
+2026-12-20 11:08:49,640 | INFO |    17.936s | trial=01 | NATIVE_MESSAGE       | count=63 WM_KEYDOWN (0x0100) wParam=0x25 lParam=0x14b0001
+2026-12-20 11:08:49,641 | INFO |    17.937s | trial=01 | NATIVE_MESSAGE       | count=64 WM_KEYUP (0x0101) wParam=0x25 lParam=0xc14b0001
+2026-12-20 11:08:49,992 | INFO |    18.288s | trial=01 | NATIVE_MESSAGE       | count=65 WM_KEYDOWN (0x0100) wParam=0x27 lParam=0x14d0001
+2026-12-20 11:08:49,993 | INFO |    18.289s | trial=01 | NATIVE_MESSAGE       | count=66 WM_KEYUP (0x0101) wParam=0x27 lParam=0xc14d0001
+2026-12-20 11:08:50,209 | INFO |    18.505s | trial=01 | NATIVE_MESSAGE       | count=67 WM_KEYDOWN (0x0100) wParam=0x27 lParam=0x14d0001
+2026-12-20 11:08:50,210 | INFO |    18.506s | trial=01 | NATIVE_MESSAGE       | count=68 WM_KEYUP (0x0101) wParam=0x27 lParam=0xc14d0001
+2026-12-20 11:08:51,800 | INFO |    20.096s | trial=01 | NATIVE_MESSAGE       | count=69 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0
+2026-12-20 11:08:51,800 | INFO |    20.097s | trial=01 | WX_FOCUS_LOST        | 
+2026-12-20 11:09:11,223 | INFO |    39.519s | trial=01 | NATIVE_MESSAGE       | count=70 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0
+2026-12-20 11:09:11,223 | INFO |    39.520s | trial=01 | WX_FOCUS_GAINED      | 
+2026-12-20 11:09:16,649 | INFO |    44.945s | trial=01 | NATIVE_MESSAGE       | count=71 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001
+2026-12-20 11:09:16,650 | INFO |    44.946s | trial=02 | TRIAL_MARKER         | selection=(7, 7) installed=True native_count=71
+2026-12-20 11:09:16,766 | INFO |    45.063s | trial=02 | NATIVE_MESSAGE       | count=72 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001
+2026-12-20 11:09:21,760 | INFO |    50.056s | trial=02 | NATIVE_MESSAGE       | count=73 WM_KEYDOWN (0x0100) wParam=0x74 lParam=0x3f0001
+2026-12-20 11:09:21,760 | INFO |    50.057s | trial=02 | MOVE_REQUEST         | before=7 requested=0
+2026-12-20 11:09:21,760 | INFO |    50.057s | trial=02 | NATIVE_MESSAGE       | count=74 EM_SETSEL (0x00b1) wParam=0x0 lParam=0x0 requested=(0, 0)
+2026-12-20 11:09:21,762 | INFO |    50.058s | trial=02 | MOVE_RESULT          | selection=(0, 0) installed=True native_count=74
+2026-12-20 11:09:21,891 | INFO |    50.187s | trial=02 | NATIVE_MESSAGE       | count=75 WM_KEYUP (0x0101) wParam=0x74 lParam=0xc03f0001
+2026-12-20 11:09:22,434 | INFO |    50.730s | trial=02 | NATIVE_MESSAGE       | count=76 WM_KEYDOWN (0x0100) wParam=0x74 lParam=0x3f0001
+2026-12-20 11:09:22,434 | INFO |    50.731s | trial=02 | MOVE_REQUEST         | before=0 requested=4
+2026-12-20 11:09:22,435 | INFO |    50.731s | trial=02 | NATIVE_MESSAGE       | count=77 EM_SETSEL (0x00b1) wParam=0x4 lParam=0x4 requested=(4, 4)
+2026-12-20 11:09:22,436 | INFO |    50.732s | trial=02 | MOVE_RESULT          | selection=(4, 4) installed=True native_count=77
+2026-12-20 11:09:22,551 | INFO |    50.847s | trial=02 | NATIVE_MESSAGE       | count=78 WM_KEYUP (0x0101) wParam=0x74 lParam=0xc03f0001
+2026-12-20 11:09:23,278 | INFO |    51.574s | trial=02 | NATIVE_MESSAGE       | count=79 WM_KEYDOWN (0x0100) wParam=0x74 lParam=0x3f0001
+2026-12-20 11:09:23,278 | INFO |    51.575s | trial=02 | MOVE_REQUEST         | before=4 requested=0
+2026-12-20 11:09:23,278 | INFO |    51.575s | trial=02 | NATIVE_MESSAGE       | count=80 EM_SETSEL (0x00b1) wParam=0x0 lParam=0x0 requested=(0, 0)
+2026-12-20 11:09:23,280 | INFO |    51.576s | trial=02 | MOVE_RESULT          | selection=(0, 0) installed=True native_count=80
+2026-12-20 11:09:23,379 | INFO |    51.676s | trial=02 | NATIVE_MESSAGE       | count=81 WM_KEYUP (0x0101) wParam=0x74 lParam=0xc03f0001
+2026-12-20 11:09:24,725 | INFO |    53.022s | trial=02 | NATIVE_MESSAGE       | count=82 WM_KEYDOWN (0x0100) wParam=0x75 lParam=0x400001
+2026-12-20 11:09:24,726 | INFO |    53.022s | trial=02 | SAME_REQUEST         | before=0 requested=0
+2026-12-20 11:09:24,727 | INFO |    53.023s | trial=02 | NATIVE_MESSAGE       | count=83 EM_SETSEL (0x00b1) wParam=0x0 lParam=0x0 requested=(0, 0)
+2026-12-20 11:09:24,727 | INFO |    53.023s | trial=02 | SAME_RESULT          | selection=(0, 0) installed=True native_count=83
+2026-12-20 11:09:24,846 | INFO |    53.143s | trial=02 | NATIVE_MESSAGE       | count=84 WM_KEYUP (0x0101) wParam=0x75 lParam=0xc0400001
+2026-12-20 11:09:25,615 | INFO |    53.912s | trial=02 | NATIVE_MESSAGE       | count=85 WM_KEYDOWN (0x0100) wParam=0x75 lParam=0x400001
+2026-12-20 11:09:25,615 | INFO |    53.912s | trial=02 | SAME_REQUEST         | before=0 requested=0
+2026-12-20 11:09:25,615 | INFO |    53.912s | trial=02 | NATIVE_MESSAGE       | count=86 EM_SETSEL (0x00b1) wParam=0x0 lParam=0x0 requested=(0, 0)
+2026-12-20 11:09:25,615 | INFO |    53.912s | trial=02 | SAME_RESULT          | selection=(0, 0) installed=True native_count=86
+2026-12-20 11:09:25,764 | INFO |    54.060s | trial=02 | NATIVE_MESSAGE       | count=87 WM_KEYUP (0x0101) wParam=0x75 lParam=0xc0400001
+2026-12-20 11:09:26,361 | INFO |    54.657s | trial=02 | NATIVE_MESSAGE       | count=88 WM_KEYDOWN (0x0100) wParam=0x75 lParam=0x400001
+2026-12-20 11:09:26,361 | INFO |    54.658s | trial=02 | SAME_REQUEST         | before=0 requested=0
+2026-12-20 11:09:26,361 | INFO |    54.658s | trial=02 | NATIVE_MESSAGE       | count=89 EM_SETSEL (0x00b1) wParam=0x0 lParam=0x0 requested=(0, 0)
+2026-12-20 11:09:26,361 | INFO |    54.658s | trial=02 | SAME_RESULT          | selection=(0, 0) installed=True native_count=89
+2026-12-20 11:09:26,466 | INFO |    54.763s | trial=02 | NATIVE_MESSAGE       | count=90 WM_KEYUP (0x0101) wParam=0x75 lParam=0xc0400001
+2026-12-20 11:09:27,343 | INFO |    55.640s | trial=02 | NATIVE_MESSAGE       | count=91 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0
+2026-12-20 11:09:27,343 | INFO |    55.640s | trial=02 | WX_FOCUS_LOST        | 
+2026-12-20 11:10:04,151 | INFO |    92.448s | trial=02 | NATIVE_MESSAGE       | count=92 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0
+2026-12-20 11:10:04,151 | INFO |    92.448s | trial=02 | WX_FOCUS_GAINED      | 
+2026-12-20 11:10:08,157 | INFO |    96.454s | trial=02 | NATIVE_MESSAGE       | count=93 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001
+2026-12-20 11:10:08,158 | INFO |    96.454s | trial=03 | TRIAL_MARKER         | selection=(0, 0) installed=True native_count=93
+2026-12-20 11:10:08,264 | INFO |    96.560s | trial=03 | NATIVE_MESSAGE       | count=94 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001
+2026-12-20 11:10:10,348 | INFO |    98.644s | trial=03 | NATIVE_MESSAGE       | count=95 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x15b0001
+2026-12-20 11:10:10,863 | INFO |    99.159s | trial=03 | NATIVE_MESSAGE       | count=96 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:10,891 | INFO |    99.187s | trial=03 | NATIVE_MESSAGE       | count=97 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:10,923 | INFO |    99.220s | trial=03 | NATIVE_MESSAGE       | count=98 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:10,955 | INFO |    99.251s | trial=03 | NATIVE_MESSAGE       | count=99 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:10,985 | INFO |    99.282s | trial=03 | NATIVE_MESSAGE       | count=100 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,019 | INFO |    99.316s | trial=03 | NATIVE_MESSAGE       | count=101 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,047 | INFO |    99.344s | trial=03 | NATIVE_MESSAGE       | count=102 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,093 | INFO |    99.390s | trial=03 | NATIVE_MESSAGE       | count=103 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,126 | INFO |    99.422s | trial=03 | NATIVE_MESSAGE       | count=104 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,157 | INFO |    99.454s | trial=03 | NATIVE_MESSAGE       | count=105 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,191 | INFO |    99.488s | trial=03 | NATIVE_MESSAGE       | count=106 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,219 | INFO |    99.516s | trial=03 | NATIVE_MESSAGE       | count=107 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,254 | INFO |    99.550s | trial=03 | NATIVE_MESSAGE       | count=108 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,284 | INFO |    99.581s | trial=03 | NATIVE_MESSAGE       | count=109 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,316 | INFO |    99.612s | trial=03 | NATIVE_MESSAGE       | count=110 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,347 | INFO |    99.643s | trial=03 | NATIVE_MESSAGE       | count=111 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,377 | INFO |    99.673s | trial=03 | NATIVE_MESSAGE       | count=112 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,423 | INFO |    99.720s | trial=03 | NATIVE_MESSAGE       | count=113 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,454 | INFO |    99.750s | trial=03 | NATIVE_MESSAGE       | count=114 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,485 | INFO |    99.781s | trial=03 | NATIVE_MESSAGE       | count=115 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,519 | INFO |    99.816s | trial=03 | NATIVE_MESSAGE       | count=116 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,550 | INFO |    99.847s | trial=03 | NATIVE_MESSAGE       | count=117 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,578 | INFO |    99.875s | trial=03 | NATIVE_MESSAGE       | count=118 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,608 | INFO |    99.905s | trial=03 | NATIVE_MESSAGE       | count=119 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,641 | INFO |    99.937s | trial=03 | NATIVE_MESSAGE       | count=120 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,689 | INFO |    99.985s | trial=03 | NATIVE_MESSAGE       | count=121 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,718 | INFO |   100.014s | trial=03 | NATIVE_MESSAGE       | count=122 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,749 | INFO |   100.046s | trial=03 | NATIVE_MESSAGE       | count=123 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,780 | INFO |   100.077s | trial=03 | NATIVE_MESSAGE       | count=124 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,815 | INFO |   100.111s | trial=03 | NATIVE_MESSAGE       | count=125 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,842 | INFO |   100.138s | trial=03 | NATIVE_MESSAGE       | count=126 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,876 | INFO |   100.173s | trial=03 | NATIVE_MESSAGE       | count=127 WM_KEYDOWN (0x0100) wParam=0x5b lParam=0x415b0001
+2026-12-20 11:10:11,956 | INFO |   100.253s | trial=03 | NATIVE_MESSAGE       | count=128 WM_KEYUP (0x0101) wParam=0x6b lParam=0x804e0001
+2026-12-20 11:10:12,023 | INFO |   100.320s | trial=03 | NATIVE_MESSAGE       | count=129 WM_KEYUP (0x0101) wParam=0x5b lParam=0xc15b0001
+2026-12-20 11:10:18,228 | INFO |   106.524s | trial=03 | NATIVE_MESSAGE       | count=130 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xd001e
+2026-12-20 11:10:18,334 | INFO |   106.630s | trial=03 | NATIVE_MESSAGE       | count=131 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xd001e
+2026-12-20 11:10:19,451 | INFO |   107.748s | trial=03 | NATIVE_MESSAGE       | count=132 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xe0011
+2026-12-20 11:10:19,566 | INFO |   107.862s | trial=03 | NATIVE_MESSAGE       | count=133 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xe0011
+2026-12-20 11:10:20,189 | INFO |   108.485s | trial=03 | NATIVE_MESSAGE       | count=134 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xe0011
+2026-12-20 11:10:20,302 | INFO |   108.599s | trial=03 | NATIVE_MESSAGE       | count=135 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xe0011
+2026-12-20 11:10:20,855 | INFO |   109.152s | trial=03 | NATIVE_MESSAGE       | count=136 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xe0011
+2026-12-20 11:10:20,932 | INFO |   109.229s | trial=03 | NATIVE_MESSAGE       | count=137 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xe0011
+2026-12-20 11:10:21,738 | INFO |   110.034s | trial=03 | NATIVE_MESSAGE       | count=138 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0xf0018
+2026-12-20 11:10:21,838 | INFO |   110.134s | trial=03 | NATIVE_MESSAGE       | count=139 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0xf0018
+2026-12-20 11:10:22,802 | INFO |   111.098s | trial=03 | NATIVE_MESSAGE       | count=140 WM_LBUTTONDOWN (0x0201) wParam=0x1 lParam=0x100023
+2026-12-20 11:10:22,908 | INFO |   111.204s | trial=03 | NATIVE_MESSAGE       | count=141 WM_LBUTTONUP (0x0202) wParam=0x0 lParam=0x100023
+2026-12-20 11:10:25,695 | INFO |   113.991s | trial=03 | NATIVE_MESSAGE       | count=142 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0
+2026-12-20 11:10:25,695 | INFO |   113.991s | trial=03 | WX_FOCUS_LOST        | 
+2026-12-20 11:10:40,748 | INFO |   129.044s | trial=03 | NATIVE_MESSAGE       | count=143 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0
+2026-12-20 11:10:40,748 | INFO |   129.045s | trial=03 | WX_FOCUS_GAINED      | 
+2026-12-20 11:10:43,712 | INFO |   132.008s | trial=03 | NATIVE_MESSAGE       | count=144 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001
+2026-12-20 11:10:43,712 | INFO |   132.008s | trial=04 | TRIAL_MARKER         | selection=(5, 5) installed=True native_count=144
+2026-12-20 11:10:43,836 | INFO |   132.132s | trial=04 | NATIVE_MESSAGE       | count=145 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001
+2026-12-20 11:10:44,966 | INFO |   133.263s | trial=04 | NATIVE_MESSAGE       | count=146 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0
+2026-12-20 11:10:44,967 | INFO |   133.264s | trial=04 | WX_FOCUS_LOST        | 
+2026-12-20 11:10:49,662 | INFO |   137.959s | trial=04 | NATIVE_MESSAGE       | count=147 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0
+2026-12-20 11:10:49,662 | INFO |   137.959s | trial=04 | WX_FOCUS_GAINED      | 
+2026-12-20 11:10:53,044 | INFO |   141.340s | trial=04 | NATIVE_MESSAGE       | count=148 WM_KEYDOWN (0x0100) wParam=0x41 lParam=0x1e0001
+2026-12-20 11:10:53,044 | INFO |   141.341s | trial=04 | NATIVE_MESSAGE       | count=149 WM_CHAR (0x0102) wParam=0x61 lParam=0x1e0001
+2026-12-20 11:10:53,053 | INFO |   141.349s | trial=04 | WX_TEXT_CHANGED      | length=9 installed=True
+2026-12-20 11:10:53,186 | INFO |   141.482s | trial=04 | NATIVE_MESSAGE       | count=150 WM_KEYUP (0x0101) wParam=0x41 lParam=0xc01e0001
+2026-12-20 11:10:53,367 | INFO |   141.664s | trial=04 | NATIVE_MESSAGE       | count=151 WM_KEYDOWN (0x0100) wParam=0x44 lParam=0x200001
+2026-12-20 11:10:53,367 | INFO |   141.664s | trial=04 | NATIVE_MESSAGE       | count=152 WM_CHAR (0x0102) wParam=0x64 lParam=0x200001
+2026-12-20 11:10:53,369 | INFO |   141.665s | trial=04 | WX_TEXT_CHANGED      | length=10 installed=True
+2026-12-20 11:10:53,476 | INFO |   141.772s | trial=04 | NATIVE_MESSAGE       | count=153 WM_KEYUP (0x0101) wParam=0x44 lParam=0xc0200001
+2026-12-20 11:10:53,520 | INFO |   141.817s | trial=04 | NATIVE_MESSAGE       | count=154 WM_KEYDOWN (0x0100) wParam=0x53 lParam=0x1f0001
+2026-12-20 11:10:53,521 | INFO |   141.818s | trial=04 | NATIVE_MESSAGE       | count=155 WM_CHAR (0x0102) wParam=0x73 lParam=0x1f0001
+2026-12-20 11:10:53,528 | INFO |   141.825s | trial=04 | WX_TEXT_CHANGED      | length=11 installed=True
+2026-12-20 11:10:53,733 | INFO |   142.030s | trial=04 | NATIVE_MESSAGE       | count=156 WM_KEYUP (0x0101) wParam=0x53 lParam=0xc01f0001
+2026-12-20 11:10:53,735 | INFO |   142.031s | trial=04 | NATIVE_MESSAGE       | count=157 WM_KEYDOWN (0x0100) wParam=0x46 lParam=0x210001
+2026-12-20 11:10:53,735 | INFO |   142.032s | trial=04 | NATIVE_MESSAGE       | count=158 WM_CHAR (0x0102) wParam=0x66 lParam=0x210001
+2026-12-20 11:10:53,737 | INFO |   142.033s | trial=04 | WX_TEXT_CHANGED      | length=12 installed=True
+2026-12-20 11:10:53,860 | INFO |   142.157s | trial=04 | NATIVE_MESSAGE       | count=159 WM_KEYUP (0x0101) wParam=0x46 lParam=0xc0210001
+2026-12-20 11:10:56,395 | INFO |   144.692s | trial=04 | NATIVE_MESSAGE       | count=160 WM_KEYDOWN (0x0100) wParam=0x8 lParam=0xe0001
+2026-12-20 11:10:56,395 | INFO |   144.692s | trial=04 | NATIVE_MESSAGE       | count=161 WM_CHAR (0x0102) wParam=0x8 lParam=0xe0001
+2026-12-20 11:10:56,397 | INFO |   144.693s | trial=04 | WX_TEXT_CHANGED      | length=11 installed=True
+2026-12-20 11:10:56,397 | INFO |   144.693s | trial=04 | NATIVE_MESSAGE       | count=162 WM_KEYUP (0x0101) wParam=0x8 lParam=0xc00e0001
+2026-12-20 11:10:56,609 | INFO |   144.906s | trial=04 | NATIVE_MESSAGE       | count=163 WM_KEYDOWN (0x0100) wParam=0x8 lParam=0xe0001
+2026-12-20 11:10:56,609 | INFO |   144.906s | trial=04 | NATIVE_MESSAGE       | count=164 WM_CHAR (0x0102) wParam=0x8 lParam=0xe0001
+2026-12-20 11:10:56,611 | INFO |   144.907s | trial=04 | WX_TEXT_CHANGED      | length=10 installed=True
+2026-12-20 11:10:56,611 | INFO |   144.908s | trial=04 | NATIVE_MESSAGE       | count=165 WM_KEYUP (0x0101) wParam=0x8 lParam=0xc00e0001
+2026-12-20 11:10:56,767 | INFO |   145.064s | trial=04 | NATIVE_MESSAGE       | count=166 WM_KEYDOWN (0x0100) wParam=0x8 lParam=0xe0001
+2026-12-20 11:10:56,767 | INFO |   145.064s | trial=04 | NATIVE_MESSAGE       | count=167 WM_CHAR (0x0102) wParam=0x8 lParam=0xe0001
+2026-12-20 11:10:56,769 | INFO |   145.065s | trial=04 | WX_TEXT_CHANGED      | length=9 installed=True
+2026-12-20 11:10:56,769 | INFO |   145.065s | trial=04 | NATIVE_MESSAGE       | count=168 WM_KEYUP (0x0101) wParam=0x8 lParam=0xc00e0001
+2026-12-20 11:10:57,405 | INFO |   145.701s | trial=04 | NATIVE_MESSAGE       | count=169 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0
+2026-12-20 11:10:57,405 | INFO |   145.701s | trial=04 | WX_FOCUS_LOST        | 
+2026-12-20 11:11:15,747 | INFO |   164.043s | trial=04 | NATIVE_MESSAGE       | count=170 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0
+2026-12-20 11:11:15,747 | INFO |   164.043s | trial=04 | WX_FOCUS_GAINED      | 
+2026-12-20 11:11:17,294 | INFO |   165.590s | trial=04 | NATIVE_MESSAGE       | count=171 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001
+2026-12-20 11:11:17,294 | INFO |   165.590s | trial=05 | TRIAL_MARKER         | selection=(6, 6) installed=True native_count=171
+2026-12-20 11:11:17,410 | INFO |   165.706s | trial=05 | NATIVE_MESSAGE       | count=172 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001
+2026-12-20 11:11:18,356 | INFO |   166.653s | trial=05 | NATIVE_MESSAGE       | count=173 WM_KEYDOWN (0x0100) wParam=0x76 lParam=0x410001
+2026-12-20 11:11:18,357 | INFO |   166.654s | trial=05 | UNINSTALL            | Explicitly removed hook.
+2026-12-20 11:11:18,357 | INFO |   166.654s | trial=05 | HOOK_STATE           | selection=(6, 6) installed=False native_count=173
+2026-12-20 11:11:19,678 | INFO |   167.974s | trial=05 | WX_TEXT_CHANGED      | length=10 installed=False
+2026-12-20 11:11:19,770 | INFO |   168.067s | trial=05 | WX_TEXT_CHANGED      | length=11 installed=False
+2026-12-20 11:11:19,772 | INFO |   168.069s | trial=05 | WX_TEXT_CHANGED      | length=12 installed=False
+2026-12-20 11:11:19,790 | INFO |   168.086s | trial=05 | WX_TEXT_CHANGED      | length=13 installed=False
+2026-12-20 11:11:19,925 | INFO |   168.222s | trial=05 | WX_TEXT_CHANGED      | length=14 installed=False
+2026-12-20 11:11:20,002 | INFO |   168.298s | trial=05 | WX_TEXT_CHANGED      | length=15 installed=False
+2026-12-20 11:11:24,609 | INFO |   172.906s | trial=05 | WX_FOCUS_LOST        | 
+2026-12-20 11:11:27,630 | INFO |   175.926s | trial=05 | WX_FOCUS_GAINED      | 
+2026-12-20 11:11:30,242 | INFO |   178.539s | trial=05 | MOVE_REQUEST         | before=0 requested=4
+2026-12-20 11:11:30,248 | INFO |   178.545s | trial=05 | MOVE_RESULT          | selection=(4, 4) installed=False native_count=173
+2026-12-20 11:11:31,568 | INFO |   179.864s | trial=05 | WX_FOCUS_LOST        | 
+2026-12-20 11:11:43,395 | INFO |   191.691s | trial=05 | WX_FOCUS_GAINED      | 
+2026-12-20 11:11:46,471 | INFO |   194.768s | trial=06 | TRIAL_MARKER         | selection=(4, 4) installed=False native_count=173
+2026-12-20 11:11:48,503 | INFO |   196.800s | trial=06 | INSTALL              | Reinstalled hook.
+2026-12-20 11:11:48,503 | INFO |   196.800s | trial=06 | HOOK_STATE           | selection=(4, 4) installed=True native_count=173
+2026-12-20 11:11:48,611 | INFO |   196.907s | trial=06 | NATIVE_MESSAGE       | count=174 WM_KEYUP (0x0101) wParam=0x76 lParam=0xc0410001
+2026-12-20 11:11:50,241 | INFO |   198.538s | trial=06 | NATIVE_MESSAGE       | count=175 WM_KEYDOWN (0x0100) wParam=0x41 lParam=0x1e0001
+2026-12-20 11:11:50,241 | INFO |   198.538s | trial=06 | NATIVE_MESSAGE       | count=176 WM_CHAR (0x0102) wParam=0x61 lParam=0x1e0001
+2026-12-20 11:11:50,244 | INFO |   198.540s | trial=06 | WX_TEXT_CHANGED      | length=16 installed=True
+2026-12-20 11:11:50,336 | INFO |   198.633s | trial=06 | NATIVE_MESSAGE       | count=177 WM_KEYDOWN (0x0100) wParam=0x53 lParam=0x1f0001
+2026-12-20 11:11:50,337 | INFO |   198.634s | trial=06 | NATIVE_MESSAGE       | count=178 WM_CHAR (0x0102) wParam=0x73 lParam=0x1f0001
+2026-12-20 11:11:50,340 | INFO |   198.637s | trial=06 | WX_TEXT_CHANGED      | length=17 installed=True
+2026-12-20 11:11:50,344 | INFO |   198.641s | trial=06 | NATIVE_MESSAGE       | count=179 WM_KEYDOWN (0x0100) wParam=0x44 lParam=0x200001
+2026-12-20 11:11:50,344 | INFO |   198.641s | trial=06 | NATIVE_MESSAGE       | count=180 WM_CHAR (0x0102) wParam=0x64 lParam=0x200001
+2026-12-20 11:11:50,346 | INFO |   198.643s | trial=06 | WX_TEXT_CHANGED      | length=18 installed=True
+2026-12-20 11:11:50,379 | INFO |   198.675s | trial=06 | NATIVE_MESSAGE       | count=181 WM_KEYDOWN (0x0100) wParam=0x46 lParam=0x210001
+2026-12-20 11:11:50,379 | INFO |   198.675s | trial=06 | NATIVE_MESSAGE       | count=182 WM_CHAR (0x0102) wParam=0x66 lParam=0x210001
+2026-12-20 11:11:50,381 | INFO |   198.677s | trial=06 | WX_TEXT_CHANGED      | length=19 installed=True
+2026-12-20 11:11:50,426 | INFO |   198.723s | trial=06 | NATIVE_MESSAGE       | count=183 WM_KEYUP (0x0101) wParam=0x41 lParam=0xc01e0001
+2026-12-20 11:11:50,467 | INFO |   198.763s | trial=06 | NATIVE_MESSAGE       | count=184 WM_KEYUP (0x0101) wParam=0x46 lParam=0xc0210001
+2026-12-20 11:11:50,472 | INFO |   198.769s | trial=06 | NATIVE_MESSAGE       | count=185 WM_KEYUP (0x0101) wParam=0x44 lParam=0xc0200001
+2026-12-20 11:11:50,519 | INFO |   198.815s | trial=06 | NATIVE_MESSAGE       | count=186 WM_KEYUP (0x0101) wParam=0x53 lParam=0xc01f0001
+2026-12-20 11:11:52,013 | INFO |   200.310s | trial=06 | NATIVE_MESSAGE       | count=187 WM_KEYDOWN (0x0100) wParam=0x74 lParam=0x3f0001
+2026-12-20 11:11:52,013 | INFO |   200.310s | trial=06 | MOVE_REQUEST         | before=8 requested=0
+2026-12-20 11:11:52,013 | INFO |   200.310s | trial=06 | NATIVE_MESSAGE       | count=188 EM_SETSEL (0x00b1) wParam=0x0 lParam=0x0 requested=(0, 0)
+2026-12-20 11:11:52,015 | INFO |   200.312s | trial=06 | MOVE_RESULT          | selection=(0, 0) installed=True native_count=188
+2026-12-20 11:11:52,125 | INFO |   200.421s | trial=06 | NATIVE_MESSAGE       | count=189 WM_KEYUP (0x0101) wParam=0x74 lParam=0xc03f0001
+2026-12-20 11:11:54,041 | INFO |   202.338s | trial=06 | NATIVE_MESSAGE       | count=190 WM_KEYDOWN (0x0100) wParam=0x75 lParam=0x400001
+2026-12-20 11:11:54,041 | INFO |   202.338s | trial=06 | SAME_REQUEST         | before=0 requested=0
+2026-12-20 11:11:54,041 | INFO |   202.338s | trial=06 | NATIVE_MESSAGE       | count=191 EM_SETSEL (0x00b1) wParam=0x0 lParam=0x0 requested=(0, 0)
+2026-12-20 11:11:54,041 | INFO |   202.338s | trial=06 | SAME_RESULT          | selection=(0, 0) installed=True native_count=191
+2026-12-20 11:11:54,157 | INFO |   202.453s | trial=06 | NATIVE_MESSAGE       | count=192 WM_KEYUP (0x0101) wParam=0x75 lParam=0xc0400001
+2026-12-20 11:11:55,075 | INFO |   203.372s | trial=06 | NATIVE_MESSAGE       | count=193 WM_KILLFOCUS (0x0008) wParam=0x0 lParam=0x0
+2026-12-20 11:11:55,076 | INFO |   203.372s | trial=06 | WX_FOCUS_LOST        | 
+2026-12-20 11:12:05,313 | INFO |   213.609s | trial=06 | NATIVE_MESSAGE       | count=194 WM_SETFOCUS (0x0007) wParam=0x0 lParam=0x0
+2026-12-20 11:12:05,313 | INFO |   213.609s | trial=06 | WX_FOCUS_GAINED      | 
+2026-12-20 11:12:08,180 | INFO |   216.477s | trial=06 | NATIVE_MESSAGE       | count=195 WM_KEYDOWN (0x0100) wParam=0x77 lParam=0x420001
+2026-12-20 11:12:08,180 | INFO |   216.477s | trial=07 | TRIAL_MARKER         | selection=(0, 0) installed=True native_count=195
+2026-12-20 11:12:08,302 | INFO |   216.598s | trial=07 | NATIVE_MESSAGE       | count=196 WM_KEYUP (0x0101) wParam=0x77 lParam=0xc0420001
+2026-12-20 11:12:09,384 | INFO |   217.681s | trial=07 | NATIVE_MESSAGE       | count=197 WM_KEYDOWN (0x0100) wParam=0x78 lParam=0x430001
+2026-12-20 11:12:09,384 | INFO |   217.681s | trial=07 | CLOSE_REQUEST        | mode=explicit installed_before=True
+2026-12-20 11:12:09,386 | INFO |   217.682s | trial=07 | EXPLICIT_CLEANUP     | installed=False
+2026-12-20 11:12:09,403 | INFO |   217.699s | trial=07 | MAIN_LOOP_EXIT       | mode=explicit installed_after=False failures=0 logged_errors=0
+2026-12-20 11:12:09,403 | INFO | SHUTDOWN_RESULT | PASS
