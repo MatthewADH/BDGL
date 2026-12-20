@@ -1,0 +1,9 @@
+class NativeMessageHook:
+    def __init__(self, hwnd: int, callback):
+        ...
+
+    def install(self):
+        ...
+
+    def uninstall(self):
+        ...
