@@ -8,10 +8,22 @@ from ctypes import wintypes
 
 # Windows window destruction message.
 WM_NCDESTROY = 0x0082
+# Windows set selection message.
+EM_SETSEL = 0x00B1
 
 # Pointer-sized integer types for 32-bit and 64-bit compatibility.
 UINT_PTR = ctypes.c_size_t
 INT_PTR = ctypes.c_ssize_t
+
+# InSendMessageEx message status flags.ISMEX_NOSEND = 0x0000
+ISMEX_NOSEND = 0x0000
+ISMEX_SEND = 0x0001
+ISMEX_NOTIFY = 0x0002
+ISMEX_CALLBACK = 0x0004
+ISMEX_REPLIED = 0x0008
+
+# Flags indicating that a message was sent from another thread.
+CROSS_THREAD_MASK = ISMEX_SEND | ISMEX_NOTIFY | ISMEX_CALLBACK
 
 
 class NativeMessageHook:
@@ -24,6 +36,11 @@ class NativeMessageHook:
     The registered callback cannot consume or modify messages.
     Window destruction is handled internally by the hook.
 
+    The hook provides cross-thread message detection, allowing
+    observers to distinguish messages sent from another thread
+    from messages generated locally or delivered through the
+    message queue.
+
     Installation and removal must occur on the thread that owns
     the native window.
 
@@ -31,7 +48,6 @@ class NativeMessageHook:
     is installed to prevent garbage collection of the native
     callback.
     """
-
     def __init__(
         self,
         hwnd: int,
@@ -96,6 +112,14 @@ class NativeMessageHook:
         # Retain the native callback to prevent garbage collection
         # while Windows holds a reference to its function pointer.
         self._native_callback = callback_type(self._subclass_proc)
+
+        # Load the Windows User Interface library.
+        self._user32 = ctypes.WinDLL("user32")
+
+        # Configure InSendMessageEx for cross-thread message detection.
+        self._in_send_message_ex = self._user32.InSendMessageEx
+        self._in_send_message_ex.argtypes = [ctypes.c_void_p]
+        self._in_send_message_ex.restype = wintypes.DWORD
 
     def _subclass_proc(
         self,
@@ -193,6 +217,28 @@ class NativeMessageHook:
             raise OSError("RemoveWindowSubclass failed")
 
         self._is_installed = False
+
+    def is_cross_thread_message(self) -> bool:
+        """Determine whether the current message was sent from another thread.
+
+        Uses the Windows InSendMessageEx function to inspect the
+        delivery status of the message currently being processed.
+
+        This method should be called synchronously from within
+        the registered native message observer. The result
+        reflects the current message processing context rather
+        than the state of the hook instance.
+
+        A cross-thread message may originate from another thread
+        in the same process or from a different process.
+
+        Returns:
+            True if the current message was sent from another
+            thread, otherwise False.
+        """
+        return bool(
+            self._in_send_message_ex(None) & CROSS_THREAD_MASK
+        )        
 
     @property
     def is_installed(self) -> bool:

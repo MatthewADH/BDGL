@@ -11,8 +11,13 @@ if sys.platform == "win32":
     from bdgl.backends.windows.braille_text_control import (
         BrailleTextControl,
     )
-    from bdgl.input.events import InputEvent
+    from bdgl.input.events import InputEvent, CursorRoutingEvent
     from bdgl.input.queue import EventQueue
+
+    from bdgl.backends.windows.native import (
+        EM_SETSEL,
+        NativeMessageHook,
+    )
 
 
 @unittest.skipUnless(
@@ -709,6 +714,230 @@ class TestBrailleTextControl(unittest.TestCase):
                     self.assertEqual(
                         control.GetInsertionPoint(), expected
                     )
+
+class TestCursorRouting(unittest.TestCase):
+    """Test cursor routing through native selection messages."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        """Initialize wxPython if necessary."""
+        cls.app = wx.GetApp()
+
+        if cls.app is None:
+            cls.app = wx.App(False)
+
+    def setUp(self) -> None:
+        """Create a braille text control and mock message origin."""
+        self.cell_count = 18
+        self.event_queue = EventQueue[InputEvent]()
+
+        self.frame = wx.Frame(None)
+        self.addCleanup(self.frame.Destroy)
+
+        self.control = BrailleTextControl(
+            parent=self.frame,
+            cell_count=self.cell_count,
+            event_queue=self.event_queue,
+        )
+
+        self.origin_patcher = patch.object(
+            NativeMessageHook,
+            "is_cross_thread_message",
+            return_value=True,
+        )
+
+        self.mock_is_cross_thread = self.origin_patcher.start()
+        self.addCleanup(self.origin_patcher.stop)
+
+        self.event_queue.clear()
+
+    def send_selection(
+        self,
+        start: int,
+        end: int,
+        cross_thread: bool = True,
+    ) -> None:
+        """Simulate a native selection message.
+
+        Args:
+            start: Starting selection position.
+            end: Ending selection position.
+            cross_thread: Whether the message originated from
+                another thread.
+        """
+        self.mock_is_cross_thread.return_value = cross_thread
+
+        self.control._on_native_message(
+            EM_SETSEL,
+            start,
+            end,
+        )
+
+    def assert_routing_events(
+        self,
+        expected_indices: list[int],
+    ) -> None:
+        """Verify the type, number, and order of queued events.
+
+        Args:
+            expected_indices: Expected cell indices in FIFO order.
+        """
+        events = self.event_queue.drain()
+
+        self.assertEqual(len(events), len(expected_indices))
+
+        for event, expected_index in zip(
+            events,
+            expected_indices,
+        ):
+            self.assertIsInstance(event, CursorRoutingEvent)
+            self.assertEqual(event.cell_index, expected_index)
+
+    def test_valid_cursor_routing(self) -> None:
+        """A valid cross-thread selection generates a routing event."""
+        self.send_selection(5, 5)
+
+        self.assert_routing_events([5])
+        self.mock_is_cross_thread.assert_called_once_with()
+
+    def test_local_selection_ignored(self) -> None:
+        """Locally generated selections do not generate events."""
+        self.send_selection(5, 5, cross_thread=False)
+
+        self.assert_routing_events([])
+
+    def test_unrelated_message_ignored(self) -> None:
+        """Unrelated native messages do not generate routing events."""
+        WM_KEYDOWN = 0x0100
+
+        self.control._on_native_message(
+            WM_KEYDOWN,
+            5,
+            5,
+        )
+
+        self.assert_routing_events([])
+
+    def test_unrelated_message_skips_origin_detection(self) -> None:
+        """Message origin is not inspected for unrelated messages."""
+        WM_KEYDOWN = 0x0100
+
+        self.control._on_native_message(
+            WM_KEYDOWN,
+            0,
+            0,
+        )
+
+        self.mock_is_cross_thread.assert_not_called()
+
+    def test_first_cell(self) -> None:
+        """Routing to cell zero generates a valid event."""
+        self.send_selection(0, 0)
+
+        self.assert_routing_events([0])
+
+    def test_last_cell(self) -> None:
+        """Routing to the final display cell generates an event."""
+        last_cell = self.cell_count - 1
+
+        self.send_selection(last_cell, last_cell)
+
+        self.assert_routing_events([last_cell])
+
+    def test_negative_cell_index(self) -> None:
+        """A negative cell index does not generate an event."""
+        self.send_selection(-1, -1)
+
+        self.assert_routing_events([])
+
+    def test_cell_index_equal_to_cell_count(self) -> None:
+        """A position immediately after the final cell is rejected."""
+        self.send_selection(
+            self.cell_count,
+            self.cell_count,
+        )
+
+        self.assert_routing_events([])
+
+    def test_cell_index_beyond_display(self) -> None:
+        """A position beyond the display length is rejected."""
+        self.send_selection(
+            self.cell_count + 10,
+            self.cell_count + 10,
+        )
+
+        self.assert_routing_events([])
+
+    def test_forward_selection_range(self) -> None:
+        """A forward text selection is not a routing request."""
+        self.send_selection(3, 7)
+
+        self.assert_routing_events([])
+
+    def test_backward_selection_range(self) -> None:
+        """A backward text selection is not a routing request."""
+        self.send_selection(7, 3)
+
+        self.assert_routing_events([])
+
+    def test_native_selection_reset(self) -> None:
+        """Native selection reset parameters are rejected."""
+        unsigned_negative_one = ctypes.c_size_t(-1).value
+
+        self.send_selection(
+            unsigned_negative_one,
+            -1,
+        )
+
+        self.assert_routing_events([])
+
+    def test_select_all(self) -> None:
+        """A select-all request is not a routing event."""
+        self.send_selection(0, -1)
+
+        self.assert_routing_events([])
+
+    def test_repeated_routing_same_cell(self) -> None:
+        """Repeated routing requests generate independent events."""
+        self.send_selection(5, 5)
+        self.send_selection(5, 5)
+        self.send_selection(5, 5)
+
+        self.assert_routing_events([5, 5, 5])
+
+    def test_multiple_routing_events_preserve_order(self) -> None:
+        """Routing events are queued in the order received."""
+        self.send_selection(5, 5)
+        self.send_selection(10, 10)
+        self.send_selection(2, 2)
+        self.send_selection(17, 17)
+
+        self.assert_routing_events([5, 10, 2, 17])
+
+    def test_interleaved_local_and_cross_thread_messages(self) -> None:
+        """Local selection changes do not interfere with routing."""
+        self.send_selection(0, 0, cross_thread=False)
+        self.send_selection(5, 5, cross_thread=True)
+        self.send_selection(1, 1, cross_thread=False)
+        self.send_selection(10, 10, cross_thread=True)
+        self.send_selection(0, 0, cross_thread=False)
+        self.send_selection(2, 2, cross_thread=True)
+
+        self.assert_routing_events([5, 10, 2])
+
+    def test_invalid_messages_do_not_interfere_with_routing(self) -> None:
+        """Invalid requests do not affect subsequent valid requests."""
+        self.send_selection(5, 5)
+        self.send_selection(-1, -1)
+        self.send_selection(3, 7)
+        self.send_selection(18, 18)
+        self.send_selection(10, 10)
+
+        self.assert_routing_events([5, 10])
+
+
+if __name__ == "__main__":
+    unittest.main()
 
 
 if __name__ == "__main__":
