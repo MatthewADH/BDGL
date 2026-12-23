@@ -1,0 +1,77 @@
+2026-12-23 16:26:05,201 INFO wxPython version: 4.3.2 msw (phoenix) wxWidgets 3.3.4
+2026-12-23 16:26:05,249 INFO [0.036763] NATIVE #1 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-23 16:26:05,250 INFO [0.037025] NATIVE #2 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-23 16:26:05,251 INFO MANUAL CARET CHANGE requested=1 previous=1 selection=(1, 1)
+2026-12-23 16:26:05,251 INFO [0.038120] NATIVE #3 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:05,251 INFO MANUAL CARET CHANGE completed caret=1 selection=(1, 1)
+2026-12-23 16:26:05,252 INFO EXPERIMENT STARTED cells=18
+2026-12-23 16:26:05,252 INFO [0.039109] DEFERRED message=1 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:05,252 INFO [0.039440] DEFERRED message=2 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:05,252 INFO [0.039550] DEFERRED message=3 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:05,284 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:09,082 INFO MANUAL CARET CHANGE requested=1 previous=1 selection=(1, 1)
+2026-12-23 16:26:09,082 INFO [3.869480] NATIVE #4 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:09,082 INFO MANUAL CARET CHANGE completed caret=1 selection=(1, 1)
+2026-12-23 16:26:09,082 INFO [3.869784] DEFERRED message=4 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:13,711 INFO [8.498435] NATIVE #5 EM_SETSEL wparam=1 lparam=1 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:13,711 INFO [8.498757] DEFERRED message=5 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:13,721 INFO BDGL EVENT #1 cell=1 timestamp=287041.868490 elapsed=8.498697
+2026-12-23 16:26:13,894 INFO [8.681501] NATIVE #6 EM_SETSEL wparam=1 lparam=1 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:13,894 INFO [8.681785] DEFERRED message=6 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:13,905 INFO BDGL EVENT #2 cell=1 timestamp=287042.051495 elapsed=8.681701
+2026-12-23 16:26:14,021 INFO [8.808927] NATIVE #7 EM_SETSEL wparam=1 lparam=1 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,021 INFO [8.809174] DEFERRED message=7 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,033 INFO BDGL EVENT #3 cell=1 timestamp=287042.178914 elapsed=8.809121
+2026-12-23 16:26:14,204 INFO [8.991389] NATIVE #8 EM_SETSEL wparam=1 lparam=1 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,204 INFO [8.991635] DEFERRED message=8 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,221 INFO BDGL EVENT #4 cell=1 timestamp=287042.361376 elapsed=8.991583
+2026-12-23 16:26:14,336 INFO [9.123164] NATIVE #9 EM_SETSEL wparam=1 lparam=1 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,336 INFO [9.123411] DEFERRED message=9 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,344 INFO BDGL EVENT #5 cell=1 timestamp=287042.493152 elapsed=9.123359
+2026-12-23 16:26:14,517 INFO [9.304114] NATIVE #10 EM_SETSEL wparam=1 lparam=1 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,517 INFO [9.304385] DEFERRED message=10 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,540 INFO BDGL EVENT #6 cell=1 timestamp=287042.674117 elapsed=9.304324
+2026-12-23 16:26:14,642 INFO [9.429135] NATIVE #11 EM_SETSEL wparam=1 lparam=1 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,642 INFO [9.429436] DEFERRED message=11 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,657 INFO BDGL EVENT #7 cell=1 timestamp=287042.799167 elapsed=9.429374
+2026-12-23 16:26:14,835 INFO [9.622686] NATIVE #12 EM_SETSEL wparam=1 lparam=1 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,835 INFO [9.622933] DEFERRED message=12 caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:14,844 INFO BDGL EVENT #8 cell=1 timestamp=287042.992681 elapsed=9.622888
+2026-12-23 16:26:18,865 INFO MANUAL CARET CHANGE requested=5 previous=1 selection=(1, 1)
+2026-12-23 16:26:18,865 INFO [13.652856] NATIVE #13 EM_SETSEL wparam=5 lparam=5 cross_thread=False caret=1 selection=(1, 1) focus=True
+2026-12-23 16:26:18,868 INFO MANUAL CARET CHANGE completed caret=5 selection=(5, 5)
+2026-12-23 16:26:18,868 INFO [13.655716] DEFERRED message=13 caret=5 selection=(5, 5) focus=True
+2026-12-23 16:26:18,881 INFO STATE CHANGE caret=5 selection=(5, 5) focus=True
+2026-12-23 16:26:22,501 INFO MANUAL CARET CHANGE requested=2 previous=5 selection=(5, 5)
+2026-12-23 16:26:22,501 INFO [17.288607] NATIVE #14 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=5 selection=(5, 5) focus=True
+2026-12-23 16:26:22,502 INFO MANUAL CARET CHANGE completed caret=2 selection=(2, 2)
+2026-12-23 16:26:22,503 INFO [17.290710] DEFERRED message=14 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:22,503 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:26,460 INFO [21.247003] NATIVE #15 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:26,460 INFO [21.247292] DEFERRED message=15 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:26,476 INFO BDGL EVENT #9 cell=2 timestamp=287054.617063 elapsed=21.247270
+2026-12-23 16:26:26,579 INFO [21.367054] NATIVE #16 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:26,579 INFO [21.367310] DEFERRED message=16 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:26,597 INFO BDGL EVENT #10 cell=2 timestamp=287054.737049 elapsed=21.367256
+2026-12-23 16:26:26,771 INFO [21.558452] NATIVE #17 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:26,771 INFO [21.558715] DEFERRED message=17 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:26,785 INFO BDGL EVENT #11 cell=2 timestamp=287054.928448 elapsed=21.558655
+2026-12-23 16:26:26,896 INFO [21.684042] NATIVE #18 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:26,896 INFO [21.684302] DEFERRED message=18 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:26,915 INFO BDGL EVENT #12 cell=2 timestamp=287055.054037 elapsed=21.684244
+2026-12-23 16:26:27,019 INFO [21.806907] NATIVE #19 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,020 INFO [21.807164] DEFERRED message=19 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,033 INFO BDGL EVENT #13 cell=2 timestamp=287055.176903 elapsed=21.807109
+2026-12-23 16:26:27,207 INFO [21.994742] NATIVE #20 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,207 INFO [21.995009] DEFERRED message=20 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,220 INFO BDGL EVENT #14 cell=2 timestamp=287055.364744 elapsed=21.994951
+2026-12-23 16:26:27,330 INFO [22.117767] NATIVE #21 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,330 INFO [22.118056] DEFERRED message=21 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,344 INFO BDGL EVENT #15 cell=2 timestamp=287055.487779 elapsed=22.117986
+2026-12-23 16:26:27,709 INFO [22.496534] NATIVE #22 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,709 INFO [22.496803] DEFERRED message=22 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,723 INFO BDGL EVENT #16 cell=2 timestamp=287055.866533 elapsed=22.496739
+2026-12-23 16:26:27,836 INFO [22.623237] NATIVE #23 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,836 INFO [22.623507] DEFERRED message=23 caret=2 selection=(2, 2) focus=True
+2026-12-23 16:26:27,847 INFO BDGL EVENT #17 cell=2 timestamp=287055.993239 elapsed=22.623446
+2026-12-23 16:26:35,034 INFO EXPERIMENT COMPLETED routing_events=17 markers=0
