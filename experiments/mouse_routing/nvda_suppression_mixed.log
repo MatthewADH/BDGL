@@ -1,0 +1,75 @@
+2026-12-25 12:36:32,481 INFO wxPython version: 4.3.2 msw (phoenix) wxWidgets 3.3.4
+2026-12-25 12:36:32,540 INFO [0.050291] NATIVE #1 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:36:32,540 INFO [0.050525] NATIVE #2 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:36:32,541 INFO FRAME #1 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:36:32,541 INFO MANUAL CARET CHANGE requested=1 previous=1
+2026-12-25 12:36:32,541 INFO [0.051662] NATIVE #3 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=1 selection=(1, 1) focus=True
+2026-12-25 12:36:32,542 INFO MANUAL CARET CHANGE completed caret=1 selection=(1, 1)
+2026-12-25 12:36:32,542 INFO EXPERIMENT STARTED cells=18 refresh_interval=0
+2026-12-25 12:36:32,542 INFO [0.052468] DEFERRED message=1 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:36:32,542 INFO [0.052630] DEFERRED message=2 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:36:32,542 INFO [0.052716] DEFERRED message=3 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:36:32,550 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:36:36,179 INFO MANUAL CARET CHANGE requested=1 previous=1
+2026-12-25 12:36:36,181 INFO [3.689863] NATIVE #4 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=1 selection=(1, 1) focus=True
+2026-12-25 12:36:36,181 INFO MANUAL CARET CHANGE completed caret=1 selection=(1, 1)
+2026-12-25 12:36:36,183 INFO [3.692855] DEFERRED message=4 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:36:43,152 INFO [10.662730] NATIVE #5 EM_SETSEL wparam=5 lparam=5 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:36:43,153 INFO [10.664022] DEFERRED message=5 caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:43,165 INFO BDGL EVENT #1 cell=5 timestamp=1745.944280 elapsed=10.662941
+2026-12-25 12:36:43,165 INFO STATE CHANGE caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:44,188 INFO [11.697750] NATIVE #6 WM_LBUTTONDOWN wparam=1 lparam=49 cross_thread=False caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:44,188 INFO [11.698111] NATIVE #6 coordinates=(49, 0) hit_test=(0, 5)
+2026-12-25 12:36:44,188 INFO [11.698350] CONSUMED EVT_LEFT_DOWN coordinates=(49, 0) hit_test=(0, 5) caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:44,188 INFO [11.698490] DEFERRED message=6 caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:44,188 INFO [11.698656] NATIVE #7 WM_LBUTTONUP wparam=0 lparam=49 cross_thread=False caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:44,189 INFO [11.698873] NATIVE #7 coordinates=(49, 0) hit_test=(0, 5)
+2026-12-25 12:36:44,189 INFO [11.699081] CONSUMED EVT_LEFT_UP coordinates=(49, 0) hit_test=(0, 5) caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:44,189 INFO [11.699165] MOUSE CANDIDATE #1 cell=5
+2026-12-25 12:36:44,189 INFO [11.699232] DEFERRED message=7 caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:45,102 INFO [12.612594] NATIVE #8 WM_LBUTTONDOWN wparam=1 lparam=49 cross_thread=False caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:45,102 INFO [12.612900] NATIVE #8 coordinates=(49, 0) hit_test=(0, 5)
+2026-12-25 12:36:45,103 INFO [12.613142] CONSUMED EVT_LEFT_DOWN coordinates=(49, 0) hit_test=(0, 5) caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:45,103 INFO [12.613394] DEFERRED message=8 caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:45,103 INFO [12.613589] NATIVE #9 WM_LBUTTONUP wparam=0 lparam=49 cross_thread=False caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:45,103 INFO [12.613814] NATIVE #9 coordinates=(49, 0) hit_test=(0, 5)
+2026-12-25 12:36:45,104 INFO [12.614030] CONSUMED EVT_LEFT_UP coordinates=(49, 0) hit_test=(0, 5) caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:45,104 INFO [12.614117] MOUSE CANDIDATE #2 cell=5
+2026-12-25 12:36:45,104 INFO [12.614176] DEFERRED message=9 caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:48,039 INFO [15.549824] NATIVE #10 EM_SETSEL wparam=10 lparam=10 cross_thread=True caret=5 selection=(5, 5) focus=True
+2026-12-25 12:36:48,040 INFO [15.550982] DEFERRED message=10 caret=10 selection=(10, 10) focus=True
+2026-12-25 12:36:48,050 INFO BDGL EVENT #2 cell=10 timestamp=1750.831372 elapsed=15.550033
+2026-12-25 12:36:48,050 INFO STATE CHANGE caret=10 selection=(10, 10) focus=True
+2026-12-25 12:36:49,081 INFO [16.591555] NATIVE #11 WM_LBUTTONDOWN wparam=1 lparam=94 cross_thread=False caret=10 selection=(10, 10) focus=True
+2026-12-25 12:36:49,081 INFO [16.591873] NATIVE #11 coordinates=(94, 0) hit_test=(0, 10)
+2026-12-25 12:36:49,081 INFO [16.592110] CONSUMED EVT_LEFT_DOWN coordinates=(94, 0) hit_test=(0, 10) caret=10 selection=(10, 10) focus=True
+2026-12-25 12:36:49,082 INFO [16.592266] DEFERRED message=11 caret=10 selection=(10, 10) focus=True
+2026-12-25 12:36:50,089 INFO [17.599398] NATIVE #12 WM_LBUTTONDOWN wparam=1 lparam=94 cross_thread=False caret=10 selection=(10, 10) focus=True
+2026-12-25 12:36:50,089 INFO [17.599708] NATIVE #12 coordinates=(94, 0) hit_test=(0, 10)
+2026-12-25 12:36:50,090 INFO [17.599982] CONSUMED EVT_LEFT_DOWN coordinates=(94, 0) hit_test=(0, 10) caret=10 selection=(10, 10) focus=True
+2026-12-25 12:36:50,090 INFO [17.600110] DEFERRED message=12 caret=10 selection=(10, 10) focus=True
+2026-12-25 12:36:52,356 INFO [19.866806] NATIVE #13 EM_SETSEL wparam=17 lparam=17 cross_thread=True caret=10 selection=(10, 10) focus=True
+2026-12-25 12:36:52,358 INFO [19.868082] DEFERRED message=13 caret=17 selection=(17, 17) focus=True
+2026-12-25 12:36:52,360 INFO BDGL EVENT #3 cell=17 timestamp=1755.148359 elapsed=19.867020
+2026-12-25 12:36:52,360 INFO STATE CHANGE caret=17 selection=(17, 17) focus=True
+2026-12-25 12:36:53,471 INFO [20.981432] NATIVE #14 WM_LBUTTONDOWN wparam=1 lparam=157 cross_thread=False caret=17 selection=(17, 17) focus=True
+2026-12-25 12:36:53,471 INFO [20.981749] NATIVE #14 coordinates=(157, 0) hit_test=(0, 17)
+2026-12-25 12:36:53,472 INFO [20.981986] CONSUMED EVT_LEFT_DOWN coordinates=(157, 0) hit_test=(0, 17) caret=17 selection=(17, 17) focus=True
+2026-12-25 12:36:53,472 INFO [20.982124] DEFERRED message=14 caret=17 selection=(17, 17) focus=True
+2026-12-25 12:36:54,615 INFO [22.125236] NATIVE #15 WM_LBUTTONDOWN wparam=1 lparam=157 cross_thread=False caret=17 selection=(17, 17) focus=True
+2026-12-25 12:36:54,615 INFO [22.125546] NATIVE #15 coordinates=(157, 0) hit_test=(0, 17)
+2026-12-25 12:36:54,616 INFO [22.125784] CONSUMED EVT_LEFT_DOWN coordinates=(157, 0) hit_test=(0, 17) caret=17 selection=(17, 17) focus=True
+2026-12-25 12:36:54,616 INFO [22.125908] DEFERRED message=15 caret=17 selection=(17, 17) focus=True
+2026-12-25 12:36:56,461 INFO [23.971776] NATIVE #16 EM_SETSEL wparam=0 lparam=0 cross_thread=True caret=17 selection=(17, 17) focus=True
+2026-12-25 12:36:56,462 INFO [23.973112] DEFERRED message=16 caret=0 selection=(0, 0) focus=True
+2026-12-25 12:36:56,478 INFO BDGL EVENT #4 cell=0 timestamp=1759.253319 elapsed=23.971980
+2026-12-25 12:36:56,478 INFO STATE CHANGE caret=0 selection=(0, 0) focus=True
+2026-12-25 12:36:57,723 INFO [25.234064] NATIVE #17 WM_LBUTTONDOWN wparam=1 lparam=4 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:36:57,723 INFO [25.234373] NATIVE #17 coordinates=(4, 0) hit_test=(0, 0)
+2026-12-25 12:36:57,724 INFO [25.234607] CONSUMED EVT_LEFT_DOWN coordinates=(4, 0) hit_test=(0, 0) caret=0 selection=(0, 0) focus=True
+2026-12-25 12:36:57,724 INFO [25.234732] DEFERRED message=17 caret=0 selection=(0, 0) focus=True
+2026-12-25 12:36:58,774 INFO [26.284641] NATIVE #18 WM_LBUTTONDOWN wparam=1 lparam=4 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:36:58,775 INFO [26.284947] NATIVE #18 coordinates=(4, 0) hit_test=(0, 0)
+2026-12-25 12:36:58,775 INFO [26.285177] CONSUMED EVT_LEFT_DOWN coordinates=(4, 0) hit_test=(0, 0) caret=0 selection=(0, 0) focus=True
+2026-12-25 12:36:58,775 INFO [26.285303] DEFERRED message=18 caret=0 selection=(0, 0) focus=True
+2026-12-25 12:37:00,408 INFO EXPERIMENT COMPLETED selection_routing_events=4 mouse_routing_candidates=2 mouse_events=10 frames=1 markers=0

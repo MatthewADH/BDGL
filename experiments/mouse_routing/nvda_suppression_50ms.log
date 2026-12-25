@@ -1,0 +1,1421 @@
+2026-12-25 12:38:14,848 INFO wxPython version: 4.3.2 msw (phoenix) wxWidgets 3.3.4
+2026-12-25 12:38:14,906 INFO [0.048504] NATIVE #1 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:14,906 INFO [0.048736] NATIVE #2 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:14,907 INFO FRAME #1 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:14,907 INFO MANUAL CARET CHANGE requested=1 previous=1
+2026-12-25 12:38:14,908 INFO [0.050244] NATIVE #3 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:14,910 INFO MANUAL CARET CHANGE completed caret=1 selection=(1, 1)
+2026-12-25 12:38:14,910 INFO EXPERIMENT STARTED cells=18 refresh_interval=50
+2026-12-25 12:38:14,910 INFO [0.053159] DEFERRED message=1 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:14,912 INFO [0.053514] DEFERRED message=2 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:14,912 INFO [0.053690] DEFERRED message=3 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:14,923 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:14,972 INFO [0.114314] NATIVE #4 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:14,973 INFO [0.114625] NATIVE #5 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:14,974 INFO FRAME #2 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:14,974 INFO [0.116187] DEFERRED message=4 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:14,974 INFO [0.116290] DEFERRED message=5 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:14,984 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,038 INFO [0.180239] NATIVE #6 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,038 INFO [0.180458] NATIVE #7 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,040 INFO FRAME #3 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,040 INFO [0.182106] DEFERRED message=6 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,040 INFO [0.182203] DEFERRED message=7 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,052 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,098 INFO [0.240247] NATIVE #8 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,098 INFO [0.240455] NATIVE #9 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,099 INFO FRAME #4 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,099 INFO [0.241646] DEFERRED message=8 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,099 INFO [0.241743] DEFERRED message=9 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,111 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,161 INFO [0.303721] NATIVE #10 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,163 INFO [0.304908] NATIVE #11 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,172 INFO FRAME #5 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,172 INFO [0.313849] DEFERRED message=10 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,172 INFO [0.313960] DEFERRED message=11 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,173 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,238 INFO [0.380278] NATIVE #12 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,238 INFO [0.380595] NATIVE #13 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,239 INFO FRAME #6 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,239 INFO [0.382116] DEFERRED message=12 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,240 INFO [0.382210] DEFERRED message=13 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,255 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,300 INFO [0.442313] NATIVE #14 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,301 INFO [0.442652] NATIVE #15 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,302 INFO FRAME #7 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,303 INFO [0.444753] DEFERRED message=14 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,303 INFO [0.444856] DEFERRED message=15 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,315 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,363 INFO [0.505167] NATIVE #16 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,363 INFO [0.505434] NATIVE #17 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,365 INFO FRAME #8 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,365 INFO [0.507207] DEFERRED message=16 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,365 INFO [0.507302] DEFERRED message=17 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,376 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,425 INFO [0.567045] NATIVE #18 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,426 INFO [0.567936] NATIVE #19 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,434 INFO FRAME #9 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,434 INFO [0.576731] DEFERRED message=18 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,434 INFO [0.576890] DEFERRED message=19 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,438 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,485 INFO [0.627248] NATIVE #20 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,485 INFO [0.627773] NATIVE #21 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,487 INFO FRAME #10 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,487 INFO [0.629744] DEFERRED message=20 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,487 INFO [0.629838] DEFERRED message=21 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,502 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,547 INFO [0.689691] NATIVE #22 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,547 INFO [0.689955] NATIVE #23 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,550 INFO FRAME #11 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,550 INFO [0.692172] DEFERRED message=22 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,550 INFO [0.692266] DEFERRED message=23 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,563 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,611 INFO [0.753227] NATIVE #24 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,611 INFO [0.753442] NATIVE #25 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,613 INFO FRAME #12 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,613 INFO [0.755037] DEFERRED message=24 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,613 INFO [0.755131] DEFERRED message=25 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,627 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,677 INFO [0.818990] NATIVE #26 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,678 INFO [0.819946] NATIVE #27 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,685 INFO FRAME #13 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,685 INFO [0.827369] DEFERRED message=26 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,685 INFO [0.827465] DEFERRED message=27 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,689 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,759 INFO [0.901147] NATIVE #28 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,759 INFO [0.901366] NATIVE #29 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,760 INFO FRAME #14 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,760 INFO [0.902783] DEFERRED message=28 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,760 INFO [0.902876] DEFERRED message=29 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,774 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,812 INFO [0.954588] NATIVE #30 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,812 INFO [0.954814] NATIVE #31 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,814 INFO FRAME #15 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,814 INFO [0.956431] DEFERRED message=30 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,814 INFO [0.956524] DEFERRED message=31 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,828 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,875 INFO [1.017461] NATIVE #32 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,876 INFO [1.017761] NATIVE #33 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,878 INFO FRAME #16 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,878 INFO [1.020215] DEFERRED message=32 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,878 INFO [1.020311] DEFERRED message=33 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,893 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:15,940 INFO [1.081638] NATIVE #34 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,941 INFO [1.082528] NATIVE #35 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:15,949 INFO FRAME #17 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,950 INFO [1.091655] DEFERRED message=34 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,950 INFO [1.091751] DEFERRED message=35 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:15,955 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,003 INFO [1.144733] NATIVE #36 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,003 INFO [1.144945] NATIVE #37 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,004 INFO FRAME #18 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,005 INFO [1.146714] DEFERRED message=36 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,005 INFO [1.146809] DEFERRED message=37 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,019 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,062 INFO [1.204392] NATIVE #38 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,063 INFO [1.204607] NATIVE #39 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,064 INFO FRAME #19 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,064 INFO [1.206363] DEFERRED message=38 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,064 INFO [1.206454] DEFERRED message=39 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,080 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,129 INFO [1.271272] NATIVE #40 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,130 INFO [1.272176] NATIVE #41 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,138 INFO FRAME #20 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,138 INFO [1.280144] DEFERRED message=40 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,138 INFO [1.280235] DEFERRED message=41 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,142 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,193 INFO [1.334038] NATIVE #42 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,195 INFO [1.336445] NATIVE #43 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,201 INFO FRAME #21 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,202 INFO [1.343488] DEFERRED message=42 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,202 INFO [1.343588] DEFERRED message=43 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,203 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,267 INFO [1.408873] NATIVE #44 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,267 INFO [1.409195] NATIVE #45 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,269 INFO FRAME #22 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,269 INFO [1.411570] DEFERRED message=44 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,269 INFO [1.411665] DEFERRED message=45 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,282 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,329 INFO [1.471045] NATIVE #46 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,329 INFO [1.471254] NATIVE #47 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,330 INFO FRAME #23 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,331 INFO [1.472677] DEFERRED message=46 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,331 INFO [1.472771] DEFERRED message=47 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,345 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,392 INFO [1.533897] NATIVE #48 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,392 INFO [1.534447] NATIVE #49 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,394 INFO FRAME #24 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,394 INFO [1.536170] DEFERRED message=48 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,394 INFO [1.536491] DEFERRED message=49 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,406 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,455 INFO [1.597015] NATIVE #50 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,455 INFO [1.597292] NATIVE #51 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,457 INFO FRAME #25 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,457 INFO [1.599020] DEFERRED message=50 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,457 INFO [1.599127] DEFERRED message=51 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,470 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,516 INFO [1.657909] NATIVE #52 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,516 INFO [1.658118] NATIVE #53 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,517 INFO FRAME #26 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,517 INFO [1.659701] DEFERRED message=52 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,517 INFO [1.659837] DEFERRED message=53 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,534 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,581 INFO [1.723224] NATIVE #54 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,582 INFO [1.724124] NATIVE #55 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,591 INFO FRAME #27 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,591 INFO [1.732999] DEFERRED message=54 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,591 INFO [1.733093] DEFERRED message=55 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,595 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,647 INFO [1.788352] NATIVE #56 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,647 INFO [1.788747] NATIVE #57 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,648 INFO FRAME #28 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,648 INFO [1.790187] DEFERRED message=56 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,648 INFO [1.790280] DEFERRED message=57 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,657 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,705 INFO [1.846917] NATIVE #58 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,705 INFO [1.847132] NATIVE #59 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,706 INFO FRAME #29 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,707 INFO [1.848546] DEFERRED message=58 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,707 INFO [1.848639] DEFERRED message=59 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,719 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,771 INFO [1.912710] NATIVE #60 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,772 INFO [1.913594] NATIVE #61 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,780 INFO FRAME #30 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,780 INFO [1.922235] DEFERRED message=60 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,780 INFO [1.922331] DEFERRED message=61 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,781 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,856 INFO [1.998534] NATIVE #62 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,856 INFO [1.998755] NATIVE #63 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,857 INFO FRAME #31 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,857 INFO [2.000144] DEFERRED message=62 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,857 INFO [2.000237] DEFERRED message=63 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,859 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,915 INFO [2.056873] NATIVE #64 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,915 INFO [2.057089] NATIVE #65 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,917 INFO FRAME #32 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,917 INFO [2.058704] DEFERRED message=64 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,917 INFO [2.058797] DEFERRED message=65 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,928 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:16,974 INFO [2.116187] NATIVE #66 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,975 INFO [2.117341] NATIVE #67 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:16,982 INFO FRAME #33 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,982 INFO [2.124281] DEFERRED message=66 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,982 INFO [2.124375] DEFERRED message=67 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:16,984 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,050 INFO [2.191789] NATIVE #68 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,050 INFO [2.192089] NATIVE #69 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,052 INFO FRAME #34 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,052 INFO [2.193894] DEFERRED message=68 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,052 INFO [2.193989] DEFERRED message=69 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,063 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,110 INFO [2.251956] NATIVE #70 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,110 INFO [2.252279] NATIVE #71 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,112 INFO FRAME #35 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,112 INFO [2.254549] DEFERRED message=70 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,112 INFO [2.254644] DEFERRED message=71 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,125 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,172 INFO [2.314124] NATIVE #72 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,172 INFO [2.314429] NATIVE #73 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,174 INFO FRAME #36 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,174 INFO [2.316313] DEFERRED message=72 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,174 INFO [2.316407] DEFERRED message=73 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,187 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,238 INFO [2.380078] NATIVE #74 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,239 INFO [2.380957] NATIVE #75 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,246 INFO FRAME #37 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,246 INFO [2.389120] DEFERRED message=74 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,247 INFO [2.389215] DEFERRED message=75 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,251 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,306 INFO [2.447905] NATIVE #76 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,306 INFO [2.448931] NATIVE #77 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,314 INFO FRAME #38 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,314 INFO [2.455728] DEFERRED message=76 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,314 INFO [2.455827] DEFERRED message=77 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,315 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,375 INFO [2.516782] NATIVE #78 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,375 INFO [2.517132] NATIVE #79 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,377 INFO FRAME #39 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,378 INFO [2.519737] DEFERRED message=78 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,378 INFO [2.519888] DEFERRED message=79 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,394 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,438 INFO [2.579816] NATIVE #80 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,438 INFO [2.580037] NATIVE #81 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,440 INFO FRAME #40 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,440 INFO [2.581831] DEFERRED message=80 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,440 INFO [2.581926] DEFERRED message=81 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,458 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,501 INFO [2.643003] NATIVE #82 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,501 INFO [2.643306] NATIVE #83 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,503 INFO FRAME #41 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,503 INFO [2.645609] DEFERRED message=82 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,503 INFO [2.645703] DEFERRED message=83 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,524 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,568 INFO [2.710196] NATIVE #84 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,569 INFO [2.711074] NATIVE #85 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,576 INFO FRAME #42 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,576 INFO [2.718261] DEFERRED message=84 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,576 INFO [2.718355] DEFERRED message=85 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,578 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,628 INFO [2.770072] NATIVE #86 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,629 INFO [2.770966] NATIVE #87 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,637 INFO FRAME #43 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,637 INFO [2.778808] DEFERRED message=86 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,637 INFO [2.778901] DEFERRED message=87 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,641 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,698 INFO [2.839926] NATIVE #88 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,698 INFO [2.840139] NATIVE #89 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,699 INFO FRAME #44 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,699 INFO [2.841709] DEFERRED message=88 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,700 INFO [2.841804] DEFERRED message=89 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,712 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,750 INFO [2.892566] NATIVE #90 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,751 INFO [2.892887] NATIVE #91 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,752 INFO FRAME #45 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,752 INFO [2.894783] DEFERRED message=90 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,753 INFO [2.894878] DEFERRED message=91 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,771 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,815 INFO [2.956375] NATIVE #92 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,815 INFO [2.957017] NATIVE #93 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,815 INFO FRAME #46 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,816 INFO [2.958544] DEFERRED message=92 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,816 INFO [2.958641] DEFERRED message=93 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,830 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,875 INFO [3.017760] NATIVE #94 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,875 INFO [3.017966] NATIVE #95 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,878 INFO FRAME #47 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,878 INFO [3.019690] DEFERRED message=94 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,878 INFO [3.019785] DEFERRED message=95 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,894 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:17,939 INFO [3.081084] NATIVE #96 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,940 INFO [3.081974] NATIVE #97 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:17,948 INFO FRAME #48 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,949 INFO [3.091287] DEFERRED message=96 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,949 INFO [3.091815] DEFERRED message=97 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:17,956 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,009 INFO [3.150516] NATIVE #98 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,009 INFO [3.150766] NATIVE #99 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,011 INFO FRAME #49 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,011 INFO [3.152638] DEFERRED message=98 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,011 INFO [3.152732] DEFERRED message=99 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,023 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,071 INFO [3.213563] NATIVE #100 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,072 INFO [3.214442] NATIVE #101 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,078 INFO FRAME #50 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,078 INFO [3.220175] DEFERRED message=100 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,078 INFO [3.220274] DEFERRED message=101 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,079 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,144 INFO [3.286543] NATIVE #102 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,146 INFO [3.288426] NATIVE #103 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,153 INFO FRAME #51 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,153 INFO [3.295310] DEFERRED message=102 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,153 INFO [3.295405] DEFERRED message=103 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,159 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,215 INFO [3.357092] NATIVE #104 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,215 INFO [3.357299] NATIVE #105 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,216 INFO FRAME #52 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,217 INFO [3.358827] DEFERRED message=104 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,217 INFO [3.358921] DEFERRED message=105 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,218 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,270 INFO [3.412445] NATIVE #106 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,270 INFO [3.412749] NATIVE #107 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,271 INFO FRAME #53 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,272 INFO [3.414033] DEFERRED message=106 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,272 INFO [3.414130] DEFERRED message=107 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,284 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,333 INFO [3.474954] NATIVE #108 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,333 INFO [3.475171] NATIVE #109 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,335 INFO FRAME #54 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,335 INFO [3.477084] DEFERRED message=108 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,335 INFO [3.477176] DEFERRED message=109 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,346 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,392 INFO [3.533719] NATIVE #110 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,392 INFO [3.534157] NATIVE #111 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,393 INFO FRAME #55 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,394 INFO [3.535594] DEFERRED message=110 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,394 INFO [3.535690] DEFERRED message=111 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,407 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,448 INFO [3.589980] NATIVE #112 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,448 INFO [3.590184] NATIVE #113 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,450 INFO FRAME #56 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,450 INFO [3.591763] DEFERRED message=112 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,450 INFO [3.591856] DEFERRED message=113 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,460 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,507 INFO [3.649103] NATIVE #114 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,508 INFO [3.650141] NATIVE #115 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,516 INFO FRAME #57 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,518 INFO [3.659444] DEFERRED message=114 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,518 INFO [3.660587] DEFERRED message=115 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,519 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,581 INFO [3.723067] NATIVE #116 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,581 INFO [3.724009] NATIVE #117 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,588 INFO FRAME #58 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,588 INFO [3.730463] DEFERRED message=116 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,588 INFO [3.730557] DEFERRED message=117 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,593 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,646 INFO [3.787736] NATIVE #118 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,647 INFO [3.788600] NATIVE #119 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,653 INFO FRAME #59 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,653 INFO [3.794977] DEFERRED message=118 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,653 INFO [3.795076] DEFERRED message=119 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,658 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,713 INFO [3.854235] NATIVE #120 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,713 INFO [3.855106] NATIVE #121 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,722 INFO FRAME #60 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,722 INFO [3.864683] DEFERRED message=120 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,722 INFO [3.864782] DEFERRED message=121 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,724 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,787 INFO [3.928583] NATIVE #122 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,788 INFO [3.929470] NATIVE #123 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,796 INFO FRAME #61 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,796 INFO [3.937794] DEFERRED message=122 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,796 INFO [3.937890] DEFERRED message=123 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,798 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,863 INFO [4.005368] NATIVE #124 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,863 INFO [4.005700] NATIVE #125 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,865 INFO FRAME #62 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,865 INFO [4.007451] DEFERRED message=124 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,865 INFO [4.007546] DEFERRED message=125 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,877 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,916 INFO [4.058893] NATIVE #126 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,916 INFO [4.059102] NATIVE #127 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,918 INFO FRAME #63 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,918 INFO [4.060853] DEFERRED message=126 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,918 INFO [4.060947] DEFERRED message=127 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,921 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:18,973 INFO [4.114821] NATIVE #128 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,973 INFO [4.115021] NATIVE #129 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:18,974 INFO FRAME #64 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,974 INFO [4.116520] DEFERRED message=128 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,974 INFO [4.116613] DEFERRED message=129 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:18,987 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,032 INFO [4.174240] NATIVE #130 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,032 INFO [4.174523] NATIVE #131 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,034 INFO FRAME #65 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,034 INFO [4.176502] DEFERRED message=130 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,034 INFO [4.176598] DEFERRED message=131 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,049 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,095 INFO [4.237799] NATIVE #132 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,095 INFO [4.238019] NATIVE #133 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,097 INFO FRAME #66 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,097 INFO [4.239669] DEFERRED message=132 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,097 INFO [4.239764] DEFERRED message=133 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,111 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,149 INFO [4.291203] NATIVE #134 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,149 INFO [4.291419] NATIVE #135 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,151 INFO FRAME #67 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,151 INFO [4.292944] DEFERRED message=134 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,151 INFO [4.293038] DEFERRED message=135 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,165 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,204 INFO [4.346289] NATIVE #136 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,204 INFO [4.346497] NATIVE #137 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,206 INFO FRAME #68 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,206 INFO [4.348175] DEFERRED message=136 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,206 INFO [4.348271] DEFERRED message=137 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,223 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,271 INFO [4.413281] NATIVE #138 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,272 INFO [4.414156] NATIVE #139 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,279 INFO FRAME #69 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,279 INFO [4.421230] DEFERRED message=138 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,279 INFO [4.421327] DEFERRED message=139 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,285 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,331 INFO [4.473844] NATIVE #140 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,331 INFO [4.474052] NATIVE #141 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,334 INFO FRAME #70 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,334 INFO [4.475701] DEFERRED message=140 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,334 INFO [4.475793] DEFERRED message=141 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,344 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,393 INFO [4.535136] NATIVE #142 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,393 INFO [4.535364] NATIVE #143 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,395 INFO FRAME #71 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,395 INFO [4.537091] DEFERRED message=142 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,395 INFO [4.537184] DEFERRED message=143 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,410 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,454 INFO [4.596596] NATIVE #144 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,455 INFO [4.597605] NATIVE #145 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,464 INFO FRAME #72 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,464 INFO [4.606160] DEFERRED message=144 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,464 INFO [4.606254] DEFERRED message=145 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,474 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,519 INFO [4.661251] NATIVE #146 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,519 INFO [4.661451] NATIVE #147 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,521 INFO FRAME #73 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,521 INFO [4.663282] DEFERRED message=146 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,521 INFO [4.663377] DEFERRED message=147 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,535 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,580 INFO [4.722537] NATIVE #148 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,581 INFO [4.723510] NATIVE #149 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,589 INFO FRAME #74 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,590 INFO [4.731721] DEFERRED message=148 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,590 INFO [4.731816] DEFERRED message=149 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,599 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,643 INFO [4.784733] NATIVE #150 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,643 INFO [4.784984] NATIVE #151 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,645 INFO FRAME #75 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,645 INFO [4.786782] DEFERRED message=150 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,645 INFO [4.786874] DEFERRED message=151 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,661 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,710 INFO [4.851817] NATIVE #152 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,710 INFO [4.852045] NATIVE #153 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,712 INFO FRAME #76 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,712 INFO [4.853637] DEFERRED message=152 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,712 INFO [4.853730] DEFERRED message=153 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,723 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,770 INFO [4.912472] NATIVE #154 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,771 INFO [4.913341] NATIVE #155 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,779 INFO FRAME #77 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,780 INFO [4.921856] DEFERRED message=154 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,780 INFO [4.922372] DEFERRED message=155 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,785 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,831 INFO [4.972824] NATIVE #156 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,831 INFO [4.973203] NATIVE #157 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,833 INFO FRAME #78 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,833 INFO [4.975384] DEFERRED message=156 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,833 INFO [4.975478] DEFERRED message=157 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,847 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,884 INFO [5.025994] NATIVE #158 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,884 INFO [5.026343] NATIVE #159 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,885 INFO FRAME #79 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,885 INFO [5.027914] DEFERRED message=158 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,885 INFO [5.028008] DEFERRED message=159 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,898 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:19,941 INFO [5.083218] NATIVE #160 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,941 INFO [5.083528] NATIVE #161 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:19,943 INFO FRAME #80 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,943 INFO [5.085150] DEFERRED message=160 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,943 INFO [5.085246] DEFERRED message=161 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:19,955 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,005 INFO [5.147279] NATIVE #162 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,006 INFO [5.148175] NATIVE #163 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,010 INFO FRAME #81 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,010 INFO [5.152394] DEFERRED message=162 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,010 INFO [5.152490] DEFERRED message=163 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,015 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,064 INFO [5.205717] NATIVE #164 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,064 INFO [5.206147] NATIVE #165 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,067 INFO FRAME #82 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,067 INFO [5.208753] DEFERRED message=164 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,067 INFO [5.208847] DEFERRED message=165 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,087 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,119 INFO [5.261382] NATIVE #166 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,120 INFO [5.262545] NATIVE #167 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,129 INFO FRAME #83 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,129 INFO [5.271366] DEFERRED message=166 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,129 INFO [5.271469] DEFERRED message=167 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,130 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,192 INFO [5.334286] NATIVE #168 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,193 INFO [5.335174] NATIVE #169 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,199 INFO FRAME #84 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,199 INFO [5.341471] DEFERRED message=168 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,199 INFO [5.341566] DEFERRED message=169 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,205 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,255 INFO [5.396780] NATIVE #170 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,255 INFO [5.396986] NATIVE #171 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,256 INFO FRAME #85 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,256 INFO [5.398531] DEFERRED message=170 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,256 INFO [5.398625] DEFERRED message=171 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,268 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,320 INFO [5.462993] NATIVE #172 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,320 INFO [5.463208] NATIVE #173 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,322 INFO FRAME #86 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,322 INFO [5.465023] DEFERRED message=172 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,322 INFO [5.465118] DEFERRED message=173 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,337 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,379 INFO [5.521149] NATIVE #174 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,380 INFO [5.521999] NATIVE #175 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,387 INFO FRAME #87 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,387 INFO [5.529199] DEFERRED message=174 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,387 INFO [5.529294] DEFERRED message=175 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,393 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,442 INFO [5.583474] NATIVE #176 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,443 INFO [5.584370] NATIVE #177 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,449 INFO FRAME #88 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,449 INFO [5.591231] DEFERRED message=176 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,449 INFO [5.591326] DEFERRED message=177 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,452 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,510 INFO [5.651899] NATIVE #178 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,510 INFO [5.652102] NATIVE #179 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,512 INFO FRAME #89 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,512 INFO [5.653915] DEFERRED message=178 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,512 INFO [5.654012] DEFERRED message=179 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,525 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,571 INFO [5.713177] NATIVE #180 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,572 INFO [5.713998] NATIVE #181 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,577 INFO FRAME #90 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,577 INFO [5.718785] DEFERRED message=180 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,577 INFO [5.718881] DEFERRED message=181 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,578 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,629 INFO [5.772011] NATIVE #182 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,630 INFO [5.772228] NATIVE #183 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,632 INFO FRAME #91 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,632 INFO [5.773905] DEFERRED message=182 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,632 INFO [5.773999] DEFERRED message=183 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,643 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,691 INFO [5.832905] NATIVE #184 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,691 INFO [5.833104] NATIVE #185 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,692 INFO FRAME #92 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,692 INFO [5.834744] DEFERRED message=184 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,692 INFO [5.834841] DEFERRED message=185 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,704 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,761 INFO [5.903484] NATIVE #186 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,763 INFO [5.905018] NATIVE #187 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,770 INFO FRAME #93 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,770 INFO [5.912517] DEFERRED message=186 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,770 INFO [5.912619] DEFERRED message=187 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,771 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,834 INFO [5.976856] NATIVE #188 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,834 INFO [5.977066] NATIVE #189 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,836 INFO FRAME #94 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,836 INFO [5.978641] DEFERRED message=188 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,836 INFO [5.978734] DEFERRED message=189 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,846 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,890 INFO [6.032564] NATIVE #190 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,891 INFO [6.032967] NATIVE #191 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,893 INFO FRAME #95 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,893 INFO [6.034856] DEFERRED message=190 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,893 INFO [6.034953] DEFERRED message=191 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,907 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:20,963 INFO [6.105323] NATIVE #192 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,964 INFO [6.105759] NATIVE #193 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:20,964 INFO FRAME #96 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,965 INFO [6.107420] DEFERRED message=192 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,965 INFO [6.107515] DEFERRED message=193 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:20,980 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,021 INFO [6.162955] NATIVE #194 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,021 INFO [6.163184] NATIVE #195 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,022 INFO FRAME #97 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,022 INFO [6.164763] DEFERRED message=194 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,022 INFO [6.164858] DEFERRED message=195 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,036 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,080 INFO [6.222810] NATIVE #196 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,081 INFO [6.223692] NATIVE #197 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,089 INFO FRAME #98 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,089 INFO [6.230964] DEFERRED message=196 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,089 INFO [6.231059] DEFERRED message=197 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,096 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,146 INFO [6.288875] NATIVE #198 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,147 INFO [6.289812] NATIVE #199 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,155 INFO FRAME #99 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,155 INFO [6.296598] DEFERRED message=198 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,155 INFO [6.296692] DEFERRED message=199 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,165 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,209 INFO [6.351253] NATIVE #200 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,209 INFO [6.351545] NATIVE #201 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,210 INFO FRAME #100 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,211 INFO [6.352926] DEFERRED message=200 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,211 INFO [6.353020] DEFERRED message=201 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,226 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,266 INFO [6.408051] NATIVE #202 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,266 INFO [6.408340] NATIVE #203 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,268 INFO FRAME #101 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,268 INFO [6.410324] DEFERRED message=202 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,268 INFO [6.410419] DEFERRED message=203 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,282 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,331 INFO [6.473011] NATIVE #204 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,331 INFO [6.473435] NATIVE #205 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,333 INFO FRAME #102 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,333 INFO [6.475669] DEFERRED message=204 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,334 INFO [6.475764] DEFERRED message=205 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,345 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,401 INFO [6.542797] NATIVE #206 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,402 INFO [6.543711] NATIVE #207 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,406 INFO FRAME #103 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,406 INFO [6.548369] DEFERRED message=206 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,406 INFO [6.548466] DEFERRED message=207 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,407 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,469 INFO [6.611572] NATIVE #208 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,469 INFO [6.611800] NATIVE #209 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,471 INFO FRAME #104 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,471 INFO [6.613404] DEFERRED message=208 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,471 INFO [6.613497] DEFERRED message=209 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,489 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,524 INFO [6.665863] NATIVE #210 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,524 INFO [6.666239] NATIVE #211 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,526 INFO FRAME #105 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,527 INFO [6.668753] DEFERRED message=210 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,527 INFO [6.668897] DEFERRED message=211 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,539 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,585 INFO [6.726940] NATIVE #212 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,587 INFO [6.728291] NATIVE #213 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,591 INFO FRAME #106 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,591 INFO [6.732970] DEFERRED message=212 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,591 INFO [6.733064] DEFERRED message=213 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,598 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,643 INFO [6.785983] NATIVE #214 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,643 INFO [6.786289] NATIVE #215 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,644 INFO FRAME #107 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,645 INFO [6.787402] DEFERRED message=214 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,645 INFO [6.787497] DEFERRED message=215 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,657 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,662 INFO [6.804447] NATIVE #216 EM_SETSEL wparam=9 lparam=9 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,663 INFO [6.805628] DEFERRED message=216 caret=9 selection=(9, 9) focus=True
+2026-12-25 12:38:21,675 INFO BDGL EVENT #1 cell=9 timestamp=1844.454058 elapsed=6.804639
+2026-12-25 12:38:21,676 INFO STATE CHANGE caret=9 selection=(9, 9) focus=True
+2026-12-25 12:38:21,705 INFO [6.847385] NATIVE #217 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,705 INFO [6.847670] NATIVE #218 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,708 INFO FRAME #108 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,708 INFO [6.849744] DEFERRED message=217 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,708 INFO [6.849839] DEFERRED message=218 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,720 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,774 INFO [6.915991] NATIVE #219 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,774 INFO [6.916209] NATIVE #220 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,776 INFO FRAME #109 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,776 INFO [6.917904] DEFERRED message=219 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,776 INFO [6.917999] DEFERRED message=220 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,786 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,805 INFO [6.947113] NATIVE #221 EM_SETSEL wparam=9 lparam=9 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,806 INFO [6.948374] DEFERRED message=221 caret=9 selection=(9, 9) focus=True
+2026-12-25 12:38:21,815 INFO BDGL EVENT #2 cell=9 timestamp=1844.596732 elapsed=6.947314
+2026-12-25 12:38:21,815 INFO STATE CHANGE caret=9 selection=(9, 9) focus=True
+2026-12-25 12:38:21,829 INFO [6.971344] NATIVE #222 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,829 INFO [6.971529] NATIVE #223 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,831 INFO FRAME #110 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,831 INFO [6.973118] DEFERRED message=222 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,831 INFO [6.973213] DEFERRED message=223 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,845 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,894 INFO [7.035904] NATIVE #224 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,895 INFO [7.036791] NATIVE #225 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,902 INFO FRAME #111 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,902 INFO [7.044117] DEFERRED message=224 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,902 INFO [7.044212] DEFERRED message=225 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,908 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:21,959 INFO [7.100225] NATIVE #226 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,959 INFO [7.101102] NATIVE #227 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:21,966 INFO FRAME #112 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,967 INFO [7.108510] DEFERRED message=226 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,967 INFO [7.108676] DEFERRED message=227 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:21,974 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,019 INFO [7.161457] NATIVE #228 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,019 INFO [7.161739] NATIVE #229 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,021 INFO FRAME #113 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,021 INFO [7.163329] DEFERRED message=228 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,021 INFO [7.163423] DEFERRED message=229 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,035 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,081 INFO [7.223458] NATIVE #230 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,081 INFO [7.223703] NATIVE #231 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,082 INFO FRAME #114 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,082 INFO [7.225345] DEFERRED message=230 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,083 INFO [7.225444] DEFERRED message=231 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,095 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,144 INFO [7.286352] NATIVE #232 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,144 INFO [7.286606] NATIVE #233 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,145 INFO FRAME #115 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,146 INFO [7.288268] DEFERRED message=232 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,146 INFO [7.288363] DEFERRED message=233 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,160 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,204 INFO [7.346200] NATIVE #234 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,205 INFO [7.346864] NATIVE #235 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,211 INFO FRAME #116 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,211 INFO [7.352924] DEFERRED message=234 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,211 INFO [7.353022] DEFERRED message=235 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,228 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,274 INFO [7.416796] NATIVE #236 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,275 INFO [7.417686] NATIVE #237 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,282 INFO FRAME #117 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,282 INFO [7.424935] DEFERRED message=236 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,283 INFO [7.425041] DEFERRED message=237 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,284 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,348 INFO [7.489524] NATIVE #238 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,349 INFO [7.490683] NATIVE #239 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,357 INFO FRAME #118 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,357 INFO [7.498745] DEFERRED message=238 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,357 INFO [7.498837] DEFERRED message=239 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,363 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,408 INFO [7.550703] NATIVE #240 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,409 INFO [7.551584] NATIVE #241 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,417 INFO FRAME #119 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,417 INFO [7.559178] DEFERRED message=240 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,417 INFO [7.559272] DEFERRED message=241 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,426 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,469 INFO [7.610895] NATIVE #242 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,469 INFO [7.611105] NATIVE #243 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,471 INFO FRAME #120 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,471 INFO [7.612799] DEFERRED message=242 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,471 INFO [7.612892] DEFERRED message=243 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,493 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,537 INFO [7.678845] NATIVE #244 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,538 INFO [7.679703] NATIVE #245 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,546 INFO FRAME #121 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,546 INFO [7.687890] DEFERRED message=244 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,546 INFO [7.687987] DEFERRED message=245 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,547 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,554 INFO [7.695624] NATIVE #246 EM_SETSEL wparam=10 lparam=10 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,555 INFO [7.696673] DEFERRED message=246 caret=10 selection=(10, 10) focus=True
+2026-12-25 12:38:22,565 INFO BDGL EVENT #3 cell=10 timestamp=1845.345208 elapsed=7.695789
+2026-12-25 12:38:22,565 INFO STATE CHANGE caret=10 selection=(10, 10) focus=True
+2026-12-25 12:38:22,613 INFO [7.755192] NATIVE #247 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,613 INFO [7.755422] NATIVE #248 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,615 INFO FRAME #122 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,615 INFO [7.757380] DEFERRED message=247 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,615 INFO [7.757475] DEFERRED message=248 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,627 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,679 INFO [7.821227] NATIVE #249 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,679 INFO [7.821435] NATIVE #250 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,680 INFO FRAME #123 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,681 INFO [7.823005] DEFERRED message=249 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,681 INFO [7.823099] DEFERRED message=250 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,693 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,738 INFO [7.880199] NATIVE #251 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,739 INFO [7.881087] NATIVE #252 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,747 INFO FRAME #124 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,747 INFO [7.889166] DEFERRED message=251 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,747 INFO [7.889263] DEFERRED message=252 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,753 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,798 INFO [7.939818] NATIVE #253 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,798 INFO [7.940022] NATIVE #254 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,799 INFO FRAME #125 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,799 INFO [7.941542] DEFERRED message=253 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,799 INFO [7.941634] DEFERRED message=254 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,820 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,865 INFO [8.007218] NATIVE #255 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,865 INFO [8.007506] NATIVE #256 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,867 INFO FRAME #126 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,867 INFO [8.008989] DEFERRED message=255 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,867 INFO [8.009082] DEFERRED message=256 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,879 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,926 INFO [8.068460] NATIVE #257 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,927 INFO [8.069336] NATIVE #258 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,935 INFO FRAME #127 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,935 INFO [8.077736] DEFERRED message=257 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,935 INFO [8.077831] DEFERRED message=258 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,938 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:22,989 INFO [8.131311] NATIVE #259 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,990 INFO [8.132180] NATIVE #260 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:22,998 INFO FRAME #128 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,998 INFO [8.139889] DEFERRED message=259 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:22,998 INFO [8.139986] DEFERRED message=260 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,003 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,055 INFO [8.196958] NATIVE #261 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,055 INFO [8.197174] NATIVE #262 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,056 INFO FRAME #129 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,057 INFO [8.198997] DEFERRED message=261 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,057 INFO [8.199098] DEFERRED message=262 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,068 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,112 INFO [8.254031] NATIVE #263 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,112 INFO [8.254322] NATIVE #264 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,115 INFO FRAME #130 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,115 INFO [8.256873] DEFERRED message=263 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,115 INFO [8.256974] DEFERRED message=264 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,125 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,176 INFO [8.318706] NATIVE #265 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,176 INFO [8.318929] NATIVE #266 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,178 INFO FRAME #131 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,178 INFO [8.320550] DEFERRED message=265 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,178 INFO [8.320695] DEFERRED message=266 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,185 INFO [8.327494] NATIVE #267 EM_SETSEL wparam=12 lparam=12 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,187 INFO [8.328627] DEFERRED message=267 caret=12 selection=(12, 12) focus=True
+2026-12-25 12:38:23,189 INFO BDGL EVENT #4 cell=12 timestamp=1845.977132 elapsed=8.327713
+2026-12-25 12:38:23,189 INFO STATE CHANGE caret=12 selection=(12, 12) focus=True
+2026-12-25 12:38:23,241 INFO [8.383452] NATIVE #268 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,241 INFO [8.383899] NATIVE #269 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,243 INFO FRAME #132 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,243 INFO [8.385517] DEFERRED message=268 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,243 INFO [8.385618] DEFERRED message=269 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,250 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,300 INFO [8.442186] NATIVE #270 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,300 INFO [8.442574] NATIVE #271 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,301 INFO FRAME #133 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,301 INFO [8.443971] DEFERRED message=270 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,302 INFO [8.444071] DEFERRED message=271 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,313 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,364 INFO [8.506260] NATIVE #272 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,365 INFO [8.507116] NATIVE #273 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,373 INFO FRAME #134 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,373 INFO [8.515174] DEFERRED message=272 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,373 INFO [8.515269] DEFERRED message=273 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,376 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,429 INFO [8.571331] NATIVE #274 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,429 INFO [8.571620] NATIVE #275 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,431 INFO FRAME #135 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,431 INFO [8.573112] DEFERRED message=274 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,431 INFO [8.573206] DEFERRED message=275 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,442 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,485 INFO [8.628086] NATIVE #276 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,485 INFO [8.628362] NATIVE #277 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,488 INFO FRAME #136 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,488 INFO [8.629998] DEFERRED message=276 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,488 INFO [8.630091] DEFERRED message=277 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,501 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,548 INFO [8.690399] NATIVE #278 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,548 INFO [8.690602] NATIVE #279 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,550 INFO FRAME #137 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,550 INFO [8.692440] DEFERRED message=278 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,550 INFO [8.692534] DEFERRED message=279 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,562 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,589 INFO [8.731187] NATIVE #280 EM_SETSEL wparam=6 lparam=6 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,590 INFO [8.732338] DEFERRED message=280 caret=6 selection=(6, 6) focus=True
+2026-12-25 12:38:23,599 INFO BDGL EVENT #5 cell=6 timestamp=1846.380810 elapsed=8.731392
+2026-12-25 12:38:23,599 INFO STATE CHANGE caret=6 selection=(6, 6) focus=True
+2026-12-25 12:38:23,613 INFO [8.755147] NATIVE #281 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,613 INFO [8.755376] NATIVE #282 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,615 INFO FRAME #138 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,615 INFO [8.757147] DEFERRED message=281 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,615 INFO [8.757250] DEFERRED message=282 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,626 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,677 INFO [8.819306] NATIVE #283 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,678 INFO [8.820173] NATIVE #284 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,685 INFO FRAME #139 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,685 INFO [8.827246] DEFERRED message=283 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,685 INFO [8.827340] DEFERRED message=284 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,692 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,696 INFO [8.838876] NATIVE #285 EM_SETSEL wparam=6 lparam=6 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,698 INFO [8.840192] DEFERRED message=285 caret=6 selection=(6, 6) focus=True
+2026-12-25 12:38:23,703 INFO BDGL EVENT #6 cell=6 timestamp=1846.488470 elapsed=8.839051
+2026-12-25 12:38:23,704 INFO STATE CHANGE caret=6 selection=(6, 6) focus=True
+2026-12-25 12:38:23,742 INFO [8.884578] NATIVE #286 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,742 INFO [8.884828] NATIVE #287 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,744 INFO FRAME #140 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,744 INFO [8.886321] DEFERRED message=286 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,744 INFO [8.886414] DEFERRED message=287 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,756 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,801 INFO [8.943135] NATIVE #288 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,801 INFO [8.943376] NATIVE #289 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,803 INFO FRAME #141 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,803 INFO [8.945027] DEFERRED message=288 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,803 INFO [8.945121] DEFERRED message=289 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,812 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,863 INFO [9.004394] NATIVE #290 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,863 INFO [9.004794] NATIVE #291 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,865 INFO FRAME #142 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,865 INFO [9.007356] DEFERRED message=290 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,865 INFO [9.007451] DEFERRED message=291 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,877 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:23,925 INFO [9.066925] NATIVE #292 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,926 INFO [9.067908] NATIVE #293 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,932 INFO FRAME #143 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,932 INFO [9.074563] DEFERRED message=292 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,932 INFO [9.074742] DEFERRED message=293 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,945 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:23,991 INFO [9.133469] NATIVE #294 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:23,992 INFO [9.134542] NATIVE #295 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,000 INFO FRAME #144 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,000 INFO [9.142905] DEFERRED message=294 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,000 INFO [9.143001] DEFERRED message=295 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,002 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,065 INFO [9.206606] NATIVE #296 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,065 INFO [9.206901] NATIVE #297 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,066 INFO FRAME #145 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,066 INFO [9.208561] DEFERRED message=296 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,066 INFO [9.208689] DEFERRED message=297 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,080 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,123 INFO [9.264975] NATIVE #298 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,126 INFO [9.266379] NATIVE #299 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,132 INFO FRAME #146 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,132 INFO [9.274473] DEFERRED message=298 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,132 INFO [9.274568] DEFERRED message=299 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,133 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,165 INFO [9.308257] NATIVE #300 EM_SETSEL wparam=5 lparam=5 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,167 INFO [9.309382] DEFERRED message=300 caret=5 selection=(5, 5) focus=True
+2026-12-25 12:38:24,177 INFO BDGL EVENT #7 cell=5 timestamp=1846.957876 elapsed=9.308457
+2026-12-25 12:38:24,177 INFO STATE CHANGE caret=5 selection=(5, 5) focus=True
+2026-12-25 12:38:24,193 INFO [9.335521] NATIVE #301 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,194 INFO [9.336615] NATIVE #302 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,202 INFO FRAME #147 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,202 INFO [9.343981] DEFERRED message=301 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,202 INFO [9.344077] DEFERRED message=302 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,204 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,252 INFO [9.394134] NATIVE #303 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,252 INFO [9.394335] NATIVE #304 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,253 INFO FRAME #148 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,253 INFO [9.396035] DEFERRED message=303 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,253 INFO [9.396128] DEFERRED message=304 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,266 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,317 INFO [9.458855] NATIVE #305 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,318 INFO [9.459746] NATIVE #306 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,327 INFO FRAME #149 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,327 INFO [9.469368] DEFERRED message=305 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,328 INFO [9.469908] DEFERRED message=306 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,331 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,378 INFO [9.521269] NATIVE #307 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,379 INFO [9.521564] NATIVE #308 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,381 INFO FRAME #150 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,381 INFO [9.523895] DEFERRED message=307 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,381 INFO [9.523999] DEFERRED message=308 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,398 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,441 INFO [9.583010] NATIVE #309 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,441 INFO [9.583303] NATIVE #310 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,444 INFO FRAME #151 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,444 INFO [9.586113] DEFERRED message=309 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,444 INFO [9.586230] DEFERRED message=310 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,455 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,503 INFO [9.645901] NATIVE #311 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,503 INFO [9.646281] NATIVE #312 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,505 INFO FRAME #152 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,505 INFO [9.648040] DEFERRED message=311 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,505 INFO [9.648156] DEFERRED message=312 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,519 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,565 INFO [9.707118] NATIVE #313 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,565 INFO [9.707349] NATIVE #314 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,566 INFO FRAME #153 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,566 INFO [9.708974] DEFERRED message=313 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,566 INFO [9.709079] DEFERRED message=314 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,578 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,625 INFO [9.767614] NATIVE #315 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,625 INFO [9.767826] NATIVE #316 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,627 INFO FRAME #154 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,627 INFO [9.769633] DEFERRED message=315 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,627 INFO [9.769777] DEFERRED message=316 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,643 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,680 INFO [9.822140] NATIVE #317 EM_SETSEL wparam=14 lparam=14 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,682 INFO [9.824012] DEFERRED message=317 caret=14 selection=(14, 14) focus=True
+2026-12-25 12:38:24,687 INFO BDGL EVENT #8 cell=14 timestamp=1847.471815 elapsed=9.822396
+2026-12-25 12:38:24,687 INFO STATE CHANGE caret=14 selection=(14, 14) focus=True
+2026-12-25 12:38:24,688 INFO [9.829775] NATIVE #318 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,688 INFO [9.830004] NATIVE #319 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,689 INFO FRAME #155 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,689 INFO [9.831367] DEFERRED message=318 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,689 INFO [9.831500] DEFERRED message=319 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,703 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,750 INFO [9.892385] NATIVE #320 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,751 INFO [9.892658] NATIVE #321 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,752 INFO FRAME #156 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,753 INFO [9.894678] DEFERRED message=320 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,753 INFO [9.894791] DEFERRED message=321 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,766 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,812 INFO [9.954088] NATIVE #322 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,812 INFO [9.954347] NATIVE #323 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,814 INFO FRAME #157 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,814 INFO [9.956021] DEFERRED message=322 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,814 INFO [9.956154] DEFERRED message=323 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,828 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,876 INFO [10.018944] NATIVE #324 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,876 INFO [10.019196] NATIVE #325 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,878 INFO FRAME #158 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,878 INFO [10.021092] DEFERRED message=324 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,878 INFO [10.021200] DEFERRED message=325 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,892 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:24,937 INFO [10.080018] NATIVE #326 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,938 INFO [10.080303] NATIVE #327 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:24,939 INFO FRAME #159 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,940 INFO [10.082185] DEFERRED message=326 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,940 INFO [10.082311] DEFERRED message=327 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:24,957 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,003 INFO [10.145428] NATIVE #328 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,003 INFO [10.145731] NATIVE #329 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,004 INFO FRAME #160 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,005 INFO [10.147024] DEFERRED message=328 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,005 INFO [10.147129] DEFERRED message=329 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,017 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,062 INFO [10.204746] NATIVE #330 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,063 INFO [10.204968] NATIVE #331 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,064 INFO FRAME #161 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,064 INFO [10.206499] DEFERRED message=330 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,064 INFO [10.206604] DEFERRED message=331 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,082 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,129 INFO [10.271217] NATIVE #332 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,129 INFO [10.271478] NATIVE #333 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,131 INFO FRAME #162 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,131 INFO [10.272931] DEFERRED message=332 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,131 INFO [10.273039] DEFERRED message=333 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,143 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,192 INFO [10.334188] NATIVE #334 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,192 INFO [10.334851] NATIVE #335 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,194 INFO FRAME #163 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,194 INFO [10.336597] DEFERRED message=334 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,194 INFO [10.336727] DEFERRED message=335 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,205 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,224 INFO [10.366698] NATIVE #336 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,225 INFO [10.368166] DEFERRED message=336 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,235 INFO BDGL EVENT #9 cell=2 timestamp=1848.016372 elapsed=10.366954
+2026-12-25 12:38:25,235 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,252 INFO [10.393884] NATIVE #337 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,252 INFO [10.394149] NATIVE #338 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,253 INFO FRAME #164 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,253 INFO [10.395812] DEFERRED message=337 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,253 INFO [10.395916] DEFERRED message=338 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,317 INFO [10.459016] NATIVE #339 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,317 INFO [10.459238] NATIVE #340 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,319 INFO FRAME #165 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,319 INFO [10.461121] DEFERRED message=339 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,319 INFO [10.461235] DEFERRED message=340 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,331 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,378 INFO [10.520288] NATIVE #341 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,378 INFO [10.520571] NATIVE #342 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,380 INFO FRAME #166 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,380 INFO [10.522426] DEFERRED message=341 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,380 INFO [10.522532] DEFERRED message=342 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,392 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,395 INFO [10.537109] NATIVE #343 EM_SETSEL wparam=2 lparam=2 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,395 INFO [10.537359] DEFERRED message=343 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,407 INFO BDGL EVENT #10 cell=2 timestamp=1848.186748 elapsed=10.537330
+2026-12-25 12:38:25,439 INFO [10.581215] NATIVE #344 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,439 INFO [10.581525] NATIVE #345 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,440 INFO FRAME #167 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,441 INFO [10.583172] DEFERRED message=344 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,441 INFO [10.583275] DEFERRED message=345 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,459 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,501 INFO [10.644236] NATIVE #346 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,502 INFO [10.644487] NATIVE #347 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,503 INFO FRAME #168 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,504 INFO [10.646533] DEFERRED message=346 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,504 INFO [10.646677] DEFERRED message=347 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,518 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,565 INFO [10.707051] NATIVE #348 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,565 INFO [10.707277] NATIVE #349 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,567 INFO FRAME #169 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,567 INFO [10.709091] DEFERRED message=348 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,567 INFO [10.709199] DEFERRED message=349 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,580 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,629 INFO [10.770612] NATIVE #350 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,629 INFO [10.770920] NATIVE #351 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,631 INFO FRAME #170 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,631 INFO [10.773235] DEFERRED message=350 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,631 INFO [10.773381] DEFERRED message=351 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,643 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,688 INFO [10.830293] NATIVE #352 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,689 INFO [10.830595] NATIVE #353 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,690 INFO FRAME #171 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,690 INFO [10.831816] DEFERRED message=352 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,690 INFO [10.831922] DEFERRED message=353 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,706 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,753 INFO [10.895185] NATIVE #354 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,753 INFO [10.895582] NATIVE #355 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,755 INFO FRAME #172 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,755 INFO [10.897496] DEFERRED message=354 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,755 INFO [10.897643] DEFERRED message=355 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,766 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,818 INFO [10.960653] NATIVE #356 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,819 INFO [10.960943] NATIVE #357 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,820 INFO FRAME #173 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,820 INFO [10.962217] DEFERRED message=356 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,820 INFO [10.962356] DEFERRED message=357 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,823 INFO [10.965007] NATIVE #358 EM_SETSEL wparam=1 lparam=1 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,823 INFO [10.965294] DEFERRED message=358 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,832 INFO BDGL EVENT #11 cell=1 timestamp=1848.614678 elapsed=10.965259
+2026-12-25 12:38:25,832 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,877 INFO [11.019304] NATIVE #359 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,878 INFO [11.019686] NATIVE #360 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,880 INFO FRAME #174 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,880 INFO [11.022215] DEFERRED message=359 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,880 INFO [11.022334] DEFERRED message=360 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,892 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:25,941 INFO [11.082742] NATIVE #361 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,941 INFO [11.082974] NATIVE #362 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:25,942 INFO FRAME #175 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,942 INFO [11.084853] DEFERRED message=361 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,942 INFO [11.084955] DEFERRED message=362 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:25,954 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,007 INFO [11.149789] NATIVE #363 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,007 INFO [11.149996] NATIVE #364 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,010 INFO FRAME #176 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,010 INFO [11.153188] DEFERRED message=363 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,011 INFO [11.153307] DEFERRED message=364 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,011 INFO [11.154119] NATIVE #365 WM_LBUTTONDOWN wparam=1 lparam=13 cross_thread=False caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,012 INFO [11.154397] NATIVE #365 coordinates=(13, 0) hit_test=(0, 1)
+2026-12-25 12:38:26,012 INFO [11.154634] CONSUMED EVT_LEFT_DOWN coordinates=(13, 0) hit_test=(0, 1) caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,012 INFO [11.154776] DEFERRED message=365 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,012 INFO [11.154956] NATIVE #366 WM_LBUTTONUP wparam=0 lparam=13 cross_thread=False caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,012 INFO [11.155181] NATIVE #366 coordinates=(13, 0) hit_test=(0, 1)
+2026-12-25 12:38:26,013 INFO [11.155403] CONSUMED EVT_LEFT_UP coordinates=(13, 0) hit_test=(0, 1) caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,013 INFO [11.155503] MOUSE CANDIDATE #1 cell=1
+2026-12-25 12:38:26,013 INFO [11.155586] DEFERRED message=366 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,023 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,064 INFO [11.207026] NATIVE #367 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,065 INFO [11.207234] NATIVE #368 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,066 INFO FRAME #177 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,066 INFO [11.208777] DEFERRED message=367 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,066 INFO [11.208871] DEFERRED message=368 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,079 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,126 INFO [11.267660] NATIVE #369 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,126 INFO [11.267866] NATIVE #370 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,128 INFO FRAME #178 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,128 INFO [11.269645] DEFERRED message=369 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,128 INFO [11.269740] DEFERRED message=370 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,143 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,190 INFO [11.332344] NATIVE #371 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,190 INFO [11.332700] NATIVE #372 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,191 INFO FRAME #179 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,191 INFO [11.334184] DEFERRED message=371 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,192 INFO [11.334293] DEFERRED message=372 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,204 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,254 INFO [11.396066] NATIVE #373 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,254 INFO [11.396295] NATIVE #374 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,256 INFO FRAME #180 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,256 INFO [11.398360] DEFERRED message=373 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,257 INFO [11.398525] DEFERRED message=374 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,266 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,312 INFO [11.454831] NATIVE #375 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,313 INFO [11.455061] NATIVE #376 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,314 INFO FRAME #181 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,314 INFO [11.456875] DEFERRED message=375 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,315 INFO [11.456996] DEFERRED message=376 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,328 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,375 INFO [11.517281] NATIVE #377 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,376 INFO [11.517490] NATIVE #378 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,377 INFO FRAME #182 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,377 INFO [11.519447] DEFERRED message=377 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,378 INFO [11.519626] DEFERRED message=378 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,391 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,424 INFO [11.566290] NATIVE #379 EM_SETSEL wparam=0 lparam=0 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,426 INFO [11.568308] DEFERRED message=379 caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,439 INFO BDGL EVENT #12 cell=0 timestamp=1849.215919 elapsed=11.566500
+2026-12-25 12:38:26,439 INFO STATE CHANGE caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,439 INFO [11.581493] NATIVE #380 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,439 INFO [11.581683] NATIVE #381 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,442 INFO FRAME #183 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,442 INFO [11.584141] DEFERRED message=380 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,442 INFO [11.584247] DEFERRED message=381 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,455 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,503 INFO [11.644753] NATIVE #382 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,503 INFO [11.644988] NATIVE #383 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,504 INFO FRAME #184 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,505 INFO [11.646827] DEFERRED message=382 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,505 INFO [11.647052] DEFERRED message=383 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,518 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,563 INFO [11.705251] NATIVE #384 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,563 INFO [11.705522] NATIVE #385 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,565 INFO FRAME #185 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,565 INFO [11.707456] DEFERRED message=384 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,565 INFO [11.707552] DEFERRED message=385 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,578 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,627 INFO [11.769353] NATIVE #386 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,628 INFO [11.769586] NATIVE #387 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,630 INFO FRAME #186 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,630 INFO [11.771855] DEFERRED message=386 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,630 INFO [11.771953] DEFERRED message=387 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,641 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,642 INFO [11.785303] NATIVE #388 EM_SETSEL wparam=0 lparam=0 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,644 INFO [11.786444] DEFERRED message=388 caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,657 INFO BDGL EVENT #13 cell=0 timestamp=1849.434954 elapsed=11.785535
+2026-12-25 12:38:26,657 INFO STATE CHANGE caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,692 INFO [11.834309] NATIVE #389 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,692 INFO [11.834538] NATIVE #390 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,694 INFO FRAME #187 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,694 INFO [11.836422] DEFERRED message=389 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,694 INFO [11.836523] DEFERRED message=390 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,708 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,753 INFO [11.894518] NATIVE #391 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,753 INFO [11.895153] NATIVE #392 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,755 INFO FRAME #188 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,755 INFO [11.897246] DEFERRED message=391 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,755 INFO [11.897341] DEFERRED message=392 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,767 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,814 INFO [11.956199] NATIVE #393 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,814 INFO [11.956414] NATIVE #394 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,816 INFO FRAME #189 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,816 INFO [11.958527] DEFERRED message=393 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,817 INFO [11.958632] DEFERRED message=394 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,835 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,881 INFO [12.022973] NATIVE #395 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,881 INFO [12.023213] NATIVE #396 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,883 INFO FRAME #190 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,883 INFO [12.024912] DEFERRED message=395 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,883 INFO [12.025012] DEFERRED message=396 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,895 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:26,939 INFO [12.081393] NATIVE #397 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,939 INFO [12.081608] NATIVE #398 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:26,940 INFO FRAME #191 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,940 INFO [12.083240] DEFERRED message=397 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,940 INFO [12.083343] DEFERRED message=398 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:26,954 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,004 INFO [12.146386] NATIVE #399 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,004 INFO [12.146821] NATIVE #400 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,007 INFO FRAME #192 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,007 INFO [12.149638] DEFERRED message=399 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,007 INFO [12.149746] DEFERRED message=400 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,019 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,065 INFO [12.207050] NATIVE #401 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,065 INFO [12.207278] NATIVE #402 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,066 INFO FRAME #193 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,066 INFO [12.209050] DEFERRED message=401 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,066 INFO [12.209180] DEFERRED message=402 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,074 INFO [12.217234] NATIVE #403 EM_SETSEL wparam=17 lparam=17 cross_thread=True caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,076 INFO [12.218499] DEFERRED message=403 caret=17 selection=(17, 17) focus=True
+2026-12-25 12:38:27,079 INFO BDGL EVENT #14 cell=17 timestamp=1849.866880 elapsed=12.217461
+2026-12-25 12:38:27,079 INFO STATE CHANGE caret=17 selection=(17, 17) focus=True
+2026-12-25 12:38:27,129 INFO [12.271067] NATIVE #404 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,130 INFO [12.271931] NATIVE #405 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,137 INFO FRAME #194 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,137 INFO [12.279968] DEFERRED message=404 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,137 INFO [12.280068] DEFERRED message=405 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,143 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,190 INFO [12.331477] NATIVE #406 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,190 INFO [12.331916] NATIVE #407 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,192 INFO FRAME #195 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,192 INFO [12.334078] DEFERRED message=406 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,192 INFO [12.334178] DEFERRED message=407 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,210 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,254 INFO [12.396070] NATIVE #408 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,254 INFO [12.396298] NATIVE #409 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,256 INFO FRAME #196 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,256 INFO [12.398311] DEFERRED message=408 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,256 INFO [12.398405] DEFERRED message=409 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,267 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,314 INFO [12.457083] NATIVE #410 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,315 INFO [12.457311] NATIVE #411 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,317 INFO FRAME #197 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,317 INFO [12.459828] DEFERRED message=410 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,317 INFO [12.459923] DEFERRED message=411 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,330 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,374 INFO [12.516713] NATIVE #412 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,374 INFO [12.517100] NATIVE #413 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,377 INFO FRAME #198 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,377 INFO [12.519415] DEFERRED message=412 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,377 INFO [12.519509] DEFERRED message=413 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,393 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,431 INFO [12.572606] NATIVE #414 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,431 INFO [12.572921] NATIVE #415 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,433 INFO FRAME #199 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,433 INFO [12.574896] DEFERRED message=414 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,433 INFO [12.574994] DEFERRED message=415 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,445 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,488 INFO [12.630182] NATIVE #416 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,488 INFO [12.630391] NATIVE #417 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,490 INFO FRAME #200 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,490 INFO [12.632198] DEFERRED message=416 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,490 INFO [12.632299] DEFERRED message=417 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,501 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,546 INFO [12.689214] NATIVE #418 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,547 INFO [12.689697] NATIVE #419 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,549 INFO FRAME #201 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,549 INFO [12.691644] DEFERRED message=418 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,549 INFO [12.691740] DEFERRED message=419 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,562 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,610 INFO [12.752648] NATIVE #420 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,610 INFO [12.752958] NATIVE #421 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,612 INFO FRAME #202 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,612 INFO [12.754627] DEFERRED message=420 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,612 INFO [12.754722] DEFERRED message=421 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,626 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,633 INFO [12.775928] NATIVE #422 EM_SETSEL wparam=17 lparam=17 cross_thread=True caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,635 INFO [12.777444] DEFERRED message=422 caret=17 selection=(17, 17) focus=True
+2026-12-25 12:38:27,641 INFO BDGL EVENT #15 cell=17 timestamp=1850.425540 elapsed=12.776121
+2026-12-25 12:38:27,641 INFO STATE CHANGE caret=17 selection=(17, 17) focus=True
+2026-12-25 12:38:27,672 INFO [12.814431] NATIVE #423 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,672 INFO [12.814634] NATIVE #424 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,674 INFO FRAME #203 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,674 INFO [12.816554] DEFERRED message=423 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,674 INFO [12.816651] DEFERRED message=424 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,689 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,737 INFO [12.879143] NATIVE #425 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,737 INFO [12.879364] NATIVE #426 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,738 INFO FRAME #204 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,739 INFO [12.881095] DEFERRED message=425 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,739 INFO [12.881190] DEFERRED message=426 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,750 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,797 INFO [12.938872] NATIVE #427 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,797 INFO [12.939149] NATIVE #428 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,799 INFO FRAME #205 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,799 INFO [12.941141] DEFERRED message=427 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,799 INFO [12.941240] DEFERRED message=428 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,818 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,863 INFO [13.005248] NATIVE #429 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,863 INFO [13.005461] NATIVE #430 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,865 INFO FRAME #206 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,865 INFO [13.007169] DEFERRED message=429 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,865 INFO [13.007284] DEFERRED message=430 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,877 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,926 INFO [13.067577] NATIVE #431 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,926 INFO [13.067884] NATIVE #432 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,928 INFO FRAME #207 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,928 INFO [13.069802] DEFERRED message=431 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,928 INFO [13.069896] DEFERRED message=432 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,939 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:27,984 INFO [13.126441] NATIVE #433 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,984 INFO [13.126720] NATIVE #434 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:27,986 INFO FRAME #208 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,986 INFO [13.128806] DEFERRED message=433 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:27,986 INFO [13.128902] DEFERRED message=434 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,004 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,039 INFO [13.181293] NATIVE #435 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,039 INFO [13.181644] NATIVE #436 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,041 INFO FRAME #209 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,042 INFO [13.184392] DEFERRED message=435 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,042 INFO [13.184537] DEFERRED message=436 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,054 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,096 INFO [13.238305] NATIVE #437 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,096 INFO [13.238530] NATIVE #438 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,097 INFO FRAME #210 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,097 INFO [13.240000] DEFERRED message=437 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,098 INFO [13.240110] DEFERRED message=438 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,110 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,157 INFO [13.298915] NATIVE #439 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,157 INFO [13.299123] NATIVE #440 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,159 INFO FRAME #211 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,159 INFO [13.300810] DEFERRED message=439 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,159 INFO [13.300917] DEFERRED message=440 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,182 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,225 INFO [13.367229] NATIVE #441 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,226 INFO [13.368284] NATIVE #442 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,231 INFO FRAME #212 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,231 INFO [13.372935] DEFERRED message=441 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,231 INFO [13.373035] DEFERRED message=442 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,237 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,282 INFO [13.423877] NATIVE #443 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,282 INFO [13.424083] NATIVE #444 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,283 INFO FRAME #213 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,283 INFO [13.425605] DEFERRED message=443 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,284 INFO [13.425698] DEFERRED message=444 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,301 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,344 INFO [13.486420] NATIVE #445 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,344 INFO [13.486766] NATIVE #446 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,347 INFO FRAME #214 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,347 INFO [13.488648] DEFERRED message=445 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,347 INFO [13.488743] DEFERRED message=446 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,368 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,397 INFO [13.539916] NATIVE #447 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,398 INFO [13.540126] NATIVE #448 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,399 INFO FRAME #215 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,399 INFO [13.541645] DEFERRED message=447 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,399 INFO [13.541738] DEFERRED message=448 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,411 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,456 INFO [13.598840] NATIVE #449 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,457 INFO [13.599064] NATIVE #450 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,458 INFO FRAME #216 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,458 INFO [13.600905] DEFERRED message=449 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,459 INFO [13.601002] DEFERRED message=450 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,470 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,517 INFO [13.659488] NATIVE #451 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,517 INFO [13.659875] NATIVE #452 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,519 INFO FRAME #217 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,519 INFO [13.661583] DEFERRED message=451 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,519 INFO [13.661675] DEFERRED message=452 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,532 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,585 INFO [13.727565] NATIVE #453 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,585 INFO [13.727821] NATIVE #454 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,587 INFO FRAME #218 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,587 INFO [13.729395] DEFERRED message=453 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,587 INFO [13.729486] DEFERRED message=454 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,603 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,645 INFO [13.786977] NATIVE #455 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,645 INFO [13.787308] NATIVE #456 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,647 INFO FRAME #219 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,647 INFO [13.789068] DEFERRED message=455 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,647 INFO [13.789162] DEFERRED message=456 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,662 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,707 INFO [13.849104] NATIVE #457 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,707 INFO [13.849358] NATIVE #458 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,709 INFO FRAME #220 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,709 INFO [13.851455] DEFERRED message=457 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,709 INFO [13.851553] DEFERRED message=458 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,721 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,770 INFO [13.913122] NATIVE #459 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,771 INFO [13.913678] NATIVE #460 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,775 INFO FRAME #221 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,775 INFO [13.916895] DEFERRED message=459 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,775 INFO [13.916996] DEFERRED message=460 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,786 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,833 INFO [13.975327] NATIVE #461 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,833 INFO [13.975625] NATIVE #462 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,835 INFO FRAME #222 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,835 INFO [13.977084] DEFERRED message=461 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,835 INFO [13.977176] DEFERRED message=462 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,847 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,894 INFO [14.036124] NATIVE #463 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,894 INFO [14.036321] NATIVE #464 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,896 INFO FRAME #223 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,896 INFO [14.037962] DEFERRED message=463 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,896 INFO [14.038055] DEFERRED message=464 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,911 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:28,954 INFO [14.095698] NATIVE #465 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,954 INFO [14.096086] NATIVE #466 EM_SETSEL wparam=2 lparam=2 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:28,956 INFO FRAME #224 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,956 INFO [14.098116] DEFERRED message=465 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,956 INFO [14.098209] DEFERRED message=466 caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:28,970 INFO STATE CHANGE caret=2 selection=(2, 2) focus=True
+2026-12-25 12:38:29,017 INFO [14.158755] NATIVE #467 EM_SETSEL wparam=0 lparam=0 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:29,017 INFO [14.158998] NATIVE #468 EM_SETSEL wparam=1 lparam=1 cross_thread=False caret=0 selection=(0, 0) focus=True
+2026-12-25 12:38:29,019 INFO FRAME #225 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:29,019 INFO [14.160910] DEFERRED message=467 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:29,019 INFO [14.161007] DEFERRED message=468 caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:29,033 INFO STATE CHANGE caret=1 selection=(1, 1) focus=True
+2026-12-25 12:38:29,072 INFO EXPERIMENT COMPLETED selection_routing_events=15 mouse_routing_candidates=1 mouse_events=2 frames=225 markers=0
