@@ -4,13 +4,13 @@ from ctypes import wintypes
 from unittest.mock import Mock, patch
 
 from bdgl.backends.windows.native import (
-    NativeMessageHook,
-    ISMEX_NOSEND,
-    ISMEX_SEND,
-    ISMEX_NOTIFY,
-    ISMEX_CALLBACK,
-    ISMEX_REPLIED,
     CROSS_THREAD_MASK,
+    ISMEX_CALLBACK,
+    ISMEX_NOSEND,
+    ISMEX_NOTIFY,
+    ISMEX_REPLIED,
+    ISMEX_SEND,
+    NativeMessageHook,
 )
 
 
@@ -18,7 +18,19 @@ class TestNativeMessageOrigin(unittest.TestCase):
     """Test native Windows message origin detection."""
 
     def setUp(self) -> None:
-        """Create an uninstalled native message hook."""
+        """Create an uninstalled hook, substituting missing Win32 APIs."""
+        if not hasattr(ctypes, "WINFUNCTYPE"):
+            self.enterContext(
+                patch.object(ctypes, "WINFUNCTYPE", ctypes.CFUNCTYPE, create=True)
+            )
+
+        if not hasattr(ctypes, "WinDLL"):
+            self.enterContext(
+                patch.object(
+                    ctypes, "WinDLL", create=True, side_effect=lambda name: Mock()
+                )
+            )
+
         self.hook = NativeMessageHook(
             hwnd=0,
             callback=Mock(),
@@ -117,10 +129,7 @@ class TestNativeMessageOrigin(unittest.TestCase):
     def test_all_flags_combined(self) -> None:
         """All defined flags combined are classified as cross-thread."""
         self.assert_message_origin(
-            ISMEX_SEND
-            | ISMEX_NOTIFY
-            | ISMEX_CALLBACK
-            | ISMEX_REPLIED,
+            ISMEX_SEND | ISMEX_NOTIFY | ISMEX_CALLBACK | ISMEX_REPLIED,
             True,
         )
 

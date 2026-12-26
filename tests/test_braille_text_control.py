@@ -11,13 +11,12 @@ if sys.platform == "win32":
     from bdgl.backends.windows.braille_text_control import (
         BrailleTextControl,
     )
-    from bdgl.input.events import InputEvent, CursorRoutingEvent
-    from bdgl.input.queue import EventQueue
-
     from bdgl.backends.windows.native import (
         EM_SETSEL,
         NativeMessageHook,
     )
+    from bdgl.input.events import CursorRoutingEvent, InputEvent
+    from bdgl.input.queue import EventQueue
 
 
 @unittest.skipUnless(
@@ -25,7 +24,6 @@ if sys.platform == "win32":
     "BrailleTextControl requires Windows",
 )
 class TestBrailleTextControl(unittest.TestCase):
-
     @classmethod
     def setUpClass(cls):
         cls.app = wx.GetApp() or wx.App(False)
@@ -134,9 +132,7 @@ class TestBrailleTextControl(unittest.TestCase):
     def test_native_message_hook_installed(self):
         control = self.create_control()
 
-        self.assertTrue(
-            control._native_message_hook.is_installed
-        )
+        self.assertTrue(control._native_message_hook.is_installed)
 
     def test_native_message_hook_automatic_cleanup(self):
         control = self.create_control()
@@ -166,9 +162,7 @@ class TestBrailleTextControl(unittest.TestCase):
     def test_control_is_single_line(self):
         control = self.create_control()
 
-        self.assertFalse(
-            control.HasFlag(wx.TE_MULTILINE)
-        )
+        self.assertFalse(control.HasFlag(wx.TE_MULTILINE))
 
     def test_programmatic_value_change(self):
         control = self.create_control(18)
@@ -248,10 +242,7 @@ class TestBrailleTextControl(unittest.TestCase):
     def test_present_all_braille_patterns(self):
         control = self.create_control(256)
 
-        braille = "".join(
-            chr(0x2800 + pattern)
-            for pattern in range(256)
-        )
+        braille = "".join(chr(0x2800 + pattern) for pattern in range(256))
 
         control.present(braille)
 
@@ -317,7 +308,7 @@ class TestBrailleTextControl(unittest.TestCase):
     def test_present_character_below_braille_range(self):
         control = self.create_control(18)
 
-        braille = "\u28ff" * 17 + chr(0x27ff)
+        braille = "\u28ff" * 17 + chr(0x27FF)
 
         with self.assertRaises(ValueError):
             control.present(braille)
@@ -342,7 +333,7 @@ class TestBrailleTextControl(unittest.TestCase):
             "\u2801" * 19,
             "\u2801" * 17 + "a",
             "\u2801" * 17 + "\n",
-            "\u2801" * 17 + chr(0x27ff),
+            "\u2801" * 17 + chr(0x27FF),
             "\u2801" * 17 + chr(0x2900),
         ]
 
@@ -390,9 +381,7 @@ class TestBrailleTextControl(unittest.TestCase):
     def test_present_does_not_generate_input_events(self):
         control = self.create_control(18)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             control.present("\u28ff" * 18)
             control.present("\u2801" * 18)
             control.present("\u2800" * 18)
@@ -405,9 +394,7 @@ class TestBrailleTextControl(unittest.TestCase):
         control = self.create_control(18)
         control.SetInsertionPoint(0)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             control._refresh_braille()
 
         self.assertEqual(control.GetInsertionPoint(), 1)
@@ -416,9 +403,7 @@ class TestBrailleTextControl(unittest.TestCase):
         control = self.create_control(18)
         control.SetInsertionPoint(0)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             control._refresh_braille()
             self.assertEqual(control.GetInsertionPoint(), 1)
 
@@ -428,9 +413,7 @@ class TestBrailleTextControl(unittest.TestCase):
     def test_refresh_sequence_independent_of_external_cursor_movement(self):
         control = self.create_control(18)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             for position, expected in ((10, 1), (5, 2), (0, 1), (8, 2)):
                 with self.subTest(position=position, expected=expected):
                     control.SetInsertionPoint(position)
@@ -445,9 +428,7 @@ class TestBrailleTextControl(unittest.TestCase):
         control = self.create_control(18)
         control.SetInsertionPoint(0)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             for expected_position in (1, 2, 1, 2, 1, 2):
                 with self.subTest(position=expected_position):
                     control._refresh_braille()
@@ -461,9 +442,7 @@ class TestBrailleTextControl(unittest.TestCase):
         control = self.create_control(18)
         control.SetInsertionPoint(10)
 
-        with patch.object(
-            control, "HasFocus", return_value=False
-        ):
+        with patch.object(control, "HasFocus", return_value=False):
             control._refresh_braille()
 
         self.assertEqual(control.GetInsertionPoint(), 10)
@@ -474,12 +453,14 @@ class TestBrailleTextControl(unittest.TestCase):
                 control = self.create_control(cell_count)
                 control.SetInsertionPoint(0)
 
-                with patch.object(
-                    control, "HasFocus", return_value=True
-                ), patch.object(
-                    control, "SetInsertionPoint",
-                    wraps=control.SetInsertionPoint,
-                ) as set_position:
+                with (
+                    patch.object(control, "HasFocus", return_value=True),
+                    patch.object(
+                        control,
+                        "SetInsertionPoint",
+                        wraps=control.SetInsertionPoint,
+                    ) as set_position,
+                ):
                     control._refresh_braille()
                     set_position.assert_not_called()
 
@@ -493,18 +474,12 @@ class TestBrailleTextControl(unittest.TestCase):
                 control = self.create_control(cell_count)
                 control.SetInsertionPoint(0)
 
-                with patch.object(
-                    control, "HasFocus", return_value=True
-                ):
+                with patch.object(control, "HasFocus", return_value=True):
                     control._refresh_braille()
-                    self.assertEqual(
-                        control.GetInsertionPoint(), 1
-                    )
+                    self.assertEqual(control.GetInsertionPoint(), 1)
 
                     control._refresh_braille()
-                    self.assertEqual(
-                        control.GetInsertionPoint(), 2
-                    )
+                    self.assertEqual(control.GetInsertionPoint(), 2)
 
                 control.Destroy()
 
@@ -513,9 +488,7 @@ class TestBrailleTextControl(unittest.TestCase):
         braille = "\u28ff" * 18
         control.ChangeValue(braille)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             control._refresh_braille()
 
         self.assertEqual(control.GetValue(), braille)
@@ -533,9 +506,7 @@ class TestBrailleTextControl(unittest.TestCase):
         control.Bind(wx.EVT_TEXT, on_text)
         control.SetInsertionPoint(0)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             control._refresh_braille()
 
         wx.Yield()
@@ -545,9 +516,7 @@ class TestBrailleTextControl(unittest.TestCase):
     def test_refresh_does_not_generate_input_event(self):
         control = self.create_control(18)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             control._refresh_braille()
 
         wx.Yield()
@@ -558,9 +527,7 @@ class TestBrailleTextControl(unittest.TestCase):
         control = self.create_control(18)
         control.SetInsertionPoint(0)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             control.present("\u28ff" * 18)
 
         self.assertEqual(control.GetInsertionPoint(), 1)
@@ -569,9 +536,7 @@ class TestBrailleTextControl(unittest.TestCase):
         control = self.create_control(18)
         control.SetInsertionPoint(0)
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             for index in range(6):
                 braille = chr(0x2801 + index) * 18
                 expected_position = 1 + index % 2
@@ -590,9 +555,7 @@ class TestBrailleTextControl(unittest.TestCase):
 
         braille = "\u28ff" * 18
 
-        with patch.object(
-            control, "HasFocus", return_value=True
-        ):
+        with patch.object(control, "HasFocus", return_value=True):
             for expected_position in (1, 2, 1, 2):
                 control.present(braille)
 
@@ -605,9 +568,7 @@ class TestBrailleTextControl(unittest.TestCase):
         control = self.create_control(18)
         control.SetInsertionPoint(10)
 
-        with patch.object(
-            control, "_refresh_braille"
-        ) as refresh:
+        with patch.object(control, "_refresh_braille") as refresh:
             with self.assertRaises(ValueError):
                 control.present("a" * 18)
 
@@ -619,9 +580,7 @@ class TestBrailleTextControl(unittest.TestCase):
         control = self.create_control(18)
         braille = "\u28ff" * 18
 
-        with patch.object(
-            control, "HasFocus", return_value=False
-        ):
+        with patch.object(control, "HasFocus", return_value=False):
             control.present(braille)
 
         self.assertEqual(control.GetValue(), braille)
@@ -684,18 +643,18 @@ class TestBrailleTextControl(unittest.TestCase):
             with self.subTest(cell_count=cell_count):
                 control = self.create_control(cell_count)
 
-                with patch.object(
-                    control, "HasFocus", return_value=True
-                ), patch.object(
-                    control, "SetInsertionPoint",
-                    wraps=control.SetInsertionPoint,
-                ) as set_position:
+                with (
+                    patch.object(control, "HasFocus", return_value=True),
+                    patch.object(
+                        control,
+                        "SetInsertionPoint",
+                        wraps=control.SetInsertionPoint,
+                    ) as set_position,
+                ):
                     control.present("\u28ff" * cell_count)
                     set_position.assert_not_called()
 
-                self.assertEqual(
-                    control.GetValue(), "\u28ff" * cell_count
-                )
+                self.assertEqual(control.GetValue(), "\u28ff" * cell_count)
                 self.assertEqual(control.GetInsertionPoint(), 0)
 
                 control.Destroy()
@@ -711,10 +670,13 @@ class TestBrailleTextControl(unittest.TestCase):
 
                     control._refresh_braille()
 
-                    self.assertEqual(
-                        control.GetInsertionPoint(), expected
-                    )
+                    self.assertEqual(control.GetInsertionPoint(), expected)
 
+
+@unittest.skipUnless(
+    sys.platform == "win32",
+    "Cursor routing through BrailleTextControl requires Windows",
+)
 class TestCursorRouting(unittest.TestCase):
     """Test cursor routing through native selection messages."""
 

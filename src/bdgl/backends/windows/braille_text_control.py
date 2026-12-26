@@ -7,7 +7,6 @@ from bdgl.input.queue import EventQueue
 
 from .native import EM_SETSEL, NativeMessageHook
 
-
 # Unicode Braille Patterns block, containing all 256 possible
 # combinations of an eight-dot braille cell.
 BRAILLE_START = 0x2800
@@ -104,15 +103,12 @@ class BrailleTextControl(wx.TextCtrl):
         """
         if len(braille) != self._cell_count:
             raise ValueError(
-                f"Expected str of length {self._cell_count}, "
-                f"not {len(braille)}"
+                f"Expected str of length {self._cell_count}, not {len(braille)}"
             )
 
         for character in braille:
             if not BRAILLE_START <= ord(character) <= BRAILLE_END:
-                raise ValueError(
-                    f"U+{ord(character):04X} is not a braille character"
-                )
+                raise ValueError(f"U+{ord(character):04X} is not a braille character")
 
         self.ChangeValue(braille)
         self._refresh_braille()
@@ -141,9 +137,7 @@ class BrailleTextControl(wx.TextCtrl):
 
         self.SetInsertionPoint(self._next_refresh_position)
 
-        self._next_refresh_position = (
-            2 if self._next_refresh_position == 1 else 1
-        )
+        self._next_refresh_position = 2 if self._next_refresh_position == 1 else 1
 
     def _on_native_message(
         self,
@@ -215,26 +209,30 @@ class BrailleTextControl(wx.TextCtrl):
             wx.EVT_MIDDLE_UP,
             wx.EVT_MOUSEWHEEL,
             wx.EVT_MOTION,
-            wx.EVT_CONTEXT_MENU, 
         )
 
-        for event in routing_events:
-            self.Bind(event, self._on_mouse_routing)
+        for routing_event in routing_events:
+            self.Bind(routing_event, self._on_mouse_routing)
 
-        for event in suppressed_events:
-            self.Bind(event, self._suppress_mouse_event)
+        for suppressed_event in suppressed_events:
+            self.Bind(suppressed_event, self._suppress_mouse_event)
+
+        self.Bind(wx.EVT_CONTEXT_MENU, self._suppress_mouse_event)
 
     def _on_mouse_routing(self, event: wx.MouseEvent) -> None:
         """Route a left press or double-click to the braille cell under it."""
         if not self.HasFocus():
-            if not wx.GetTopLevelParent(self).IsActive():
+            parent = wx.GetTopLevelParent(self)
+            if not isinstance(parent, wx.TopLevelWindow):
+                return
+
+            if not parent.IsActive():
                 return
 
             self.SetFocus()
 
             if not self.HasFocus():
                 return
-
         result, index = self.HitTestPos(event.GetPosition())
 
         if result != wx.TE_HT_ON_TEXT:

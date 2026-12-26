@@ -2,7 +2,7 @@
 
 import pytest
 
-from bdgl.input.events import InputEvent
+from bdgl.input.events import CursorRoutingEvent, InputEvent
 from bdgl.input.queue import EventQueue
 
 
@@ -16,18 +16,18 @@ def test_new_queue_is_empty():
 def test_push_increases_length():
     queue = EventQueue[InputEvent]()
 
-    assert queue.push(InputEvent(4)) is None
+    assert queue.push(CursorRoutingEvent(4)) is None
     assert len(queue) == 1
     assert queue
 
-    queue.push(InputEvent(9))
+    queue.push(CursorRoutingEvent(9))
     assert len(queue) == 2
 
 
 def test_pop_returns_oldest_event_and_removes_it():
     queue = EventQueue[InputEvent]()
-    first = InputEvent(4)
-    second = InputEvent(9)
+    first = CursorRoutingEvent(4)
+    second = CursorRoutingEvent(9)
 
     queue.push(first)
     queue.push(second)
@@ -48,7 +48,7 @@ def test_pop_empty_queue():
 
 def test_fifo_order():
     queue = EventQueue[InputEvent]()
-    events = [InputEvent(index) for index in [4, 9, 1, 17]]
+    events = [CursorRoutingEvent(index) for index in [4, 9, 1, 17]]
 
     for event in events:
         queue.push(event)
@@ -61,8 +61,8 @@ def test_fifo_order():
 
 def test_duplicate_events_are_preserved():
     queue = EventQueue[InputEvent]()
-    first = InputEvent(4, timestamp=10.5)
-    second = InputEvent(4, timestamp=10.5)
+    first = CursorRoutingEvent(4, timestamp=10.5)
+    second = CursorRoutingEvent(4, timestamp=10.5)
 
     queue.push(first)
     queue.push(second)
@@ -74,7 +74,7 @@ def test_duplicate_events_are_preserved():
 
 def test_same_object_can_be_queued_twice():
     queue = EventQueue[InputEvent]()
-    event = InputEvent(4)
+    event = CursorRoutingEvent(4)
 
     queue.push(event)
     queue.push(event)
@@ -86,9 +86,9 @@ def test_same_object_can_be_queued_twice():
 
 def test_events_are_not_sorted_by_timestamp():
     queue = EventQueue[InputEvent]()
-    first = InputEvent(4, timestamp=30.0)
-    second = InputEvent(9, timestamp=10.0)
-    third = InputEvent(1, timestamp=20.0)
+    first = CursorRoutingEvent(4, timestamp=30.0)
+    second = CursorRoutingEvent(9, timestamp=10.0)
+    third = CursorRoutingEvent(1, timestamp=20.0)
 
     for event in (first, second, third):
         queue.push(event)
@@ -100,7 +100,7 @@ def test_events_are_not_sorted_by_timestamp():
 
 def test_drain_returns_all_events_in_order_and_empties_queue():
     queue = EventQueue[InputEvent]()
-    events = [InputEvent(4), InputEvent(9)]
+    events = [CursorRoutingEvent(4), CursorRoutingEvent(9)]
 
     for event in events:
         queue.push(event)
@@ -125,8 +125,8 @@ def test_drain_empty_queue():
 
 def test_clear():
     queue = EventQueue[InputEvent]()
-    queue.push(InputEvent(4))
-    queue.push(InputEvent(9))
+    queue.push(CursorRoutingEvent(4))
+    queue.push(CursorRoutingEvent(9))
 
     assert queue.clear() is None
     assert len(queue) == 0
@@ -143,12 +143,12 @@ def test_clear_empty_queue():
 @pytest.mark.parametrize("operation", ["pop", "drain", "clear"])
 def test_queue_can_be_reused(operation):
     queue = EventQueue[InputEvent]()
-    queue.push(InputEvent(4))
+    queue.push(CursorRoutingEvent(4))
 
     getattr(queue, operation)()
     assert len(queue) == 0
 
-    new_event = InputEvent(9)
+    new_event = CursorRoutingEvent(9)
     queue.push(new_event)
 
     assert len(queue) == 1
@@ -159,7 +159,7 @@ def test_queue_instances_are_independent():
     first = EventQueue[InputEvent]()
     second = EventQueue[InputEvent]()
 
-    first.push(InputEvent(4))
+    first.push(CursorRoutingEvent(4))
 
     assert len(first) == 1
     assert len(second) == 0

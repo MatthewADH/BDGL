@@ -1,11 +1,7 @@
 from collections import deque
-from typing import Generic, TypeVar
 
 
-T = TypeVar("T")
-
-
-class EventQueue(Generic[T]):
+class EventQueue[T]:
     """A nonblocking, first-in, first-out (FIFO) event queue.
 
     Stores events in insertion order until they are retrieved or

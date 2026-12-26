@@ -12,7 +12,6 @@ from unittest.mock import Mock
 
 import pytest
 
-
 HWND = 0x1234
 WM_KEYDOWN = 0x0100
 WM_NCDESTROY = 0x0082
@@ -34,9 +33,7 @@ def setup_hook(monkeypatch):
     # On non-Windows systems, emulate the native callback factory.
     # This tests Python behavior, not the Windows calling convention.
     if not hasattr(ctypes, "WINFUNCTYPE"):
-        monkeypatch.setattr(
-            ctypes, "WINFUNCTYPE", ctypes.CFUNCTYPE, raising=False
-        )
+        monkeypatch.setattr(ctypes, "WINFUNCTYPE", ctypes.CFUNCTYPE, raising=False)
 
     native = importlib.import_module("bdgl.backends.windows.native")
 
@@ -53,9 +50,7 @@ def setup_hook(monkeypatch):
 def installed_callback(hook, dll):
     """Retrieve the registered native callback and its subclass data."""
     hook.install()
-    hwnd, proc, subclass_id, ref_data = (
-        dll.SetWindowSubclass.call_args.args
-    )
+    hwnd, proc, subclass_id, ref_data = dll.SetWindowSubclass.call_args.args
     assert hwnd == HWND
 
     return proc, subclass_id, ref_data
@@ -83,9 +78,7 @@ def test_successful_install(setup_hook):
     dll.SetWindowSubclass.assert_called_once()
     assert hook.is_installed is True
 
-    hwnd, proc, subclass_id, ref_data = (
-        dll.SetWindowSubclass.call_args.args
-    )
+    hwnd, proc, _subclass_id, _ref_data = dll.SetWindowSubclass.call_args.args
     assert hwnd == HWND
     assert callable(proc)
 
@@ -121,9 +114,7 @@ def test_successful_uninstall(setup_hook):
 
     hook.uninstall()
 
-    dll.RemoveWindowSubclass.assert_called_once_with(
-        HWND, proc, subclass_id
-    )
+    dll.RemoveWindowSubclass.assert_called_once_with(HWND, proc, subclass_id)
     assert hook.is_installed is False
 
 
@@ -188,9 +179,7 @@ def test_message_is_forwarded_exactly_once(setup_hook):
 
     dispatch(hook, dll, WM_KEYDOWN, 0x41, 1)
 
-    dll.DefSubclassProc.assert_called_once_with(
-        HWND, WM_KEYDOWN, 0x41, 1
-    )
+    dll.DefSubclassProc.assert_called_once_with(HWND, WM_KEYDOWN, 0x41, 1)
 
 
 def test_observer_runs_before_normal_processing(setup_hook):
@@ -229,14 +218,10 @@ def test_pointer_sized_parameters_are_preserved(setup_hook):
     dispatch(hook, dll, WM_KEYDOWN, wparam, lparam)
 
     observer.assert_called_once_with(WM_KEYDOWN, wparam, lparam)
-    dll.DefSubclassProc.assert_called_once_with(
-        HWND, WM_KEYDOWN, wparam, lparam
-    )
+    dll.DefSubclassProc.assert_called_once_with(HWND, WM_KEYDOWN, wparam, lparam)
 
 
-def test_observer_failure_does_not_interrupt_processing(
-    setup_hook, caplog
-):
+def test_observer_failure_does_not_interrupt_processing(setup_hook, caplog):
     hook, observer, dll = setup_hook
     observer.side_effect = RuntimeError("Test observer failure")
     dll.DefSubclassProc.return_value = -42
@@ -246,12 +231,8 @@ def test_observer_failure_does_not_interrupt_processing(
 
     assert result == -42
     observer.assert_called_once()
-    dll.DefSubclassProc.assert_called_once_with(
-        HWND, WM_KEYDOWN, 0x41, 1
-    )
-    assert any(
-        record.levelno >= logging.ERROR for record in caplog.records
-    )
+    dll.DefSubclassProc.assert_called_once_with(HWND, WM_KEYDOWN, 0x41, 1)
+    assert any(record.levelno >= logging.ERROR for record in caplog.records)
 
 
 def test_destroy_message_removes_hook_and_is_forwarded(setup_hook):
@@ -260,12 +241,8 @@ def test_destroy_message_removes_hook_and_is_forwarded(setup_hook):
 
     result = proc(HWND, WM_NCDESTROY, 0, 0, subclass_id, ref_data)
 
-    dll.RemoveWindowSubclass.assert_called_once_with(
-        HWND, proc, subclass_id
-    )
-    dll.DefSubclassProc.assert_called_once_with(
-        HWND, WM_NCDESTROY, 0, 0
-    )
+    dll.RemoveWindowSubclass.assert_called_once_with(HWND, proc, subclass_id)
+    dll.DefSubclassProc.assert_called_once_with(HWND, WM_NCDESTROY, 0, 0)
     assert result == 123
     assert hook.is_installed is False
 
@@ -293,6 +270,7 @@ def test_destroy_cleanup_precedes_forwarding(setup_hook):
 
     assert order == ["remove", "forward"]
 
+
 def test_failed_removal_during_destruction(setup_hook):
     hook, _, dll = setup_hook
     dll.RemoveWindowSubclass.return_value = 0
@@ -303,18 +281,15 @@ def test_failed_removal_during_destruction(setup_hook):
     assert result == 123
 
     dll.RemoveWindowSubclass.assert_called_once()
-    dll.DefSubclassProc.assert_called_once_with(
-        HWND, WM_NCDESTROY, 0, 0
-    )
+    dll.DefSubclassProc.assert_called_once_with(HWND, WM_NCDESTROY, 0, 0)
 
     # No additional native removal attempt should occur.
     hook.uninstall()
     dll.RemoveWindowSubclass.assert_called_once()
 
+
 @pytest.mark.parametrize("removal_result", [0, 1])
-def test_cannot_reinstall_after_destruction(
-    setup_hook, removal_result
-):
+def test_cannot_reinstall_after_destruction(setup_hook, removal_result):
     hook, _, dll = setup_hook
     dll.RemoveWindowSubclass.return_value = removal_result
 

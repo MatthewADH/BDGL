@@ -5,6 +5,7 @@ import logging
 from collections.abc import Callable
 from ctypes import wintypes
 
+logger = logging.getLogger(__name__)
 
 # Windows window destruction message.
 WM_NCDESTROY = 0x0082
@@ -48,6 +49,7 @@ class NativeMessageHook:
     is installed to prevent garbage collection of the native
     callback.
     """
+
     def __init__(
         self,
         hwnd: int,
@@ -68,13 +70,13 @@ class NativeMessageHook:
 
         # Define the native subclass procedure signature.
         callback_type = ctypes.WINFUNCTYPE(
-            INT_PTR,        # Return type (LRESULT)
+            INT_PTR,  # Return type (LRESULT)
             wintypes.HWND,  # Window handle
             wintypes.UINT,  # Message identifier
-            UINT_PTR,       # wParam
-            INT_PTR,        # lParam
-            UINT_PTR,       # Subclass ID
-            UINT_PTR,       # Reference data
+            UINT_PTR,  # wParam
+            INT_PTR,  # lParam
+            UINT_PTR,  # Subclass ID
+            UINT_PTR,  # Reference data
         )
 
         # Load the Windows Common Controls library.
@@ -161,7 +163,7 @@ class NativeMessageHook:
             else:
                 self._callback(message, wparam, lparam)
         except Exception:
-            logging.exception("Native message processing failed")
+            logger.exception("Native message processing failed")
 
         return self._def_subclass_proc(
             hwnd,
@@ -180,9 +182,7 @@ class NativeMessageHook:
             OSError: If Windows fails to install the subclass.
         """
         if self._window_destroyed:
-            raise RuntimeError(
-                "Cannot install a hook on a destroyed window"
-            )
+            raise RuntimeError("Cannot install a hook on a destroyed window")
 
         if self._is_installed:
             return
@@ -236,9 +236,7 @@ class NativeMessageHook:
             True if the current message was sent from another
             thread, otherwise False.
         """
-        return bool(
-            self._in_send_message_ex(None) & CROSS_THREAD_MASK
-        )        
+        return bool(self._in_send_message_ex(None) & CROSS_THREAD_MASK)
 
     @property
     def is_installed(self) -> bool:

@@ -1,14 +1,21 @@
 # Braille Display Game Library
 
-The Braille Display Game Library is a planned open-source Python library for developing graphics-based games for refreshable braille displays. Rather than using the display solely to present text, the library treats individual braille dots as pixels that can be raised or lowered to render interactive tactile graphics.
+The Braille Display Game Library is a open-source Python library for developing graphics-based games for refreshable braille displays. Rather than using the display solely to present text, the library treats individual braille dots as pixels that can be raised or lowered to render interactive tactile graphics.
 
 The goal is to give developers the tools to create games such as Pong, side-scrolling platformers, endless runners, and puzzles without having to implement braille display communication, rendering, or input handling themselves.
 
 ## Project status
 
-The project is currently in the design and technical feasibility stage. The initial development target is Windows, using single-line, eight-dot braille displays. NVDA will be the primary screen reader used for initial development and testing, with the goal of supporting other screen readers through interchangeable backends.
+BDGL is in early development. The initial target is Windows with
+single-line, eight-dot braille displays. NVDA is the primary screen
+reader for development and testing.
 
-The library is not yet available for installation. The features described below are development goals, not implemented functionality.
+The Windows backend can present Unicode braille frames and receive
+cursor routing input. Testing with physical displays and screen readers
+is ongoing. The graphics API is not yet ready for game development.
+
+BDGL can be installed from source using Python 3.14 or later.
+There is no public V1 release yet.
 
 ## Design philosophy
 
@@ -41,15 +48,10 @@ Future versions may introduce multiline braille display support, additional oper
 - [Architecture](ARCHITECTURE.md) — Proposed system design, modules, and technical decisions.
 - [Development roadmap](ROADMAP.md) — Implementation milestones, feasibility experiments, and release criteria.
 
-## Development
-
-The first development milestone is to determine whether existing screen reader infrastructure can reliably render arbitrary braille dot patterns, update graphical frames in real time, and restore normal screen reader behavior when the game loses focus. Braille display input and cursor routing will also be investigated.
-
-Once the appropriate input and output mechanisms are established, the core graphics library and example games will be developed and tested.
-
 ## Contributing
 
-Feedback on the proposed architecture, braille display interoperability, tactile game design, and accessibility is welcome. The project's design documents provide a starting point for discussion and development.
+To set up a development environment, run the tests, or contribute
+to BDGL itself, see the [contributor guide](CONTRIBUTING.md).
 
 ## License
 
