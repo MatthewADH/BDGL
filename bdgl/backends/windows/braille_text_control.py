@@ -77,6 +77,8 @@ class BrailleTextControl(wx.TextCtrl):
         )
         self._native_message_hook.install()
 
+        self._bind_mouse_events()
+
     def present(self, braille: str) -> None:
         """Present a complete frame of Unicode braille patterns.
 
@@ -196,3 +198,52 @@ class BrailleTextControl(wx.TextCtrl):
     def cell_count(self) -> int:
         """Return the configured number of braille display cells."""
         return self._cell_count
+
+    def _bind_mouse_events(self) -> None:
+        """Bind cursor routing handlers and suppress default mouse behavior."""
+        routing_events = (
+            wx.EVT_LEFT_DOWN,
+            wx.EVT_LEFT_DCLICK,
+        )
+        suppressed_events = (
+            wx.EVT_LEFT_UP,
+            wx.EVT_RIGHT_DOWN,
+            wx.EVT_RIGHT_DCLICK,
+            wx.EVT_RIGHT_UP,
+            wx.EVT_MIDDLE_DOWN,
+            wx.EVT_MIDDLE_DCLICK,
+            wx.EVT_MIDDLE_UP,
+            wx.EVT_MOUSEWHEEL,
+            wx.EVT_MOTION,
+            wx.EVT_CONTEXT_MENU, 
+        )
+
+        for event in routing_events:
+            self.Bind(event, self._on_mouse_routing)
+
+        for event in suppressed_events:
+            self.Bind(event, self._suppress_mouse_event)
+
+    def _on_mouse_routing(self, event: wx.MouseEvent) -> None:
+        """Route a left press or double-click to the braille cell under it."""
+        if not self.HasFocus():
+            if not wx.GetTopLevelParent(self).IsActive():
+                return
+
+            self.SetFocus()
+
+            if not self.HasFocus():
+                return
+
+        result, index = self.HitTestPos(event.GetPosition())
+
+        if result != wx.TE_HT_ON_TEXT:
+            return
+
+        if not 0 <= index < self.cell_count:
+            return
+
+        self._event_queue.push(CursorRoutingEvent(index))
+
+    def _suppress_mouse_event(self, event: wx.Event) -> None:
+        """Consume the event to prevent default text control behavior."""
