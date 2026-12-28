@@ -19,13 +19,22 @@ def _validate_key(key: tuple[int, int]) -> None:
         raise TypeError(f"key must be a tuple of length 2, not {len(key)}")
 
 
+def _validate_integer_pair(x: int, y: int) -> None:
+    """Require built-in integer for both coordinate values."""
+    if type(x) is not int:
+        raise TypeError(f"Expected x to be int, got {type(x).__name__}")
+    if type(y) is not int:
+        raise TypeError(f"Expected y to be int, got {type(y).__name__}")
+
+
 class Surface:
     """A mutable grid of raised and lowered pixels with fixed dimensions.
 
     Use zero-based (x, y) coordinates. The origin is the top-left pixel.
     The x coordinate increases to the right and y increases downward.
-    The last pixel is at (width - 1, height - 1). Coordinates do not wrap
-    or clip at the edges.
+    The last pixel is at (width - 1, height - 1). Direct pixel access
+    raises IndexError outside the surface. Drawing operations clip to
+    the surface without wrapping coordinates.
 
     Use True or 1 to raise a pixel and False or 0 to lower it.
     Reading a pixel always returns a bool. Editing a surface does not
@@ -100,11 +109,8 @@ class Surface:
         self._pixels = self._filled_rows(False)
 
     def _validate_coordinates(self, x: int, y: int) -> None:
-        """Require built-in integer coordinates within the surface bounds."""
-        if type(x) is not int:
-            raise TypeError("x must be an integer")
-        if type(y) is not int:
-            raise TypeError("y must be an integer")
+        """Require coordinates within the surface bounds."""
+        _validate_integer_pair(x, y)
         if not 0 <= x < self._width:
             raise IndexError(f"x must be between 0 and {self._width - 1}, not {x}")
         if not 0 <= y < self._height:
@@ -145,8 +151,8 @@ class Surface:
     def __getitem__(self, key: tuple[int, int]) -> bool:
         """Read a pixel using surface[x, y], with the same bounds as get_pixel().
 
-        Use a built-in tuple of length two. Single indices, slices, tuple
-        subclasses and tuples of other lengths raise TypeError.
+        Use a built-in or named tuple of length two. Single indices, slices,
+        and tuples of other lengths raise TypeError.
         """
         _validate_key(key)
         return self.get_pixel(key[0], key[1])
@@ -158,7 +164,7 @@ class Surface:
     ) -> None:
         """Write a pixel using surface[x, y] = value.
 
-        Use a built-in tuple of length two, as for reading a pixel. Invalid
+        Use a built-in or named tuple of length two, as for reading a pixel. Invalid
         keys raise TypeError. See set_pixel() for coordinate and value errors.
         """
         _validate_key(key)
@@ -173,3 +179,77 @@ class Surface:
         for i, row in enumerate(self._pixels):
             new_surface._pixels[i] = row.copy()
         return new_surface
+
+    def draw_line(
+        self,
+        start: tuple[int, int],
+        end: tuple[int, int],
+        value: PixelValue = True,
+    ) -> None:
+        """Draw a thin line between two inclusive pixel coordinates.
+
+        Reversing the endpoints produces the same pixels. Identical
+        endpoints draw one pixel if it lies on the surface. Halfway ties go down for mostly
+        horizontal lines and right for mostly vertical lines.
+
+        Clip the line to the surface without changing its pixel pattern.
+        A line entirely outside the surface leaves it unchanged.
+
+        Endpoints may lie outside the surface. Both endpoints and the
+        pixel value are validated before drawing, even if no pixels
+        are visible. Invalid input leaves the surface unchanged.
+
+        Args:
+            start: First (x, y) pixel coordinate.
+            end: Last (x, y) pixel coordinate.
+            value: True or 1 to raise pixels, False or 0 to lower them.
+
+        Raises:
+            TypeError: An endpoint is not a two-element tuple, a coordinate
+                is not a built-in int (booleans are invalid), or value is
+                neither a bool nor a built-in int.
+            ValueError: The pixel value is an integer other than 0 or 1.
+
+        """
+        _validate_key(start)
+        _validate_key(end)
+        _validate_integer_pair(start[0], start[1])
+        _validate_integer_pair(end[0], end[1])
+
+        normalized_value = _normalize_pixel(value)
+        if (
+            max(start[0], end[0]) < 0
+            or min(start[0], end[0]) >= self.width
+            or max(start[1], end[1]) < 0
+            or min(start[1], end[1]) >= self.height
+        ):
+            return
+
+        # Measure the visible step range from the unclipped starting point so clipping preserves the line’s pixel pattern.
+        if abs(end[0] - start[0]) >= abs(end[1] - start[1]):
+            if start[0] > end[0]:
+                start, end = end, start
+            i_start = max(0, start[0]) - start[0]
+            i_end = min(self.width, end[0] + 1) - start[0]
+        else:
+            if start[1] > end[1]:
+                start, end = end, start
+            i_start = max(0, start[1]) - start[1]
+            i_end = min(self.height, end[1] + 1) - start[1]
+
+        dx = end[0] - start[0]
+        dy = end[1] - start[1]
+
+        steps = max(abs(dx), abs(dy))
+        if steps == 0:
+            self.set_pixel(start[0], start[1], normalized_value)
+            return
+
+        for i in range(i_start, i_end):
+            x = start[0] + (i * dx + steps // 2) // steps
+            if not 0 <= x < self.width:
+                continue
+            y = start[1] + (i * dy + steps // 2) // steps
+            if not 0 <= y < self.height:
+                continue
+            self.set_pixel(x, y, normalized_value)
