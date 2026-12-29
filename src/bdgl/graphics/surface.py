@@ -1,30 +1,7 @@
 """Store tactile graphics as pixels independently of any braille display."""
 
+from ._validation import _validate_dimension, _validate_integer_pair, _validate_key
 from .types import PixelValue, _normalize_pixel
-
-
-def _validate_dimension(name: str, value: int) -> None:
-    """Require a positive integer dimension, excluding booleans."""
-    if type(value) is not int:
-        raise TypeError(f"{name} must be an integer")
-    if value < 1:
-        raise ValueError(f"{name} must be at least 1")
-
-
-def _validate_key(key: tuple[int, int]) -> None:
-    """Require a two-element tuple, including named tuples. Pixel access validates the coordinates."""
-    if not isinstance(key, tuple):
-        raise TypeError(f"{type(key)} is not a tuple")
-    if len(key) != 2:
-        raise TypeError(f"key must be a tuple of length 2, not {len(key)}")
-
-
-def _validate_integer_pair(x: int, y: int) -> None:
-    """Require built-in integer for both coordinate values."""
-    if type(x) is not int:
-        raise TypeError(f"Expected x to be int, got {type(x).__name__}")
-    if type(y) is not int:
-        raise TypeError(f"Expected y to be int, got {type(y).__name__}")
 
 
 class Surface:
@@ -292,14 +269,8 @@ class Surface:
         """
         _validate_key(top_left)
         _validate_integer_pair(top_left[0], top_left[1])
-        if type(width) != int:
-            raise TypeError(f"Expected width to be a int, got {type(width).__name__}")
-        if type(height) != int:
-            raise TypeError(f"Expected height to be a int, got {type(height).__name__}")
-        if width < 0:
-            raise ValueError(f"Expected non-negative width, got {width}")
-        if height < 0:
-            raise ValueError(f"Expected non-negative height, got {height}")
+        _validate_dimension("width", width, minimum=0)
+        _validate_dimension("height", height, minimum=0)
         normalized_value = _normalize_pixel(value)
         if type(filled) != bool:
             raise TypeError(
@@ -382,31 +353,31 @@ class Surface:
         self._validate_coordinates(x, y)
         self._validate_coordinates(x + width - 1, y + height - 1)
 
-        surface = Surface(width, height)
+        new_surface = Surface(width, height)
         for row in range(height):
-            surface._pixels[row] = self._pixels[y + row][x : x + width]
+            new_surface._pixels[row] = self._pixels[y + row][x : x + width]
 
-        return surface
+        return new_surface
 
     def flip_horizontal(self) -> Surface:
         """Return an independent copy with each row reversed left to right.
 
         The top-left pixel moves to the top-right. Dimensions stay the same.
         """
-        surface = Surface(self.width, self.height)
+        new_surface = Surface(self.width, self.height)
         for i, row in enumerate(self._pixels):
-            surface._pixels[i] = row.copy()
-            surface._pixels[i].reverse()
-        return surface
+            new_surface._pixels[i] = row.copy()
+            new_surface._pixels[i].reverse()
+        return new_surface
 
     def flip_vertical(self) -> Surface:
         """Return an independent copy with the rows reversed top to bottom.
 
         The top-left pixel moves to the bottom-left. Dimensions stay the same.
         """
-        surface = self.copy()
-        surface._pixels.reverse()
-        return surface
+        new_surface = self.copy()
+        new_surface._pixels.reverse()
+        return new_surface
 
     def rotate(self, degrees: int) -> Surface:
         """Return an independent copy rotated clockwise by the given degrees.
@@ -433,31 +404,31 @@ class Surface:
         if rotation == 0:  # 0 degrees
             return self.copy()
         elif rotation == 1:  # 90 degrees
-            surface = Surface(self.height, self.width)
+            new_surface = Surface(self.height, self.width)
             for i in range(self.width):
                 for j in range(self.height):
-                    surface._pixels[i][-1 - j] = self._pixels[j][i]
+                    new_surface._pixels[i][-1 - j] = self._pixels[j][i]
         elif rotation == 2:  # 180 degrees
-            surface = Surface(self.width, self.height)
+            new_surface = Surface(self.width, self.height)
             for i in range(self.width):
                 for j in range(self.height):
-                    surface._pixels[-1 - j][-1 - i] = self._pixels[j][i]
+                    new_surface._pixels[-1 - j][-1 - i] = self._pixels[j][i]
         else:  # -90 degrees
-            surface = Surface(self.height, self.width)
+            new_surface = Surface(self.height, self.width)
             for i in range(self.width):
                 for j in range(self.height):
-                    surface._pixels[-1 - i][j] = self._pixels[j][i]
+                    new_surface._pixels[-1 - i][j] = self._pixels[j][i]
 
-        return surface
+        return new_surface
 
     def invert(self) -> Surface:
         """Return an independent copy with raised and lowered pixels exchanged.
 
         Pixel positions and surface dimensions stay the same.
         """
-        surface = self.copy()
-        for i, row in enumerate(surface._pixels):
+        new_surface = self.copy()
+        for i, row in enumerate(new_surface._pixels):
             for j, value in enumerate(row):
-                surface._pixels[i][j] = not value
+                new_surface._pixels[i][j] = not value
 
-        return surface
+        return new_surface
