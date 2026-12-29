@@ -387,3 +387,77 @@ class Surface:
             surface._pixels[row] = self._pixels[y + row][x : x + width]
 
         return surface
+
+    def flip_horizontal(self) -> Surface:
+        """Return an independent copy with each row reversed left to right.
+
+        The top-left pixel moves to the top-right. Dimensions stay the same.
+        """
+        surface = Surface(self.width, self.height)
+        for i, row in enumerate(self._pixels):
+            surface._pixels[i] = row.copy()
+            surface._pixels[i].reverse()
+        return surface
+
+    def flip_vertical(self) -> Surface:
+        """Return an independent copy with the rows reversed top to bottom.
+
+        The top-left pixel moves to the bottom-left. Dimensions stay the same.
+        """
+        surface = self.copy()
+        surface._pixels.reverse()
+        return surface
+
+    def rotate(self, degrees: int) -> Surface:
+        """Return an independent copy rotated clockwise by the given degrees.
+
+        Negative angles turn counterclockwise. Angles beyond a full turn
+        are allowed. A right-facing sprite points down after rotate(90)
+        and up after rotate(-90).
+
+        Quarter-turns of 90 or 270 degrees exchange width and height.
+        Zero and whole turns still return an independent copy.
+
+        Raises:
+            TypeError: degrees is not a built-in int. Booleans are invalid.
+            ValueError: degrees is not a multiple of 90.
+        """
+        if type(degrees) != int:
+            raise TypeError(
+                f"Expected degrees to be an int, got a {type(degrees).__name__}"
+            )
+        if degrees % 90 != 0:
+            raise ValueError(f"degrees must be a multiple of 90, got {degrees}.")
+
+        rotation = (degrees // 90) % 4
+        if rotation == 0:  # 0 degrees
+            return self.copy()
+        elif rotation == 1:  # 90 degrees
+            surface = Surface(self.height, self.width)
+            for i in range(self.width):
+                for j in range(self.height):
+                    surface._pixels[i][-1 - j] = self._pixels[j][i]
+        elif rotation == 2:  # 180 degrees
+            surface = Surface(self.width, self.height)
+            for i in range(self.width):
+                for j in range(self.height):
+                    surface._pixels[-1 - j][-1 - i] = self._pixels[j][i]
+        else:  # -90 degrees
+            surface = Surface(self.height, self.width)
+            for i in range(self.width):
+                for j in range(self.height):
+                    surface._pixels[-1 - i][j] = self._pixels[j][i]
+
+        return surface
+
+    def invert(self) -> Surface:
+        """Return an independent copy with raised and lowered pixels exchanged.
+
+        Pixel positions and surface dimensions stay the same.
+        """
+        surface = self.copy()
+        for i, row in enumerate(surface._pixels):
+            for j, value in enumerate(row):
+                surface._pixels[i][j] = not value
+
+        return surface
