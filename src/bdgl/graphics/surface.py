@@ -215,7 +215,6 @@ class Surface:
         _validate_key(end)
         _validate_integer_pair(start[0], start[1])
         _validate_integer_pair(end[0], end[1])
-
         normalized_value = _normalize_pixel(value)
         if (
             max(start[0], end[0]) < 0
@@ -253,3 +252,101 @@ class Surface:
             if not 0 <= y < self.height:
                 continue
             self.set_pixel(x, y, normalized_value)
+
+    def draw_rectangle(
+        self,
+        top_left: tuple[int, int],
+        width: int,
+        height: int,
+        value: PixelValue = True,
+        *,
+        filled: bool = False,
+    ) -> None:
+        """Draw a one-pixel outline or a solid rectangle.
+
+        The outline lies entirely inside the specified dimensions and
+        leaves the interior untouched. If either dimension is 1 or 2,
+        every pixel belongs to the outline. If either dimension is zero,
+        no pixels change.
+
+        Clip the original rectangle to the surface without adding edges
+        along the surface boundary. Validate all arguments before drawing,
+        even when the rectangle is empty or entirely off-screen. Invalid
+        input leaves the surface unchanged.
+
+        Args:
+            top_left: Top-left (x, y) pixel coordinate. May be off-screen.
+            width: Number of pixel columns, at least zero.
+            height: Number of pixel rows, at least zero.
+            value: True or 1 to raise pixels, False or 0 to lower them.
+            filled: If True, set every pixel in the rectangle to value.
+                If False, set only the outline. Must be passed by keyword.
+
+        Raises:
+            TypeError: top_left is not a two-element tuple, a coordinate
+                or dimension is not a built-in int (booleans are invalid),
+                value is neither a bool nor a built-in int, or filled is
+                not a bool.
+            ValueError: A dimension is negative or the pixel value is an
+                integer other than 0 or 1.
+        """
+        _validate_key(top_left)
+        _validate_integer_pair(top_left[0], top_left[1])
+        if type(width) != int:
+            raise TypeError(f"Expected width to be a int, got {type(width).__name__}")
+        if type(height) != int:
+            raise TypeError(f"Expected height to be a int, got {type(height).__name__}")
+        if width < 0:
+            raise ValueError(f"Expected non-negative width, got {width}")
+        if height < 0:
+            raise ValueError(f"Expected non-negative height, got {height}")
+        normalized_value = _normalize_pixel(value)
+        if type(filled) != bool:
+            raise TypeError(
+                f"Expected filled to be a bool, got {type(filled).__name__}"
+            )
+
+        x, y = top_left
+
+        # Do nothing if rectangle has no overlap with surface
+        if x + width <= 0 or x >= self.width or y + height <= 0 or y >= self.height:
+            return
+
+        # Do nothing for rectangles with a dimention of 0
+        if width == 0 or height == 0:
+            return
+        # No interior to be preserved, can be treated as filled
+        elif width <= 2 or height <= 2:
+            filled = True
+
+        # All four rectangle edges lie outside the surface.
+        if x < 0 and x + width > self.width and y < 0 and y + height > self.height:
+            if filled:
+                self.fill(normalized_value)
+            return
+
+        # Inclusive lower bounds
+        start_x = max(0, x)
+        start_y = max(0, y)
+
+        # Exclusive upper  bounds
+        end_x = min(self.width, x + width)
+        end_y = min(self.height, y + height)
+
+        if filled:
+            for i in range(start_x, end_x):
+                for j in range(start_y, end_y):
+                    self.set_pixel(i, j, normalized_value)
+        else:
+            if x >= 0:
+                for i in range(start_y, end_y):
+                    self.set_pixel(x, i, normalized_value)
+            if x + width <= self.width:
+                for i in range(start_y, end_y):
+                    self.set_pixel(end_x - 1, i, normalized_value)
+            if y >= 0:
+                for i in range(start_x, end_x):
+                    self.set_pixel(i, y, normalized_value)
+            if y + height <= self.height:
+                for i in range(start_x, end_x):
+                    self.set_pixel(i, end_y - 1, normalized_value)
