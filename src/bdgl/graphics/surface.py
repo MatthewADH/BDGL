@@ -350,3 +350,40 @@ class Surface:
             if y + height <= self.height:
                 for i in range(start_x, end_x):
                     self.set_pixel(i, end_y - 1, normalized_value)
+
+    def crop(
+        self,
+        top_left: tuple[int, int],
+        width: int,
+        height: int,
+    ) -> Surface:
+        """Return an independent copy of a rectangular region.
+
+        The entire region must fit within the source. The pixel at
+        top_left becomes (0, 0) on the new surface. Editing either
+        surface leaves the other unchanged.
+
+        Args:
+            top_left: Zero-based (x, y) coordinates of the first pixel.
+            width: Number of pixel columns to copy, at least 1.
+            height: Number of pixel rows to copy, at least 1.
+
+        Raises:
+            TypeError: top_left is not a two-element tuple, or a coordinate
+                or dimension is not a built-in int. Booleans are invalid.
+            ValueError: Width or height is less than 1.
+            IndexError: Any part of the region lies outside the source.
+        """
+        _validate_key(top_left)
+        _validate_dimension("width", width)
+        _validate_dimension("height", height)
+
+        x, y = top_left
+        self._validate_coordinates(x, y)
+        self._validate_coordinates(x + width - 1, y + height - 1)
+
+        surface = Surface(width, height)
+        for row in range(height):
+            surface._pixels[row] = self._pixels[y + row][x : x + width]
+
+        return surface
