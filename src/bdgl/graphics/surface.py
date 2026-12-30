@@ -1,6 +1,10 @@
 """Store tactile graphics as pixels independently of any braille display."""
 
-from ._validation import _validate_dimension, _validate_integer_pair, _validate_key
+from ._validation import (
+    _validate_dimension,
+    _validate_integer_pair,
+    _validate_pair_shape,
+)
 from .types import PixelValue, _normalize_pixel
 
 
@@ -131,7 +135,7 @@ class Surface:
         Use a built-in or named tuple of length two. Single indices, slices,
         and tuples of other lengths raise TypeError.
         """
-        _validate_key(key)
+        _validate_pair_shape(key)
         return self.get_pixel(key[0], key[1])
 
     def __setitem__(
@@ -144,7 +148,7 @@ class Surface:
         Use a built-in or named tuple of length two, as for reading a pixel. Invalid
         keys raise TypeError. See set_pixel() for coordinate and value errors.
         """
-        _validate_key(key)
+        _validate_pair_shape(key)
         self.set_pixel(key[0], key[1], value)
 
     def copy(self) -> Surface:
@@ -188,8 +192,8 @@ class Surface:
             ValueError: The pixel value is an integer other than 0 or 1.
 
         """
-        _validate_key(start)
-        _validate_key(end)
+        _validate_pair_shape(start)
+        _validate_pair_shape(end)
         _validate_integer_pair(start[0], start[1])
         _validate_integer_pair(end[0], end[1])
         normalized_value = _normalize_pixel(value)
@@ -267,7 +271,7 @@ class Surface:
             ValueError: A dimension is negative or the pixel value is an
                 integer other than 0 or 1.
         """
-        _validate_key(top_left)
+        _validate_pair_shape(top_left)
         _validate_integer_pair(top_left[0], top_left[1])
         _validate_dimension("width", width, minimum=0)
         _validate_dimension("height", height, minimum=0)
@@ -345,7 +349,7 @@ class Surface:
             ValueError: Width or height is less than 1.
             IndexError: Any part of the region lies outside the source.
         """
-        _validate_key(top_left)
+        _validate_pair_shape(top_left)
         _validate_dimension("width", width)
         _validate_dimension("height", height)
 
