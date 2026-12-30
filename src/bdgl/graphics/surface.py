@@ -1,10 +1,13 @@
 """Store tactile graphics as pixels independently of any braille display."""
 
+from typing import Any, overload
+
 from ._validation import (
     _validate_dimension,
     _validate_integer_pair,
     _validate_pair_shape,
 )
+from .rect import Rect
 from .types import PixelValue, _normalize_pixel
 
 
@@ -326,29 +329,13 @@ class Surface:
                 for i in range(start_x, end_x):
                     self.set_pixel(i, end_y - 1, normalized_value)
 
-    def crop(
+    def _crop(
         self,
         top_left: tuple[int, int],
         width: int,
         height: int,
     ) -> Surface:
-        """Return an independent copy of a rectangular region.
-
-        The entire region must fit within the source. The pixel at
-        top_left becomes (0, 0) on the new surface. Editing either
-        surface leaves the other unchanged.
-
-        Args:
-            top_left: Zero-based (x, y) coordinates of the first pixel.
-            width: Number of pixel columns to copy, at least 1.
-            height: Number of pixel rows to copy, at least 1.
-
-        Raises:
-            TypeError: top_left is not a two-element tuple, or a coordinate
-                or dimension is not a built-in int. Booleans are invalid.
-            ValueError: Width or height is less than 1.
-            IndexError: Any part of the region lies outside the source.
-        """
+        """Private implamentation of overloaded crop()"""
         _validate_pair_shape(top_left)
         _validate_dimension("width", width)
         _validate_dimension("height", height)
@@ -362,6 +349,41 @@ class Surface:
             new_surface._pixels[row] = self._pixels[y + row][x : x + width]
 
         return new_surface
+
+    @overload
+    def crop(self, rect: Rect, /) -> Surface: ...
+
+    @overload
+    def crop(
+        self,
+        top_left: tuple[int, int],
+        width: int,
+        height: int,
+    ) -> Surface: ...
+
+    def crop(self, *args: Any, **kwargs: Any) -> Surface:
+        """Return an independent copy of a rectangular region.
+
+        Call as crop(rect) or crop(top_left, width, height). A Rect must
+        be passed positionally and supplies both dimensions. The coordinate
+        form accepts positional or keyword arguments.
+
+        The entire region must fit within the source. The region's top-left
+        pixel becomes (0, 0) on the new surface. Editing either surface leaves
+        the other unchanged. The supplied Rect is not modified.
+
+        Raises:
+            TypeError: The arguments do not match either call form, top_left
+                is not a two-element tuple, or a coordinate or dimension is
+                not a built-in int. Booleans are invalid.
+            ValueError: The region has zero width or height, or a dimension
+                is negative.
+            IndexError: Any part of the region lies outside the source.
+        """
+        if len(args) == 1 and isinstance(args[0], Rect) and not kwargs:
+            rect = args[0]
+            return self._crop(rect.top_left, rect.width, rect.height)
+        return self._crop(*args, **kwargs)
 
     def flip_horizontal(self) -> Surface:
         """Return an independent copy with each row reversed left to right.
