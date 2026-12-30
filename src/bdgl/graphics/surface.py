@@ -237,7 +237,7 @@ class Surface:
                 continue
             self.set_pixel(x, y, normalized_value)
 
-    def draw_rectangle(
+    def _draw_rectangle(
         self,
         top_left: tuple[int, int],
         width: int,
@@ -246,34 +246,7 @@ class Surface:
         *,
         filled: bool = False,
     ) -> None:
-        """Draw a one-pixel outline or a solid rectangle.
-
-        The outline lies entirely inside the specified dimensions and
-        leaves the interior untouched. If either dimension is 1 or 2,
-        every pixel belongs to the outline. If either dimension is zero,
-        no pixels change.
-
-        Clip the original rectangle to the surface without adding edges
-        along the surface boundary. Validate all arguments before drawing,
-        even when the rectangle is empty or entirely off-screen. Invalid
-        input leaves the surface unchanged.
-
-        Args:
-            top_left: Top-left (x, y) pixel coordinate. May be off-screen.
-            width: Number of pixel columns, at least zero.
-            height: Number of pixel rows, at least zero.
-            value: True or 1 to raise pixels, False or 0 to lower them.
-            filled: If True, set every pixel in the rectangle to value.
-                If False, set only the outline. Must be passed by keyword.
-
-        Raises:
-            TypeError: top_left is not a two-element tuple, a coordinate
-                or dimension is not a built-in int (booleans are invalid),
-                value is neither a bool nor a built-in int, or filled is
-                not a bool.
-            ValueError: A dimension is negative or the pixel value is an
-                integer other than 0 or 1.
-        """
+        """Private implamentation of overloaded draw_rectangle()"""
         _validate_pair_shape(top_left)
         _validate_integer_pair(top_left[0], top_left[1])
         _validate_dimension("width", width, minimum=0)
@@ -294,7 +267,7 @@ class Surface:
         if width == 0 or height == 0:
             return
         # No interior to be preserved, can be treated as filled
-        elif width <= 2 or height <= 2:
+        if width <= 2 or height <= 2:
             filled = True
 
         # All four rectangle edges lie outside the surface.
@@ -328,6 +301,77 @@ class Surface:
             if y + height <= self.height:
                 for i in range(start_x, end_x):
                     self.set_pixel(i, end_y - 1, normalized_value)
+
+    @overload
+    def draw_rectangle(
+        self,
+        rect: Rect,
+        /,
+        *,
+        value: PixelValue = True,
+        filled: bool = False,
+    ) -> None: ...
+
+    @overload
+    def draw_rectangle(
+        self,
+        top_left: tuple[int, int],
+        width: int,
+        height: int,
+        value: PixelValue = True,
+        *,
+        filled: bool = False,
+    ) -> None: ...
+
+    def draw_rectangle(self, *args: Any, **kwargs: Any) -> None:
+        """Draw a one-pixel outline or a solid rectangle on this surface.
+
+        Call as draw_rectangle(rect, *, value=True, filled=False) or
+        draw_rectangle(top_left, width, height, value=True, *, filled=False).
+
+        The outline lies entirely inside the rectangle and leaves the interior
+        untouched. If either dimension is 1 or 2, every pixel belongs to the
+        outline. If either dimension is zero, no pixels change.
+
+        Only the visible part of the original rectangle is drawn. Clipping
+        never adds an outline along a surface boundary. The supplied Rect
+        is not modified.
+
+        All arguments are validated before drawing, even if the rectangle
+        is empty or entirely off-screen. Invalid input leaves the surface
+        unchanged.
+
+        Args:
+            rect: Rectangle to draw. Pass it positionally, without separate
+                coordinates or dimensions.
+            top_left: Zero-based (x, y) coordinates of the top-left pixel.
+                The position may be outside the surface.
+            width: Number of pixel columns, at least zero.
+            height: Number of pixel rows, at least zero.
+            value: True or 1 to raise pixels, False or 0 to lower them.
+                With a Rect, this argument must be passed by keyword.
+            filled: If True, set every pixel in the rectangle to value.
+                If False, set only the outline. Must be passed by keyword.
+
+        Raises:
+            TypeError: The arguments do not match either call form, top_left
+                is not a two-element tuple, a coordinate or dimension is not
+                a built-in int (booleans are invalid), value is neither a bool
+                nor a built-in int, or filled is not a bool.
+            ValueError: A dimension is negative or the pixel value is an
+                integer other than 0 or 1.
+        """
+        if len(args) == 1 and isinstance(args[0], Rect):
+            for name in kwargs:
+                if name not in ("value", "filled"):
+                    raise TypeError(
+                        f"Surface.draw_rectangle() got an unexpected keyword argument {name!r}"
+                    )
+            rect = args[0]
+            return self._draw_rectangle(
+                rect.top_left, rect.width, rect.height, **kwargs
+            )
+        return self._draw_rectangle(*args, **kwargs)
 
     def _crop(
         self,
